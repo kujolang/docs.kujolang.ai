@@ -12,9 +12,8 @@
 			} catch (error) {}
 		})();
 	</script>
-	<title>Source | Kujo Docs</title>
-	<meta name="description" content="Run Source 0.2.0 to connect Git proposals with tasks, agent sessions, evidence and authorized review decisions.">
-	<meta name="keywords" content="SSG, Static Site Generator">
+	<title>Source: Git Proposals and Verified Code Review | Kujo Docs</title>
+	<meta name="description" content="Connect Git proposals with tasks, agent sessions, and review evidence. Follow the setup, verification, and recovery workflows for Source.">
 	<meta name="author" content="Kujo">
 	<link rel="canonical" href="https://docs.kujolang.ai/tools/source/">
 	<link rel="icon" href="/favicon.ico" sizes="any">
@@ -29,24 +28,26 @@
 	<meta name="msapplication-TileColor" content="#ffffff">
 	<meta name="msapplication-config" content="/browserconfig.xml">
 	<meta name="theme-color" content="#ffffff">
-	<meta property="og:title" content="Source">
-	<meta property="og:description" content="Run Source 0.2.0 to connect Git proposals with tasks, agent sessions, evidence and authorized review decisions.">
+	<meta property="og:title" content="Source: Git Proposals and Verified Code Review">
+	<meta property="og:description" content="Connect Git proposals with tasks, agent sessions, and review evidence. Follow the setup, verification, and recovery workflows for Source.">
 	<meta property="og:url" content="https://docs.kujolang.ai/tools/source/">
 	<meta property="og:type" content="article">
 	<meta property="og:site_name" content="Kujo Docs">
+	<meta property="og:locale" content="en_US">
 	<meta property="og:image" content="https://docs.kujolang.ai/assets/img/social/kujo-docs.jpg">
+	<meta property="og:image:type" content="image/jpeg">
 	<meta property="og:image:width" content="1200">
 	<meta property="og:image:height" content="630">
 	<meta property="og:image:alt" content="Kujo Docs — Build reviewable, local-first software with Kujo.">
 	<meta name="twitter:card" content="summary_large_image">
-	<meta name="twitter:title" content="Source">
-	<meta name="twitter:description" content="Run Source 0.2.0 to connect Git proposals with tasks, agent sessions, evidence and authorized review decisions.">
+	<meta name="twitter:title" content="Source: Git Proposals and Verified Code Review">
+	<meta name="twitter:description" content="Connect Git proposals with tasks, agent sessions, and review evidence. Follow the setup, verification, and recovery workflows for Source.">
 	<meta name="twitter:image" content="https://docs.kujolang.ai/assets/img/social/kujo-docs.jpg">
 	<meta name="twitter:image:alt" content="Kujo Docs — Build reviewable, local-first software with Kujo.">
 	<link href="../../assets/css/fonts.css" rel="stylesheet">
 	<link href="../../assets/sitekit/sitekit.css" rel="stylesheet">
 	<link href="../../assets/css/style.css" rel="stylesheet">
-	<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Source","name":"Source","description":"Run Source 0.2.0 to connect Git proposals with tasks, agent sessions, evidence and authorized review decisions.","url":"https://docs.kujolang.ai/tools/source/","publisher":{"@type":"Organization","name":"Kujo Docs"}}</script>
+	<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Source: Git Proposals and Verified Code Review","name":"Source: Git Proposals and Verified Code Review","description":"Connect Git proposals with tasks, agent sessions, and review evidence. Follow the setup, verification, and recovery workflows for Source.","url":"https://docs.kujolang.ai/tools/source/","publisher":{"@type":"Organization","name":"Kujo","url":"https://kujolang.ai/"}}</script>
 </head>
 <body>
 <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -130,9 +131,9 @@ node /path/to/source/bin/source.js sync</code></pre>
 <h2 id="candidates-verification-and-recovery">Candidates, verification and recovery</h2>
 <p>Source assembles compatible proposals using real Git merge semantics, schedules policy-selected checks through durable PostgreSQL workers, and requires valid evidence and authorized acceptance for the exact candidate before protected promotion. Reuse is bound to candidate, policy, tool, environment and input identity; a similar diff alone is insufficient.</p>
 <p>For authenticated submissions to PostgreSQL-backed instances, retain a unique key:</p>
-<pre><code class="language-bash">node /path/to/source/bin/source.js submit --submission-key feature-123 --intent &quot;Add feature&quot;
-<h1 id="after-a-lost-response-read-the-committed-original-result-without-fetching-or-pushing">After a lost response, read the committed original result without fetching or pushing.</h1>
-node /path/to/source/bin/source.js submit --submission-key feature-123 --recover</code></pre>
+<pre><code class="language-bash">node /path/to/source/bin/source.js submit --submission-key feature-123 --intent &quot;Add feature&quot;</code></pre>
+<p>After a lost response, read the committed original result without fetching or pushing:</p>
+<pre><code class="language-bash">node /path/to/source/bin/source.js submit --submission-key feature-123 --recover</code></pre>
 <p>The key is scoped to the project and principal. Conflicting reuse returns 409. Recovery requires a current capability even on public projects. A missing receipt can race an in-flight request, so do not invent another key after a lost response. Git upload precedes the atomic database lifecycle; unkeyed submissions have no new recovery guarantee. See the <a href="https://github.com/kujolang/source/blob/v0.2.0/docs/source/18-source-submit.md">full contract</a>.</p>
 <h2 id="cloudflare-profile">Cloudflare profile</h2>
 <p><code>npm run demo:hybrid</code> runs real Source, Worker handlers and Git with an emulated Artifacts service. To use live Cloudflare, follow the <a href="https://github.com/kujolang/source/blob/v0.2.0/docs/contest/HYBRID.md">hybrid setup guide</a> with your own Workers/Artifacts access and securely supplied credentials.</p>

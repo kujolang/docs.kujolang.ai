@@ -12,9 +12,8 @@
 			} catch (error) {}
 		})();
 	</script>
-	<title>Muzzle | Kujo Docs</title>
+	<title>Muzzle: Quiet Command Workflows and Logs | Kujo Docs</title>
 	<meta name="description" content="Run noisy workflows quietly while preserving complete logs and summaries.">
-	<meta name="keywords" content="SSG, Static Site Generator">
 	<meta name="author" content="Kujo">
 	<link rel="canonical" href="https://docs.kujolang.ai/tools/muzzle/">
 	<link rel="icon" href="/favicon.ico" sizes="any">
@@ -29,24 +28,26 @@
 	<meta name="msapplication-TileColor" content="#ffffff">
 	<meta name="msapplication-config" content="/browserconfig.xml">
 	<meta name="theme-color" content="#ffffff">
-	<meta property="og:title" content="Muzzle">
+	<meta property="og:title" content="Muzzle: Quiet Command Workflows and Logs">
 	<meta property="og:description" content="Run noisy workflows quietly while preserving complete logs and summaries.">
 	<meta property="og:url" content="https://docs.kujolang.ai/tools/muzzle/">
 	<meta property="og:type" content="article">
 	<meta property="og:site_name" content="Kujo Docs">
+	<meta property="og:locale" content="en_US">
 	<meta property="og:image" content="https://docs.kujolang.ai/assets/img/social/kujo-docs.jpg">
+	<meta property="og:image:type" content="image/jpeg">
 	<meta property="og:image:width" content="1200">
 	<meta property="og:image:height" content="630">
 	<meta property="og:image:alt" content="Kujo Docs — Build reviewable, local-first software with Kujo.">
 	<meta name="twitter:card" content="summary_large_image">
-	<meta name="twitter:title" content="Muzzle">
+	<meta name="twitter:title" content="Muzzle: Quiet Command Workflows and Logs">
 	<meta name="twitter:description" content="Run noisy workflows quietly while preserving complete logs and summaries.">
 	<meta name="twitter:image" content="https://docs.kujolang.ai/assets/img/social/kujo-docs.jpg">
 	<meta name="twitter:image:alt" content="Kujo Docs — Build reviewable, local-first software with Kujo.">
 	<link href="../../assets/css/fonts.css" rel="stylesheet">
 	<link href="../../assets/sitekit/sitekit.css" rel="stylesheet">
 	<link href="../../assets/css/style.css" rel="stylesheet">
-	<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Muzzle","name":"Muzzle","description":"Run noisy workflows quietly while preserving complete logs and summaries.","url":"https://docs.kujolang.ai/tools/muzzle/","publisher":{"@type":"Organization","name":"Kujo Docs"}}</script>
+	<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Muzzle: Quiet Command Workflows and Logs","name":"Muzzle: Quiet Command Workflows and Logs","description":"Run noisy workflows quietly while preserving complete logs and summaries.","url":"https://docs.kujolang.ai/tools/muzzle/","publisher":{"@type":"Organization","name":"Kujo","url":"https://kujolang.ai/"}}</script>
 </head>
 <body>
 <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -135,9 +136,9 @@
 </ul>
 <h2 id="install-or-update">Install or update</h2>
 <p>Muzzle <strong>v1.1.3</strong> is the current release. With <a href="/tools/kennel/">Kennel</a> installed:</p>
-<pre><code class="language-bash">kennel tool install muzzle
-<h1 id="update-an-existing-unpinned-installation">Update an existing unpinned installation:</h1>
-kennel tool update muzzle
+<pre><code class="language-bash">kennel tool install muzzle</code></pre>
+<p>To update an existing unpinned installation:</p>
+<pre><code class="language-bash">kennel tool update muzzle
 muzzle version</code></pre>
 <p>The version output starts with <code>Muzzle v1.1.3</code>. Use <code>kennel add muzzle</code> for a project dependency. Source installations can check out <a href="https://github.com/kujolang/muzzle/releases/tag/v1.1.3">v1.1.3</a> and run <code>bash scripts/install.sh --prefix /absolute/prefix</code>; use <code>--force</code> only to replace an existing launcher intentionally.</p>
 <h2 id="five-minute-example">Five-minute example</h2>
