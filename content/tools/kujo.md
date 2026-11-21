@@ -1,5 +1,6 @@
 ---
 title: Kujo
+seo_title: "Kujo Language, Runtime and CLI"
 description: Write and run local-first Kujo programs.
 template: docs
 section: Tools

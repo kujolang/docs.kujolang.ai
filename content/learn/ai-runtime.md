@@ -1,5 +1,6 @@
 ---
 title: AI runtime basics
+seo_title: "Kujo AI Runtime: Schemas, Replay and Vectors"
 description: See the shared controls for provider calls, replay, budgets, secrets, and egress.
 custom_url: ai-runtime
 template: docs

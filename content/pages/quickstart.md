@@ -1,6 +1,8 @@
 ---
 title: Quickstart
+seo_title: "Kujo Quickstart: Run Your First Program"
 description: Create one Kujo file, run it with the VM-first runtime, and check the source.
+seo_description: "Write, check, and run your first Kujo program. Then scaffold a project and use the CLI to format and lint your code."
 custom_url: quickstart
 template: docs
 section: Start here

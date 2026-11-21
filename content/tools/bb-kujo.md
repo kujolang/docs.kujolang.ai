@@ -1,5 +1,6 @@
 ---
 title: BB Kujo
+seo_title: "BB Kujo: Light and Dark Theme Plugin"
 description: Install the Kujo light and dark theme plugin for BB.
 custom_url: bb-kujo
 template: docs

@@ -1,5 +1,6 @@
 ---
 title: SiteProbe
+seo_title: "SiteProbe: Deterministic Website Crawls"
 description: Crawl websites in native Kujo with bounded same-origin requests, immutable artifacts, manifest verification, and deterministic comparisons.
 template: docs
 section: Tools

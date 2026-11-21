@@ -1,5 +1,6 @@
 ---
 title: Start here
+seo_title: "Getting Started with Kujo and Agent Projects"
 description: Choose the shortest path from discovering Kujo to running a program or repository-owned agent.
 custom_url: start-here
 template: docs

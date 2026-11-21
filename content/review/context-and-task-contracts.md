@@ -1,5 +1,6 @@
 ---
 title: Context and task contracts
+seo_title: "Scope Kujo Work with Context Packs and Task Contracts"
 description: Turn an open-ended request into a structured contract with scope, acceptance, and evidence.
 custom_url: context-and-task-contracts
 template: docs

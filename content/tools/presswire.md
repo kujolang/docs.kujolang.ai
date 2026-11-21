@@ -1,5 +1,6 @@
 ---
 title: PressWire
+seo_title: "PressWire: Approval-Gated Publishing"
 description: Execute approval-gated publication effects with idempotency and receipts.
 template: docs
 section: Tools

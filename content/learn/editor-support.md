@@ -1,5 +1,6 @@
 ---
 title: Editor and CLI support
+seo_title: "Editor and CLI Support for Kujo"
 description: Use the CLI, LSP, and editor adapters to keep feedback close to the file you are editing.
 custom_url: editor-support
 template: docs

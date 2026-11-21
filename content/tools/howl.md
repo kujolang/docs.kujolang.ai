@@ -1,5 +1,6 @@
 ---
 title: Howl
+seo_title: "Howl: Render Examples and Social Cards"
 description: Render verified examples into Markdown, HTML, SVG, gallery, and caption assets.
 template: docs
 section: Tools

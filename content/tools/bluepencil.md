@@ -1,5 +1,6 @@
 ---
 title: BluePencil
+seo_title: "BluePencil: Structured Editorial Review"
 description: Record structured editorial reviews, verdicts, disagreements, and calibration evidence.
 template: docs
 section: Tools

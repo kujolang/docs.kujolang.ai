@@ -1,5 +1,6 @@
 ---
 title: SiteKit
+seo_title: "SiteKit: Accessible Design System for Static Sites"
 description: Vendor an accessible, semantic, token-driven design system for static sites.
 template: docs
 section: Tools

@@ -1,5 +1,6 @@
 ---
 title: Scent
+seo_title: "Scent: Focused Context Packs for Agents"
 description: Package focused, bounded, and redacted context for a task.
 template: docs
 section: Tools

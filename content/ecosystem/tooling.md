@@ -1,5 +1,6 @@
 ---
 title: Tooling
+seo_title: "Engineering Tools in the Kujo Ecosystem"
 description: Supporting tools for execution, evidence, web operations, editorial production, review, and release gates.
 template: docs
 section: Ecosystem

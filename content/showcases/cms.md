@@ -1,5 +1,6 @@
 ---
 title: CMS
+seo_title: "Kujo CMS: Extensible Content Backend"
 description: A framework-neutral content backend with first-class administration, extensions, SEO, identity, AI abilities, MCP, and WebMCP.
 template: docs
 section: Showcases

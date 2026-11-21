@@ -1,5 +1,6 @@
 ---
 title: Evidence and run history
+seo_title: "Capture Evidence and Run History in Kujo"
 description: Preserve the receipt, failure bundle, usage, and handoff that explain what happened.
 custom_url: evidence-and-run-history
 template: docs

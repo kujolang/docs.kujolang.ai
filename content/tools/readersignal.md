@@ -1,5 +1,6 @@
 ---
 title: ReaderSignal
+seo_title: "ReaderSignal: Privacy-Bounded Audience Feedback"
 description: Record privacy-bounded audience measurements, feedback, comparisons, and learning.
 template: docs
 section: Tools

@@ -1,5 +1,6 @@
 ---
 title: CaseFile
+seo_title: "CaseFile: Reproducible Failure Evidence"
 description: Capture a failure as a reproducible evidence bundle.
 template: docs
 section: Tools

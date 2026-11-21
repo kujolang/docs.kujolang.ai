@@ -1,5 +1,6 @@
 ---
 title: Dossier
+seo_title: "Dossier: Claim and Source Verification"
 description: Preserve claims, sources, evidence, quotations, consent, rights, and freshness.
 template: docs
 section: Tools

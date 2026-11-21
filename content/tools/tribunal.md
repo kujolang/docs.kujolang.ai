@@ -1,5 +1,6 @@
 ---
 title: Tribunal
+seo_title: "Tribunal: Adversarial Decision Review"
 description: Turn consequential proposals into adversarial, replayable decision evidence.
 template: docs
 section: Tools

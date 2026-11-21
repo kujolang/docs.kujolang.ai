@@ -1,5 +1,6 @@
 ---
 title: Workflows and approvals
+seo_title: "Workflow Orchestration and Human Approvals in Kujo"
 description: Turn a sequence of steps into bounded, resumable, and auditable work.
 custom_url: workflows-and-approvals
 template: docs

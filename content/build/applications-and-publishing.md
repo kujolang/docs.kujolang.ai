@@ -1,5 +1,6 @@
 ---
 title: Applications and publishing
+seo_title: "Build and Publish Web Applications with Kujo"
 description: Choose a copyable application surface for chat, APIs, content, or deterministic static publishing.
 custom_url: applications-and-publishing
 template: docs

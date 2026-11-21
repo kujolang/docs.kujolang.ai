@@ -1,5 +1,6 @@
 ---
 title: Scout
+seo_title: "Scout: Codebase Maps and Agent Context"
 description: Build a structured map of an unfamiliar repository.
 template: docs
 section: Tools

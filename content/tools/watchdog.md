@@ -1,6 +1,8 @@
 ---
 title: Watchdog
+seo_title: "Watchdog: AI Telemetry, Costs and Request Logs"
 description: Observe AI requests, tools, costs, latency, errors, and audit events.
+seo_description: "Inspect local AI telemetry with Watchdog. Track provider requests, model and tool calls, token usage, costs, latency, and errors."
 template: docs
 section: Tools
 nav_title: Watchdog

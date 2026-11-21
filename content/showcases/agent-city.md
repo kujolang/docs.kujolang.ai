@@ -1,5 +1,6 @@
 ---
 title: Agent City
+seo_title: "Agent City: Local Agent Activity and Replay"
 description: Run a local agent task, follow observed work through a pixel-art city, and review the result or replay its evidence.
 template: docs
 section: Showcases

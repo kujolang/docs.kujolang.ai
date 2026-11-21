@@ -1,5 +1,6 @@
 ---
 title: Showcase Directory
+seo_title: "Kujo Showcase Repositories and Demos"
 description: Proof applications demonstrating complete local workflows and product surfaces.
 template: docs
 section: Ecosystem

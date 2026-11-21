@@ -1,5 +1,6 @@
 ---
 title: VersionSeal
+seo_title: "VersionSeal: Approvals Bound to Artifact Checksums"
 description: Bind human approval and authority to an exact checksum-verified version.
 template: docs
 section: Tools

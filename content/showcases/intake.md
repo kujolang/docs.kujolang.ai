@@ -1,5 +1,6 @@
 ---
 title: Intake
+seo_title: "Intake: Policy-Gated Work Intake"
 description: Normalize inbound work, route it through policy, and require approval before external effects.
 template: docs
 section: Showcases

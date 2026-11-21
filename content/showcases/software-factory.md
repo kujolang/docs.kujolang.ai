@@ -1,5 +1,6 @@
 ---
 title: Software Factory
+seo_title: "Software Factory: Verify Agent-Built Changes"
 description: Turn a software brief or GitHub issue into a locally tested candidate with evidence you can review and verify offline.
 template: docs
 section: Showcases

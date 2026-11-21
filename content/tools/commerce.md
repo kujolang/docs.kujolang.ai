@@ -1,5 +1,6 @@
 ---
 title: Commerce
+seo_title: "Kujo Commerce: Hosted Checkout and Payment Events"
 description: Add hosted checkout, verified payment events, and optional durable Square payment workflows to static or dynamic sites.
 template: docs
 section: Tools

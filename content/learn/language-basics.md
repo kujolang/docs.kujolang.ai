@@ -1,5 +1,6 @@
 ---
 title: Language basics
+seo_title: "Kujo Syntax: Values, Functions and Modules"
 description: Learn the small set of Kujo syntax and program shapes needed to read a real file.
 custom_url: language-basics
 template: docs

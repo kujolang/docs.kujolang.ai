@@ -1,5 +1,6 @@
 ---
 title: Concord
+seo_title: "Concord: Detect Documentation and Artifact Drift"
 description: Find drift across code, docs, examples, specs, and generated artifacts.
 template: docs
 section: Tools

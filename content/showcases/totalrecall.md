@@ -1,5 +1,6 @@
 ---
 title: TotalRecall
+seo_title: "TotalRecall: Local-First Activity Ingestion"
 description: A local-first ingestion showcase for meetings, chat exports, Slack threads, and GitHub activity.
 template: docs
 section: Showcases

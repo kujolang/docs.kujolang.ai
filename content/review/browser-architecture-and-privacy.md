@@ -1,5 +1,6 @@
 ---
 title: Browser, architecture, and privacy checks
+seo_title: "Browser, Architecture and Privacy Checks in Kujo"
 description: Keep browser evidence, dependency boundaries, and redaction in the same release conversation.
 custom_url: browser-architecture-and-privacy
 template: docs

@@ -1,5 +1,6 @@
 ---
 title: ChangeBucket
+seo_title: "ChangeBucket: Measure Code Change Footprint"
 description: Measure change footprint, categories, and blast radius.
 template: docs
 section: Tools

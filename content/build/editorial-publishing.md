@@ -1,5 +1,6 @@
 ---
 title: Editorial publishing
+seo_title: "Editorial Publishing Workflows with Kujo"
 description: Move a commissioned idea through evidence, review, packaging, approval, publication, and learning.
 custom_url: editorial-publishing
 template: docs

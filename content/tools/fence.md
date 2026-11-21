@@ -1,5 +1,6 @@
 ---
 title: Fence
+seo_title: "Fence: Architecture and Import Boundaries"
 description: Check architecture boundaries and import rules.
 template: docs
 section: Tools

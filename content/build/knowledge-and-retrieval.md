@@ -1,5 +1,6 @@
 ---
 title: Knowledge and retrieval
+seo_title: "Build Retrieval and RAG Pipelines with Kujo"
 description: Ingest local knowledge and answer with namespaces, citations, and offline fallbacks.
 custom_url: knowledge-and-retrieval
 template: docs

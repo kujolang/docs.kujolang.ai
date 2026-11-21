@@ -1,5 +1,6 @@
 ---
 title: RunLedger
+seo_title: "RunLedger: Agent Run Receipts and Costs"
 description: Record run metadata, usage, cost, verdicts, and follow-ups.
 template: docs
 section: Tools

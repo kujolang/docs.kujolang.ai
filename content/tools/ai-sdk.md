@@ -1,5 +1,6 @@
 ---
 title: AI SDK
+seo_title: "Kujo AI SDK: Chat, Embeddings and Providers"
 description: Use normalized chat and embedding contracts with fixtures, retries, and redaction.
 template: docs
 section: Tools

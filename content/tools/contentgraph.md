@@ -1,5 +1,6 @@
 ---
 title: ContentGraph
+seo_title: "ContentGraph: Map Content and Internal Links"
 description: Build an inspectable graph of content relationships, clusters, gaps, and link opportunities.
 template: docs
 section: Tools

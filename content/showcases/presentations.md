@@ -1,5 +1,6 @@
 ---
 title: Presentations
+seo_title: "Browser-Native Presentations with Kujo"
 description: Browser-native slide decks with static routes, reading and print editions, presenter tools, and optional motion.
 template: docs
 section: Showcases

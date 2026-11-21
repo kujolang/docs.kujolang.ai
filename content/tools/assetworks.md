@@ -1,5 +1,6 @@
 ---
 title: AssetWorks
+seo_title: "AssetWorks: Media Planning and Provenance"
 description: Plan media assets and preserve provenance, accessibility records, and checksums.
 template: docs
 section: Tools

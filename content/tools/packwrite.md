@@ -1,5 +1,6 @@
 ---
 title: PackWrite
+seo_title: "PackWrite: Agent Prompts and Execution Packs"
 description: Compile a repository mega prompt and bounded context into deterministic execution packs for implementation agents and reviewers.
 template: docs
 section: Tools

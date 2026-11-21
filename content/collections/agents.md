@@ -1,5 +1,6 @@
 ---
 title: Agents
+seo_title: "Kujo Agents and Role Profiles"
 description: Reusable role contracts, chain of command, and evidence expectations.
 template: docs
 section: Collections

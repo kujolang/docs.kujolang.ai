@@ -1,5 +1,6 @@
 ---
 title: Skills
+seo_title: "Kujo Agent Skills for Development Workflows"
 description: Install and use the 135 Kujo Skills in v0.7.1, including development, WebOps, VideoOps, and ten HyperFrames video styles.
 template: docs
 section: Collections

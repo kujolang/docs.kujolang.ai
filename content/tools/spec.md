@@ -1,5 +1,6 @@
 ---
 title: Spec
+seo_title: "Kujo Spec: Structured Task Contracts"
 description: Turn a request into a structured, checkable task contract.
 template: docs
 section: Tools

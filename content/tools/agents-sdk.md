@@ -1,5 +1,6 @@
 ---
 title: Agents SDK
+seo_title: "Kujo Agents SDK: Tools, Handoffs and Tracing"
 description: Build agents with tools, approvals, handoffs, tracing, stores, and budgets.
 template: docs
 section: Tools

@@ -1,5 +1,6 @@
 ---
 title: Web operations
+seo_title: "Website Operations and QA with Kujo"
 description: Move from site source to crawl evidence, search data, content relationships, browser proof, and bounded fixes.
 custom_url: web-operations
 template: docs

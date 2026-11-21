@@ -1,5 +1,6 @@
 ---
 title: Leash
+seo_title: "Leash: Local AI Agent Supervision"
 description: Supervise local AI agents through policy-gated approvals and a mobile control plane.
 template: docs
 section: Tools

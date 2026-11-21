@@ -1,5 +1,6 @@
 ---
 title: Ability
+seo_title: "Ability: Portable Operation Contracts"
 description: Define portable operation contracts, validate cross-language digests, verify signed packs offline, and test approvals with a local fixture kit.
 template: docs
 section: Tools

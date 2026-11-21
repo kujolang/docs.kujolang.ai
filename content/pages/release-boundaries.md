@@ -1,5 +1,6 @@
 ---
 title: Release boundaries
+seo_title: "Kujo Release Status and Support Boundaries"
 description: Read the difference between release-ready within scope, preview, dogfood, and technical showcase.
 custom_url: release-boundaries
 template: docs

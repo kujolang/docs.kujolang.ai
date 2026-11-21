@@ -1,6 +1,8 @@
 ---
 title: Source
+seo_title: "Source: Git Proposals and Verified Code Review"
 description: Run Source 0.2.0 to connect Git proposals with tasks, agent sessions, evidence and authorized review decisions.
+seo_description: "Connect Git proposals with tasks, agent sessions, and review evidence. Follow the setup, verification, and recovery workflows for Source."
 template: docs
 section: Tools
 nav_title: Source
@@ -76,7 +78,11 @@ For authenticated submissions to PostgreSQL-backed instances, retain a unique ke
 
 ```bash
 node /path/to/source/bin/source.js submit --submission-key feature-123 --intent "Add feature"
-# After a lost response, read the committed original result without fetching or pushing.
+```
+
+After a lost response, read the committed original result without fetching or pushing:
+
+```bash
 node /path/to/source/bin/source.js submit --submission-key feature-123 --recover
 ```
 

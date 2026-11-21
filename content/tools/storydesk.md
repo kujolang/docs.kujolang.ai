@@ -1,5 +1,6 @@
 ---
 title: StoryDesk
+seo_title: "StoryDesk: Editorial Planning and Handoffs"
 description: Plan editorial work with immutable ideas, commissions, assignments, handoffs, and queues.
 template: docs
 section: Tools

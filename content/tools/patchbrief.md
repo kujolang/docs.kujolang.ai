@@ -1,5 +1,6 @@
 ---
 title: PatchBrief
+seo_title: "PatchBrief: Git Diff Summaries and Handoffs"
 description: Turn a diff into a reviewable summary and handoff.
 template: docs
 section: Tools

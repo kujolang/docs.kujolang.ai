@@ -1,5 +1,6 @@
 ---
 title: CRUD API Showcase
+seo_title: "Kujo CRUD API with SQLite and a Frontend Playground"
 description: A SQLite API and frontend playground showing auth strategies, recovery patterns, and contracts.
 template: docs
 section: Showcases

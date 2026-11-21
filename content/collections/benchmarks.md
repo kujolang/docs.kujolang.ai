@@ -1,5 +1,6 @@
 ---
 title: Benchmarks
+seo_title: "Reproducible Kujo Benchmarks"
 description: Benchmark methodology, fixtures, scorecards, and reproducibility limits.
 template: docs
 section: Collections

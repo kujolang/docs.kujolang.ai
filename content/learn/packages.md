@@ -1,5 +1,6 @@
 ---
 title: Packages with Kennel
+seo_title: "Manage Kujo Packages with Kennel"
 description: Keep manifests, lockfiles, source policy, and trust decisions deterministic.
 custom_url: packages
 template: docs

@@ -1,6 +1,8 @@
 ---
 title: Choose a path
+seo_title: "Choose a Kujo Learning or Build Path"
 description: Start with an intent and one small next step instead of browsing the whole ecosystem.
+seo_description: "Find the Kujo guide for your next task, from learning syntax and installing packages to building agents, publishing sites, and reviewing changes."
 custom_url: choose-a-path
 template: docs
 section: Start here

@@ -1,5 +1,6 @@
 ---
 title: Muzzle
+seo_title: "Muzzle: Quiet Command Workflows and Logs"
 description: Run noisy workflows quietly while preserving complete logs and summaries.
 template: docs
 section: Tools
@@ -44,7 +45,11 @@ Muzzle **v1.1.3** is the current release. With [Kennel](/tools/kennel/) installe
 
 ```bash
 kennel tool install muzzle
-# Update an existing unpinned installation:
+```
+
+To update an existing unpinned installation:
+
+```bash
 kennel tool update muzzle
 muzzle version
 ```

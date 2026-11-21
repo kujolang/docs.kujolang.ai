@@ -1,5 +1,6 @@
 ---
 title: Redact
+seo_title: "Redact: Reviewable Text and Markdown Redaction"
 description: Produce deterministic, review-required redactions for local text and Markdown.
 template: docs
 section: Tools

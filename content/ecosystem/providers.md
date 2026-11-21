@@ -1,5 +1,6 @@
 ---
 title: Providers
+seo_title: "Kujo AI Provider Directory and Presets"
 description: Find 35 Kujo integrations for local inference, hosted models, media, embeddings, and reranking.
 template: docs
 section: Ecosystem

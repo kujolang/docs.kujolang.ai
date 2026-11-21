@@ -1,5 +1,6 @@
 ---
 title: SearchBridge
+seo_title: "SearchBridge: SEO and Analytics Data Access"
 description: Fetch normalized search, analytics, page-performance, backlink, keyword, and indexing evidence through bounded provider contracts.
 template: docs
 section: Tools

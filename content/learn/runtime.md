@@ -1,5 +1,6 @@
 ---
 title: How the runtime works
+seo_title: "Kujo Runtime: VM Execution and Interpreter Fallback"
 description: Understand Kujo VM execution, interpreter fallback, isolated imports, native scripting APIs, and platform requirements.
 custom_url: runtime
 template: docs

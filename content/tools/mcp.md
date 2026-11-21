@@ -1,5 +1,6 @@
 ---
 title: MCP
+seo_title: "Kujo MCP: Generate and Configure MCP Servers"
 description: Generate guarded MCP servers with roots, limits, auth, and safety tiers.
 template: docs
 section: Tools

@@ -1,5 +1,6 @@
 ---
 title: Repository-owned Agent Projects
+seo_title: "Build a Repository-Owned Kujo Agent Project"
 description: Install Kujo's agent platform, create a repository-owned agent, and prove its local lifecycle.
 custom_url: owned-agent-projects
 template: docs

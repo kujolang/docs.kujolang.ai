@@ -1,5 +1,6 @@
 ---
 title: Eval
+seo_title: "Kujo Eval: Deterministic Acceptance Checks"
 description: Run deterministic acceptance checks locally or in CI.
 template: docs
 section: Tools

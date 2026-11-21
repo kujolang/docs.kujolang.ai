@@ -1,5 +1,6 @@
 ---
 title: SSG
+seo_title: "Kujo SSG: Markdown-to-Static-Site Publishing"
 description: Deterministic Markdown-to-site publishing with templates, feeds, sitemap, and llms.txt.
 template: docs
 section: Showcases

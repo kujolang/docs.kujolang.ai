@@ -1,5 +1,6 @@
 ---
 title: Core / Foundation
+seo_title: "Kujo Core Language and Runtime"
 description: The Kujo runtime, package, execution, and collaboration foundation.
 template: docs
 section: Ecosystem

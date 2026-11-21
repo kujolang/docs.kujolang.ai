@@ -1,5 +1,6 @@
 ---
 title: Security model
+seo_title: "Kujo Security Model and Capability Gates"
 description: Understand capability gates, local boundaries, secrets, network access, and safe execution wording.
 custom_url: security
 template: docs

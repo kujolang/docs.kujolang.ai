@@ -1,5 +1,6 @@
 ---
 title: Ecosystem releases
+seo_title: "Kujo Ecosystem Versions and Release Status"
 description: Current published Kujo ecosystem versions, recent source changes, and explicit installation boundaries.
 custom_url: releases
 template: docs
@@ -86,7 +87,7 @@ See the [1.8.0 release and checksums](https://github.com/kujolang/kujo/releases/
 | [kujo-pi](https://github.com/kujolang/kujo-pi) | [v1.2.1](https://github.com/kujolang/kujo-pi/releases/tag/v1.2.1) | 2026-10-21 |
 | [kujo-skills](https://github.com/kujolang/kujo-skills) | [v0.7.1](https://github.com/kujolang/kujo-skills/releases/tag/v0.7.1) | 2026-10-22 |
 | [kujo-ssg-webmcp](https://github.com/robertdevore/kujo-ssg-webmcp) | [v1.0.0](https://github.com/robertdevore/kujo-ssg-webmcp/releases/tag/v1.0.0) | 2026-10-22 |
-| [kujo-videoops](https://github.com/kujolang/kujo-videoops) | [v0.3.1](https://github.com/kujolang/kujo-videoops/releases/tag/v0.3.1) | 2026-10-22 |
+| kujo-videoops (private) | v0.3.1 | 2026-10-22 |
 | [kujo-workflows](https://github.com/kujolang/kujo-workflows) | [v0.6.2](https://github.com/kujolang/kujo-workflows/releases/tag/v0.6.2) | 2026-10-22 |
 | [lens](https://github.com/kujolang/lens) | [v1.1.1](https://github.com/kujolang/lens/releases/tag/v1.1.1) | 2026-10-22 |
 | [mcp](https://github.com/kujolang/mcp) | [v1.3.3](https://github.com/kujolang/mcp/releases/tag/v1.3.3) | 2026-10-22 |

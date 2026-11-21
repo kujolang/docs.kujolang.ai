@@ -1,6 +1,8 @@
 ---
 title: Reference
+seo_title: "Kujo Language, CLI and Configuration Reference"
 description: Find CLI, language, standard-library, configuration, and generated source reference surfaces.
+seo_description: "Find Kujo language and standard-library documentation, CLI commands, configuration, and generated runtime references."
 custom_url: reference
 template: docs
 section: Reference

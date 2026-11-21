@@ -1,5 +1,6 @@
 ---
 title: ShipCheck
+seo_title: "ShipCheck: Release Readiness Checks"
 description: Scan release readiness and produce a gate report.
 template: docs
 section: Tools

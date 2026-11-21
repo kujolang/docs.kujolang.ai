@@ -1,5 +1,6 @@
 ---
 title: GalleyPack
+seo_title: "GalleyPack: Verified Editorial Production Packages"
 description: Bind editorial artifacts into versioned, checksum-backed production packages.
 template: docs
 section: Tools

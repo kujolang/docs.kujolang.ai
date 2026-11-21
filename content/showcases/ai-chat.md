@@ -1,5 +1,6 @@
 ---
 title: AI Chat
+seo_title: "AI Chat: Local Multi-Provider Agent Workspace"
 description: A local multi-provider agent workspace with live code review, durable supervision, isolated worktrees, scoped tools, and persistent chat tabs.
 template: docs
 section: Showcases

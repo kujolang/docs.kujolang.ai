@@ -1,5 +1,6 @@
 ---
 title: AI and agents
+seo_title: "Build AI Applications and Agents with Kujo"
 description: Move from a repository-owned agent or normalized model call to tools, approvals, handoffs, and local state.
 custom_url: ai-and-agents
 template: docs

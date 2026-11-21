@@ -1,5 +1,6 @@
 ---
 title: Relay
+seo_title: "Relay: Bounded Agent Missions and Evidence"
 description: Compose and run bounded agent missions with lifecycle control and verifiable evidence.
 template: docs
 section: Tools

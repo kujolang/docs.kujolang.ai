@@ -1,5 +1,6 @@
 ---
 title: Capabilities and safe execution
+seo_title: "Capability-Based Execution in Kujo"
 description: Grant only the filesystem, clock, network, or process access a local task actually needs.
 custom_url: capabilities
 template: docs

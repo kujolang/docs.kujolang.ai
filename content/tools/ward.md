@@ -1,5 +1,6 @@
 ---
 title: Ward
+seo_title: "Ward: Dependabot Alert Triage"
 description: Monitor Dependabot alerts locally and prepare reviewable remediation plans.
 template: docs
 section: Tools

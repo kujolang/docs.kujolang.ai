@@ -1,5 +1,6 @@
 ---
 title: Workcell
+seo_title: "Workcell: Isolated Kujo and Agent Workspaces"
 description: Run bounded Kujo and agent workflows in disposable Docker or Podman workspaces.
 template: docs
 section: Tools

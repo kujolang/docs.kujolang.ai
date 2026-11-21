@@ -1,6 +1,8 @@
 ---
 title: Support
+seo_title: "Kujo Support and Issue Reporting"
 description: Find the right place to ask for help, report a problem, or verify a local failure.
+seo_description: "Find where to ask Kujo questions, report bugs, and gather reproducible evidence for a local runtime or tool failure."
 custom_url: support
 template: docs
 section: Reference

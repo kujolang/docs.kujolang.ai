@@ -1,5 +1,6 @@
 ---
 title: RAG
+seo_title: "Kujo RAG: Local Retrieval and Citations"
 description: Build local retrieval flows with namespaces, citations, and offline fallbacks.
 template: docs
 section: Tools

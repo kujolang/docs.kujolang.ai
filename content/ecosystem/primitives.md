@@ -1,5 +1,6 @@
 ---
 title: Primitives
+seo_title: "Kujo AI, Agent and Retrieval Primitives"
 description: Reusable contracts for agents, evaluation, retrieval, orchestration, privacy, decisions, boundaries, and supervision.
 template: docs
 section: Ecosystem

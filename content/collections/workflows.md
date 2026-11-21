@@ -1,5 +1,6 @@
 ---
 title: Workflows
+seo_title: "Reusable Kujo Workflows"
 description: Browse runnable workflow packs and the artifact each workflow leaves behind.
 template: docs
 section: Collections

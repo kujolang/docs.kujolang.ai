@@ -1,5 +1,6 @@
 ---
 title: Cinch
+seo_title: "Cinch: Local Development Harness"
 description: A local development harness for files, Git, commands, AI context, tools, and proof.
 template: docs
 section: Showcases

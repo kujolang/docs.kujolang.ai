@@ -1,5 +1,6 @@
 ---
 title: Quality and release gates
+seo_title: "Quality Checks and Release Gates in Kujo"
 description: Check drift, boundaries, release readiness, browser behavior, and sensitive values before shipping.
 custom_url: quality-and-release-gates
 template: docs

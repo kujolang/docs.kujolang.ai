@@ -1,5 +1,6 @@
 ---
 title: Kennel
+seo_title: "Kennel: Kujo Package Manager and Lockfiles"
 description: Manage deterministic manifests, dependencies, lockfiles, and trust policy.
 template: docs
 section: Tools

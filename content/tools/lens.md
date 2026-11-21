@@ -1,5 +1,6 @@
 ---
 title: Lens
+seo_title: "Lens: Browser QA and Accessibility Checks"
 description: Review browser behavior with screenshots, accessibility, links, and flows.
 template: docs
 section: Tools

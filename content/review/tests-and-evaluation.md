@@ -1,5 +1,6 @@
 ---
 title: Tests and evaluation
+seo_title: "Test and Evaluate Kujo Projects"
 description: Run deterministic acceptance checks locally or in CI and keep the expected result explicit.
 custom_url: tests-and-evaluation
 template: docs
