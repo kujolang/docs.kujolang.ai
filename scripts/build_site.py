@@ -20,15 +20,43 @@ ROOT = Path(__file__).resolve().parents[1]
 SSG_ROOT = Path(os.environ.get("SSG_ROOT", ROOT.parent / "ssg")).resolve()
 SECTIONS = ("learn", "build", "review", "tools", "showcases", "collections", "ecosystem")
 KUJO_BIN = os.environ.get("KUJO_BIN", "kujo")
-SECTION_DESCRIPTIONS = {
-    "learn": "Learn Kujo syntax, runtime behavior, packages, capabilities, AI, and editor support.",
-    "build": "Build applications, agents, retrieval systems, workflows, and publishing systems with Kujo.",
-    "review": "Review Kujo tests, evidence, architecture, privacy, and release gates.",
-    "tools": "Use Kujo tools for agents, orchestration, evidence, quality, publishing, and operations.",
-    "showcases": "Explore complete Kujo applications and local-first workflow demonstrations.",
-    "collections": "Browse Kujo workflows, skills, agents, and reproducible benchmarks.",
-    "ecosystem": "Understand the Kujo runtime, providers, primitives, tooling, and showcase ecosystem.",
+LANDING_METADATA = {
+    "/": (
+        "Kujo Docs: Programming Language and Local-First AI",
+        "Learn the Kujo programming language, install the CLI, run your first program, and build local-first AI applications and repository-owned agents.",
+    ),
+    "/learn/": (
+        "Learn Kujo: Language, Runtime and Packages",
+        "Learn Kujo syntax, VM execution, capability gates, Kennel packages, editor support, and AI runtime primitives.",
+    ),
+    "/build/": (
+        "Build with Kujo: Agents, Apps and Workflows",
+        "Build repository-owned agents, web applications, retrieval pipelines, and approval-gated workflows with Kujo.",
+    ),
+    "/review/": (
+        "Review Kujo Projects: Tests, Evidence and Release Gates",
+        "Verify Kujo projects with deterministic tests, evaluation suites, run evidence, architecture checks, and release gates.",
+    ),
+    "/tools/": (
+        "Kujo Tool Directory: Engineering and Agent Tools",
+        "Browse Kujo tools for agent development, workflow orchestration, software quality, publishing, and operations.",
+    ),
+    "/showcases/": (
+        "Kujo Showcases: Local-First Apps and Repositories",
+        "Explore working Kujo projects for AI chat, agent replay, APIs, content management, static publishing, and more.",
+    ),
+    "/collections/": (
+        "Kujo Collections: Workflows, Skills, Agents and Benchmarks",
+        "Browse reusable Kujo workflows, agent skills, role profiles, and reproducible benchmarks.",
+    ),
+    "/ecosystem/": (
+        "Kujo Ecosystem: Runtime, Providers and Tools",
+        "Explore the Kujo language and runtime, model providers, AI and agent primitives, engineering tools, and release versions.",
+    ),
 }
+
+COLLECTION_ROUTES = {*LANDING_METADATA, "/reference/", "/ecosystem/providers/", "/ecosystem/showcases/"}
+GENERAL_PAGES = {"/choose-a-path/", "/release-boundaries/", "/start-here/", "/support/"}
 
 
 DEPARTURE_MONO_CSS = """/* Kujo Docs typography: local Site Kit asset. */
@@ -87,7 +115,7 @@ def frontmatter(path: Path) -> dict[str, object]:
 
 
 def routes() -> list[tuple[str, str, str]]:
-    found: list[tuple[str, str, str]] = [("/", "Kujo Docs", "The shortest path from language basics to reviewable, local-first software.")]
+    found = [(route, title, description) for route, (title, description) in LANDING_METADATA.items()]
     for path in sorted((ROOT / "content").rglob("*.md")):
         relative = path.relative_to(ROOT / "content")
         meta = frontmatter(path)
@@ -98,9 +126,9 @@ def routes() -> list[tuple[str, str, str]]:
             slug = f"{relative.parts[0]}/{slug}"
         if relative.parts[0] == "posts":
             slug = f"updates/{slug}"
-        found.append((f"/{slug}/", str(meta.get("title") or path.stem), str(meta.get("description") or "")))
-    for section in SECTIONS:
-        found.append((f"/{section}/", section.title(), f"Kujo {section} documentation."))
+        title = str(meta.get("title") or path.stem)
+        description = str(meta.get("seo_description") or meta.get("description") or "")
+        found.append((f"/{slug}/", title, description))
     return sorted(set(found), key=lambda item: item[0])
 
 
@@ -167,8 +195,26 @@ def merge_webmcp_indexes(output: Path, section_indexes: list[Path]) -> None:
     index_path.write_text(json.dumps(document, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n", encoding="utf-8")
 
 
-def remove_placeholder_authors(document: str) -> str:
-    """Omit the generic SSG's unknown-person placeholder, preserving real authors."""
+def finalize_metadata(document: str, route: str) -> str:
+    """Supply docs landing metadata and classify SSG-generated structured data."""
+    head, separator, body = document.partition("</head>")
+    if not separator:
+        raise ValueError(f"missing HTML head for {route}")
+    if route in LANDING_METADATA:
+        title, description = LANDING_METADATA[route]
+        browser_title = title if route == "/" else f"{title} | Kujo Docs"
+        head = re.sub(r"<title>[^<]*</title>", lambda _: f"<title>{escape(browser_title)}</title>", head)
+        for tag in ("og:title", "twitter:title"):
+            head = re.sub(rf'({tag}" content=")[^"]*', lambda match: match[1] + escape(title), head)
+        for tag in ("description", "og:description", "twitter:description"):
+            head = re.sub(rf'("{tag}" content=")[^"]*', lambda match: match[1] + escape(description), head)
+
+    if route == "/404.html":
+        head = re.sub(r'\t(?:<link rel="canonical"[^>]*>|<meta property="og:url"[^>]*>)\n', "", head)
+        head += '\t<meta name="robots" content="noindex">\n'
+    elif route in COLLECTION_ROUTES:
+        head = head.replace('property="og:type" content="article"', 'property="og:type" content="website"')
+
     def clean(value: object) -> None:
         if isinstance(value, dict):
             author = value.get("author")
@@ -181,17 +227,36 @@ def remove_placeholder_authors(document: str) -> str:
                 clean(child)
 
     def replace(match: re.Match[str]) -> str:
+        if route == "/404.html":
+            return ""
         value = json.loads(match.group("body"))
         clean(value)
-        body = json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
-        return match.group("open") + body + match.group("close")
+        if route in LANDING_METADATA:
+            title, description = LANDING_METADATA[route]
+            value.update(name=title, description=description)
+        if route == "/":
+            value["@type"] = "WebSite"
+            value["name"] = "Kujo Docs"
+        elif route in COLLECTION_ROUTES:
+            value["@type"] = "CollectionPage"
+        elif route in GENERAL_PAGES:
+            value["@type"] = "WebPage"
+        else:
+            value["@type"] = "TechArticle"
+            value["headline"] = value["name"]
+        if value["@type"] != "TechArticle":
+            value.pop("headline", None)
+        value["publisher"] = {"@type": "Organization", "name": "Kujo", "url": "https://kujolang.ai/"}
+        structured_data = json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+        return match.group("open") + structured_data + match.group("close")
 
-    return re.sub(
+    head = re.sub(
         r'(?P<open><script\b[^>]*\btype=[\'"]application/ld\+json[\'"][^>]*>)(?P<body>.*?)(?P<close></script\s*>)',
         replace,
-        document,
+        head,
         flags=re.DOTALL | re.IGNORECASE,
     )
+    return head + separator + body
 
 
 def finalize_html(output: Path) -> None:
@@ -248,12 +313,11 @@ def finalize_html(output: Path) -> None:
         for marker, value in markers.items():
             html = html.replace(marker, escape(value))
         relative = path.relative_to(output)
-        if len(relative.parts) == 2 and relative.name == "index.html" and relative.parts[0] in SECTION_DESCRIPTIONS:
-            section_description = SECTION_DESCRIPTIONS[relative.parts[0]]
-            html = html.replace(
-                "The shortest path from language basics to reviewable, local-first software.",
-                section_description,
-            )
+        if relative.name == "index.html":
+            route = "/" if relative.parent == Path(".") else f"/{relative.parent.as_posix()}/"
+        else:
+            route = f"/{relative.as_posix()}"
+        html = finalize_metadata(html, route)
         html = empty_prerequisites.sub("", html)
         html = section_badge.sub("", html)
         html = listing_link.sub(
@@ -261,7 +325,6 @@ def finalize_html(output: Path) -> None:
             html,
         )
         html = add_heading_ids(html)
-        html = remove_placeholder_authors(html)
         if path == output / "404.html":
             for relative, absolute in (
                 ('href="assets/', 'href="/assets/'),
