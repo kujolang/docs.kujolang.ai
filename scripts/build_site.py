@@ -11,6 +11,7 @@ import os
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 from pathlib import Path
 from urllib.parse import quote
@@ -136,7 +137,8 @@ def write_aux(output: Path, site_url: str) -> None:
     items = routes()
     sitemap = ["<?xml version=\"1.0\" encoding=\"UTF-8\"?>", '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for route, _, _ in items:
-        sitemap.append(f"  <url><loc>{site_url.rstrip('/')}{quote(route)}</loc></url>")
+        location = escape(f"{site_url.rstrip('/')}{quote(route)}")
+        sitemap.append(f"  <url><loc>{location}</loc></url>")
     sitemap.append("</urlset>")
     (output / "sitemap.xml").write_text("\n".join(sitemap) + "\n", encoding="utf-8")
 
@@ -339,17 +341,32 @@ def finalize_html(output: Path) -> None:
         path.write_text(html, encoding="utf-8")
 
 
-def main() -> int:
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--site-url", default="https://docs.kujolang.ai")
-    args = parser.parse_args()
+def publish_output(staged: Path, output: Path) -> None:
+    lock = output.with_name(".output-publish-lock")
+    try:
+        lock.mkdir()
+    except FileExistsError as error:
+        raise RuntimeError(f"Another publication holds {lock}") from error
 
-    output = ROOT / "output"
-    if output.is_symlink():
-        raise RuntimeError(f"Refusing to replace symlinked output directory: {output}")
-    if output.exists():
-        shutil.rmtree(output)
+    previous = output.with_name(f"{staged.parent.name}-previous")
+    try:
+        if output.is_symlink() or (output.exists() and not output.is_dir()):
+            raise RuntimeError(f"Refusing to replace non-directory output: {output}")
+        if output.exists():
+            output.rename(previous)
+        try:
+            staged.rename(output)
+        except BaseException:
+            if previous.exists():
+                previous.rename(output)
+            raise
+        if previous.exists():
+            shutil.rmtree(previous)
+    finally:
+        lock.rmdir()
 
+
+def build_site(output: Path, site_url: str) -> None:
     with tempfile.TemporaryDirectory(prefix="kujo-docs-build-") as temporary:
         temp_root = Path(temporary)
         section_indexes: list[Path] = []
@@ -359,7 +376,7 @@ def main() -> int:
             destination.mkdir(parents=True)
             for source in (ROOT / "content" / directory).glob("*.md"):
                 shutil.copy2(source, destination / source.name)
-        run_build(core_content, output, args.site_url, no_index=False, no_aux=False)
+        run_build(core_content, output, site_url, no_index=False, no_aux=False)
 
         for section in SECTIONS:
             section_content = temp_root / section
@@ -367,10 +384,8 @@ def main() -> int:
             for source in (ROOT / "content" / section).glob("*.md"):
                 shutil.copy2(source, section_content / section / source.name)
             section_output = temp_root / f"{section}-output"
-            run_build(section_content, section_output, args.site_url, no_index=True, no_aux=True)
-            section_index = section_output / ".well-known" / "kujo-site-index.json"
-            if section_index.is_file():
-                section_indexes.append(section_index)
+            run_build(section_content, section_output, site_url, no_index=True, no_aux=True)
+            section_indexes.append(section_output / ".well-known" / "kujo-site-index.json")
             for source in section_output.rglob("*"):
                 relative = source.relative_to(section_output)
                 if relative == Path(".well-known/kujo-site-index.json"):
@@ -389,12 +404,33 @@ def main() -> int:
             shutil.rmtree(blog_artifact)
 
     search_script = SSG_ROOT / "scripts" / "docs_search_index.py"
-    subprocess.run(["python3", str(search_script), "--content", str(ROOT / "content"), "--output", str(ROOT / "assets/js/docs-search-index.json"), "--site-url", args.site_url], cwd=ROOT, check=True)
-    shutil.copy2(ROOT / "assets/js/docs-search-index.json", output / "assets/js/docs-search-index.json")
+    subprocess.run(
+        [
+            sys.executable,
+            str(search_script),
+            "--content", str(ROOT / "content"),
+            "--output", str(output / "assets/js/docs-search-index.json"),
+            "--site-url", site_url,
+        ],
+        cwd=ROOT,
+        check=True,
+    )
     write_font_css(output)
     finalize_html(output)
-    write_aux(output, args.site_url)
+    write_aux(output, site_url)
     publish_favicons(output)
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--site-url", default="https://docs.kujolang.ai")
+    args = parser.parse_args()
+
+    output = ROOT / "output"
+    with tempfile.TemporaryDirectory(prefix=".output-build-", dir=ROOT) as temporary:
+        staged = Path(temporary) / "site"
+        build_site(staged, args.site_url)
+        publish_output(staged, output)
     print(json.dumps({"output": str(output), "routes": len(routes()), "sections": list(SECTIONS)}))
     return 0
 
