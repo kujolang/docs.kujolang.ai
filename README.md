@@ -1,6 +1,6 @@
 # Kujo Docs
 
-[![Version](https://img.shields.io/badge/version-1.4.7-black)](https://github.com/kujolang/docs.kujolang.ai)
+[![Version](https://img.shields.io/badge/version-1.4.8-black)](https://github.com/kujolang/docs.kujolang.ai)
 [![built with Kujo](https://img.shields.io/badge/built%20with-Kujo-white.svg)](https://github.com/kujolang/kujo)
 
 The official documentation site for the Kujo language and ecosystem, published at [docs.kujolang.ai](https://docs.kujolang.ai).
