@@ -96,3 +96,15 @@ assert error_page.field("robots") == "noindex"
 assert not error_page.canonicals and not error_page.schema
 assert all(urlsplit(url).path != "/404.html" for url in urls)
 print(f"Docs SEO metadata contract passed for {len(urls)} canonical pages and 404.html")
+
+search = json.loads((output / "assets/js/docs-search-index.json").read_text(encoding="utf-8"))
+search_urls = [item["url"] for item in search["items"]]
+assert search_urls and len(search_urls) == len(set(search_urls)), "invalid search inventory"
+assert set(search_urls) <= set(urls), "search includes a noncanonical page"
+assert all(f"/{item['route']}" == urlsplit(item["url"]).path for item in search["items"])
+
+webmcp = json.loads((output / ".well-known/kujo-site-index.json").read_text(encoding="utf-8"))
+webmcp_routes = [item["url"] for item in webmcp["items"]]
+assert webmcp_routes and len(webmcp_routes) == len(set(webmcp_routes)), "invalid WebMCP inventory"
+assert set(webmcp_routes) <= {urlsplit(url).path for url in urls}, "WebMCP includes a noncanonical page"
+print(f"Docs discovery contract passed for {len(search_urls)} search and {len(webmcp_routes)} WebMCP entries")

@@ -111,21 +111,29 @@
 		if (!panel) {
 			return;
 		}
+		panel.replaceChildren();
+		panel.classList.toggle('is-open', Boolean(query));
 		if (!query) {
-			panel.classList.remove('is-open');
-			panel.innerHTML = '';
 			return;
 		}
-		if (!items.length) {
-			panel.innerHTML = '<p class="docs-search-empty">No results found.</p>';
-			panel.classList.add('is-open');
-			return;
+		var results = document.createDocumentFragment();
+		items.slice(0, 8).forEach(function(item) {
+			var link = document.createElement('a');
+			var title = document.createElement('strong');
+			var description = document.createElement('span');
+			link.href = item.url;
+			title.textContent = item.title;
+			description.textContent = item.description || item.section || item.route;
+			link.append(title, description);
+			results.append(link);
+		});
+		if (!results.childElementCount) {
+			var empty = document.createElement('p');
+			empty.className = 'docs-search-empty';
+			empty.textContent = 'No results found.';
+			results.append(empty);
 		}
-		panel.innerHTML = items.slice(0, 8).map(function(item) {
-			var description = item.description || item.section || item.route || '';
-			return '<a href="' + item.url + '"><strong>' + item.title + '</strong><span>' + description + '</span></a>';
-		}).join('');
-		panel.classList.add('is-open');
+		panel.append(results);
 	};
 
 	var search = function(query) {
@@ -174,8 +182,21 @@
 	if (input && panel) {
 		fetch('/assets/js/docs-search-index.json')
 			.then(function(response) { return response.ok ? response.json() : {items: []}; })
-			.then(function(payload) { index = payload.items || []; })
-			.catch(function() { index = []; });
+			.then(function(payload) {
+				index = (Array.isArray(payload.items) ? payload.items : []).flatMap(function(item) {
+					if (!item || typeof item.title !== 'string' || typeof item.route !== 'string') {
+						return [];
+					}
+					var url = new URL('/' + item.route, window.location.origin);
+					return url.origin === window.location.origin ? [Object.assign({}, item, {url: url.href})] : [];
+				});
+			})
+			.catch(function() { index = []; })
+			.then(function() {
+				if (document.activeElement === input) {
+					render(search(input.value), input.value.trim());
+				}
+			});
 
 		input.addEventListener('input', function() {
 			render(search(input.value), input.value.trim());
