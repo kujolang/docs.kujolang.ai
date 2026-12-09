@@ -36,9 +36,9 @@ Import `src/ai_sdk.kujo` and `src/providers.kujo`. AI SDK is a library; it has n
 
 ## Configure an integration from source
 
-The AI SDK source registry gives all 35 integrations one setup entry point.
-The 20 packaged SDK drivers use their existing protocols, and five cloud or
-media packages return native clients for their own operations. Use the
+The AI SDK source registry gives all 75 integrations one setup entry point.
+The registry includes 34 built-in presets, 20 packaged SDK drivers, five
+packaged native clients, and 16 built-in native integrations. Use the
 [provider configuration guide](/ecosystem/providers/#configure-a-provider)
 for the source pin, install commands, credentials, and starter code.
 

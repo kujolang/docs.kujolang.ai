@@ -1,7 +1,7 @@
 ---
 title: Providers
 seo_title: "Kujo AI Provider Directory and Presets"
-description: Find 35 Kujo integrations for local inference, hosted models, media, embeddings, and reranking.
+description: Find 75 Kujo integrations for local inference, hosted models, media, embeddings, and reranking.
 template: docs
 section: Ecosystem
 nav_title: Providers
@@ -10,13 +10,13 @@ audience: developer
 difficulty: beginner
 status: source-backed inventory
 version: current
-last_updated: 2026-11-20
+last_updated: 2026-12-09
 previous: /learn/packages/
 next: /tools/ai-sdk/
 tags: [ecosystem, providers, ai, packages, LM Studio, vLLM, llama.cpp, SGLang, Moonshot AI, Kimi, MiniMax, SiliconFlow, Novita AI, Voyage AI, Jina AI]
 ---
 
-Kujo has 35 provider integrations. Choose a [standalone package](#choose-a-provider) or a [built-in AI SDK preset](#ai-sdk-presets) for local inference, hosted models, retrieval, or native jobs. Start every integration with the [same setup workflow](#configure-a-provider).
+Kujo has 75 provider integrations. Choose a [standalone package](#choose-a-provider), [built-in AI SDK preset](#ai-sdk-presets), or [native API operation](#native-api-operations). Start each integration with the [same setup workflow](#configure-a-provider).
 
 ## Choose a provider
 
@@ -56,13 +56,13 @@ Compare integrations and open their starters in the [Kujo Providers directory](h
 
 ## Configure a provider
 
-Use Kujo 1.9.0. From your application directory, check out the SDK source
+Use Kujo 1.10.0. From your application directory, check out the SDK source
 revision that includes the common provider registry. The published AI SDK
 1.2.0 package predates it.
 
 ```bash
 git clone https://github.com/kujolang/ai-sdk.git
-git -C ai-sdk checkout 43164526150d93f21209c0128d33de7ca9e77b6e
+git -C ai-sdk checkout 1ef5e8a8db0f936f143380e27ed0de2646b0b176
 export AI_SDK_ROOT="$PWD/ai-sdk"
 export KENNEL_SCRIPT=/path/to/kennel/kennel.kujo
 export KUJO_MODULE_PATH="$AI_SDK_ROOT/src:$PWD/kennel_packages"
@@ -83,17 +83,18 @@ first if you need to add a standalone package. [Kennel installation](https://ken
 | Packaged SDK drivers | Add the package and pass its provider factory to `configure_provider` | The same SDK chat or embedding call when the driver supports it |
 | Bedrock, Azure AI and Vertex AI | Pass the package client factory and cloud settings to `configure_provider` | Invoke the package's native model or deployment operation |
 | Replicate and fal.ai | Pass the package client factory to `configure_provider` | Submit a job, then check its status or cancel with its ID |
+| Built-in native operations | Configure the provider and create an SDK client | Call `request_registered_provider` with a listed action |
 
 For native clients, `configure_provider` returns the package client and
 selected model. For SDK calls it returns a provider dictionary for
-`create_client`. The [common configuration guide](https://github.com/kujolang/ai-sdk/blob/43164526150d93f21209c0128d33de7ca9e77b6e/docs/PROVIDER_SETUP.md)
+`create_client`. The [common configuration guide](https://github.com/kujolang/ai-sdk/blob/1ef5e8a8db0f936f143380e27ed0de2646b0b176/docs/PROVIDER_SETUP.md)
 shows both paths with examples.
 
 ## AI SDK presets
 
-These ten presets are available from a pinned AI SDK source checkout. The
-published AI SDK 1.2.0 package predates them. Use Kujo 1.9.0 and supply the
-model ID from your deployment or provider account.
+The pinned source checkout includes 34 chat and retrieval presets. The
+following table covers presets from the initial registry. Supply the model ID
+from your deployment or provider account.
 
 | Provider | Preset ID | Default endpoint | API key environment variable | Use it for |
 | --- | --- | --- | --- | --- |
@@ -121,6 +122,11 @@ For Voyage and Jina, use `embed` or `rerank` with a model ID for that
 operation. Use `KUJO_PROVIDER_BASE_URL` and optionally
 `KUJO_PROVIDER_API_KEY` to configure a self-hosted endpoint. Tools, schemas
 and embeddings depend on the selected model and server options.
+
+The [additional chat presets](https://github.com/kujolang/ai-sdk/blob/1ef5e8a8db0f936f143380e27ed0de2646b0b176/docs/PROVIDER_SETUP.md#additional-chat-presets)
+list 24 added hosted, local, enterprise, and gateway connections. Set
+`KUJO_PROVIDER_BASE_URL` for a preset that needs a deployment endpoint.
+Amazon SageMaker and SAP Generative AI Hub use a configured LiteLLM proxy.
 
 ## Provider sections
 
@@ -451,6 +457,24 @@ from baseten import create_client, chat
 result := chat(create_client({"api_key": env("BASETEN_API_KEY"), "model": "my-deployment"}), {"messages": [{"role": "user", "content": "Say hello."}]})
 print(result["data"])
 ```
+
+## Native API operations
+
+The source registry also includes 16 built-in native integrations for speech,
+media, and IBM watsonx.ai. Run the provider's `setup` command to see which
+actions are available. Set `KUJO_PROVIDER_OPERATION` for the quickstart's
+`request` command. For a POST, set `KUJO_PROVIDER_PAYLOAD_FILE` to the
+provider request file. For a route with a resource ID, set
+`KUJO_PROVIDER_RESOURCE_ID`.
+
+```sh
+KUJO_PROVIDER_OPERATION=voices \
+  kujo run "$AI_SDK_ROOT/examples/provider_quickstart.kujo" -- elevenlabs request voices
+```
+
+See the [native operation and credential table](https://github.com/kujolang/ai-sdk/blob/1ef5e8a8db0f936f143380e27ed0de2646b0b176/docs/PROVIDER_SETUP.md#built-in-native-operations)
+for actions and provider request shapes. The 40 additions have offline
+request-contract coverage.
 
 ## Contracts and related guides
 
