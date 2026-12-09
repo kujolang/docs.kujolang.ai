@@ -290,6 +290,7 @@ def finalize_html(output: Path) -> None:
     def add_heading_ids(document: str) -> str:
         """Give rendered headings stable fragment targets for docs links and TOCs."""
         used: set[str] = set()
+        next_suffix: dict[str, int] = {}
         heading = re.compile(r"<h([1-6])(?P<attrs>[^>]*)>(?P<body>.*?)</h\1>", re.DOTALL)
 
         def replace(match: re.Match[str]) -> str:
@@ -299,10 +300,13 @@ def finalize_html(output: Path) -> None:
             plain = re.sub(r"<[^>]+>", " ", unescape(match.group("body")))
             slug = re.sub(r"[^a-z0-9]+", "-", plain.lower()).strip("-") or "section"
             candidate = slug
-            suffix = 2
-            while candidate in used:
+            if candidate in used:
+                suffix = next_suffix.get(slug, 2)
                 candidate = f"{slug}-{suffix}"
-                suffix += 1
+                while candidate in used:
+                    suffix += 1
+                    candidate = f"{slug}-{suffix}"
+                next_suffix[slug] = suffix + 1
             used.add(candidate)
             return f'<h{match.group(1)} id="{candidate}"{attrs}>{match.group("body")}</h{match.group(1)}>'
 
