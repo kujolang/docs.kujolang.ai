@@ -6,6 +6,8 @@
 
 ## Unreleased
 
+- Load the documentation search index on the first nonempty query and allow retry after a failed request.
+
 - Link the provider setup guide to the public directory, Kennel onboarding, and the released AI SDK package.
 
 - Give all 35 provider integrations one setup guide with pinned install commands and operation-specific examples.
