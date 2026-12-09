@@ -13,7 +13,7 @@
 		})();
 	</script>
 	<title>Kujo AI Provider Directory and Presets | Kujo Docs</title>
-	<meta name="description" content="Find 35 Kujo integrations for local inference, hosted models, media, embeddings, and reranking.">
+	<meta name="description" content="Find 75 Kujo integrations for local inference, hosted models, media, embeddings, and reranking.">
 	<meta name="author" content="Kujo">
 	<link rel="canonical" href="https://docs.kujolang.ai/ecosystem/providers/">
 	<link rel="icon" href="/favicon.ico" sizes="any">
@@ -29,7 +29,7 @@
 	<meta name="msapplication-config" content="/browserconfig.xml">
 	<meta name="theme-color" content="#ffffff">
 	<meta property="og:title" content="Kujo AI Provider Directory and Presets">
-	<meta property="og:description" content="Find 35 Kujo integrations for local inference, hosted models, media, embeddings, and reranking.">
+	<meta property="og:description" content="Find 75 Kujo integrations for local inference, hosted models, media, embeddings, and reranking.">
 	<meta property="og:url" content="https://docs.kujolang.ai/ecosystem/providers/">
 	<meta property="og:type" content="website">
 	<meta property="og:site_name" content="Kujo Docs">
@@ -41,13 +41,13 @@
 	<meta property="og:image:alt" content="Kujo Docs — Build reviewable, local-first software with Kujo.">
 	<meta name="twitter:card" content="summary_large_image">
 	<meta name="twitter:title" content="Kujo AI Provider Directory and Presets">
-	<meta name="twitter:description" content="Find 35 Kujo integrations for local inference, hosted models, media, embeddings, and reranking.">
+	<meta name="twitter:description" content="Find 75 Kujo integrations for local inference, hosted models, media, embeddings, and reranking.">
 	<meta name="twitter:image" content="https://docs.kujolang.ai/assets/img/social/kujo-docs.jpg">
 	<meta name="twitter:image:alt" content="Kujo Docs — Build reviewable, local-first software with Kujo.">
 	<link href="../../assets/css/fonts.css" rel="stylesheet">
 	<link href="../../assets/sitekit/sitekit.css" rel="stylesheet">
 	<link href="../../assets/css/style.css" rel="stylesheet">
-	<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Kujo AI Provider Directory and Presets","description":"Find 35 Kujo integrations for local inference, hosted models, media, embeddings, and reranking.","url":"https://docs.kujolang.ai/ecosystem/providers/","publisher":{"@type":"Organization","name":"Kujo","url":"https://kujolang.ai/"}}</script>
+	<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Kujo AI Provider Directory and Presets","description":"Find 75 Kujo integrations for local inference, hosted models, media, embeddings, and reranking.","url":"https://docs.kujolang.ai/ecosystem/providers/","publisher":{"@type":"Organization","name":"Kujo","url":"https://kujolang.ai/"}}</script>
 </head>
 <body>
 <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -102,8 +102,8 @@
 		</ul>
 	</aside>
 	<article class="docs-article">
-		<h1 id="providers">Providers</h1><p class="docs-description">Find 35 Kujo integrations for local inference, hosted models, media, embeddings, and reranking.</p><div class="docs-meta" aria-label="Page metadata"><span class="docs-badge docs-badge-audience"><span>Audience</span>developer</span><span class="docs-badge docs-badge-difficulty"><span>Difficulty</span>beginner</span><span class="docs-badge docs-badge-status"><span>Status</span>source-backed inventory</span><span class="docs-badge docs-badge-version"><span>Version</span>current</span><span class="docs-badge docs-badge-updated"><span>Updated</span>2026-11-20</span></div>
-		<div class="docs-body"><!--email_off--><p>Kujo has 35 provider integrations. Choose a <a href="#choose-a-provider">standalone package</a> or a <a href="#ai-sdk-presets">built-in AI SDK preset</a> for local inference, hosted models, retrieval, or native jobs. Start every integration with the <a href="#configure-a-provider">same setup workflow</a>.</p>
+		<h1 id="providers">Providers</h1><p class="docs-description">Find 75 Kujo integrations for local inference, hosted models, media, embeddings, and reranking.</p><div class="docs-meta" aria-label="Page metadata"><span class="docs-badge docs-badge-audience"><span>Audience</span>developer</span><span class="docs-badge docs-badge-difficulty"><span>Difficulty</span>beginner</span><span class="docs-badge docs-badge-status"><span>Status</span>source-backed inventory</span><span class="docs-badge docs-badge-version"><span>Version</span>current</span><span class="docs-badge docs-badge-updated"><span>Updated</span>2026-12-09</span></div>
+		<div class="docs-body"><!--email_off--><p>Kujo has 75 provider integrations. Choose a <a href="#choose-a-provider">standalone package</a>, <a href="#ai-sdk-presets">built-in AI SDK preset</a>, or <a href="#native-api-operations">native API operation</a>. Start each integration with the <a href="#configure-a-provider">same setup workflow</a>.</p>
 <h2 id="choose-a-provider">Choose a provider</h2>
 <p>This table lists the 25 standalone provider packages reviewed on <strong>2026-08-30</strong>. <code>AI SDK</code> means the package exports a public provider factory and depends on AI SDK <code>v1.1.0</code>; <code>Native only</code> means no normalized driver is advertised in that package release.</p>
 <table><thead><tr>
@@ -318,11 +318,11 @@
 <p>The package versions above are immutable Git tags. The installation example pins those tags directly.</p>
 <p>Compare integrations and open their starters in the <a href="https://kujolang.ai/providers/">Kujo Providers directory</a>.</p>
 <h2 id="configure-a-provider">Configure a provider</h2>
-<p>Use Kujo 1.9.0. From your application directory, check out the SDK source</p>
+<p>Use Kujo 1.10.0. From your application directory, check out the SDK source</p>
 <p>revision that includes the common provider registry. The published AI SDK</p>
 <p>1.2.0 package predates it.</p>
 <pre><code class="language-bash">git clone https://github.com/kujolang/ai-sdk.git
-git -C ai-sdk checkout 43164526150d93f21209c0128d33de7ca9e77b6e
+git -C ai-sdk checkout 1ef5e8a8db0f936f143380e27ed0de2646b0b176
 export AI_SDK_ROOT=&quot;$PWD/ai-sdk&quot;
 export KENNEL_SCRIPT=/path/to/kennel/kennel.kujo
 export KUJO_MODULE_PATH=&quot;$AI_SDK_ROOT/src:$PWD/kennel_packages&quot;
@@ -359,15 +359,20 @@ kujo run &quot;$AI_SDK_ROOT/examples/provider_quickstart.kujo&quot; -- anthropic
 <td>Pass the package client factory to <code>configure_provider</code></td>
 <td>Submit a job, then check its status or cancel with its ID</td>
 </tr>
+<tr>
+<td>Built-in native operations</td>
+<td>Configure the provider and create an SDK client</td>
+<td>Call <code>request_registered_provider</code> with a listed action</td>
+</tr>
 </tbody></table>
 <p>For native clients, <code>configure_provider</code> returns the package client and</p>
 <p>selected model. For SDK calls it returns a provider dictionary for</p>
-<p><code>create_client</code>. The <a href="https://github.com/kujolang/ai-sdk/blob/43164526150d93f21209c0128d33de7ca9e77b6e/docs/PROVIDER_SETUP.md">common configuration guide</a></p>
+<p><code>create_client</code>. The <a href="https://github.com/kujolang/ai-sdk/blob/1ef5e8a8db0f936f143380e27ed0de2646b0b176/docs/PROVIDER_SETUP.md">common configuration guide</a></p>
 <p>shows both paths with examples.</p>
 <h2 id="ai-sdk-presets">AI SDK presets</h2>
-<p>These ten presets are available from a pinned AI SDK source checkout. The</p>
-<p>published AI SDK 1.2.0 package predates them. Use Kujo 1.9.0 and supply the</p>
-<p>model ID from your deployment or provider account.</p>
+<p>The pinned source checkout includes 34 chat and retrieval presets. The</p>
+<p>following table covers presets from the initial registry. Supply the model ID</p>
+<p>from your deployment or provider account.</p>
 <table><thead><tr>
 <th>Provider</th>
 <th>Preset ID</th>
@@ -454,6 +459,10 @@ kujo run &quot;$AI_SDK_ROOT/examples/provider_quickstart.kujo&quot; -- llama-cpp
 <p>operation. Use <code>KUJO_PROVIDER_BASE_URL</code> and optionally</p>
 <p><code>KUJO_PROVIDER_API_KEY</code> to configure a self-hosted endpoint. Tools, schemas</p>
 <p>and embeddings depend on the selected model and server options.</p>
+<p>The <a href="https://github.com/kujolang/ai-sdk/blob/1ef5e8a8db0f936f143380e27ed0de2646b0b176/docs/PROVIDER_SETUP.md#additional-chat-presets">additional chat presets</a></p>
+<p>list 24 added hosted, local, enterprise, and gateway connections. Set</p>
+<p><code>KUJO_PROVIDER_BASE_URL</code> for a preset that needs a deployment endpoint.</p>
+<p>Amazon SageMaker and SAP Generative AI Hub use a configured LiteLLM proxy.</p>
 <h2 id="provider-sections">Provider sections</h2>
 <p>Each section gives the package, immutable release, official documentation, native surface, AI SDK status, authentication variable, and a small starting point. Model IDs are copied from the provider repository examples; verify availability with the provider before using them in production.</p>
 <h3 id="ollama">Ollama</h3>
@@ -607,6 +616,18 @@ print(request[&quot;data&quot;][&quot;request_id&quot;])</code></pre>
 <pre><code class="language-kujo">from baseten import create_client, chat
 result := chat(create_client({&quot;api_key&quot;: env(&quot;BASETEN_API_KEY&quot;), &quot;model&quot;: &quot;my-deployment&quot;}), {&quot;messages&quot;: [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Say hello.&quot;}]})
 print(result[&quot;data&quot;])</code></pre>
+<h2 id="native-api-operations">Native API operations</h2>
+<p>The source registry also includes 16 built-in native integrations for speech,</p>
+<p>media, and IBM watsonx.ai. Run the provider&apos;s <code>setup</code> command to see which</p>
+<p>actions are available. Set <code>KUJO_PROVIDER_OPERATION</code> for the quickstart&apos;s</p>
+<p><code>request</code> command. For a POST, set <code>KUJO_PROVIDER_PAYLOAD_FILE</code> to the</p>
+<p>provider request file. For a route with a resource ID, set</p>
+<p><code>KUJO_PROVIDER_RESOURCE_ID</code>.</p>
+<pre><code class="language-sh">KUJO_PROVIDER_OPERATION=voices \
+kujo run &quot;$AI_SDK_ROOT/examples/provider_quickstart.kujo&quot; -- elevenlabs request voices</code></pre>
+<p>See the <a href="https://github.com/kujolang/ai-sdk/blob/1ef5e8a8db0f936f143380e27ed0de2646b0b176/docs/PROVIDER_SETUP.md#built-in-native-operations">native operation and credential table</a></p>
+<p>for actions and provider request shapes. The 40 additions have offline</p>
+<p>request-contract coverage.</p>
 <h2 id="contracts-and-related-guides">Contracts and related guides</h2>
 <p>The documented provider compatibility baseline from 2026-08-30 is Kujo <code>v1.1.0</code>, Kennel <code>v1.0.0</code>, AI SDK <code>v1.1.0</code>, AI SDK normalized response contract <code>1.0.0</code>, AI SDK provider-driver contract <code>1.0.0</code>, and Kujo Provider Package Contract <code>1.0.1</code>. Provider package versions are independent of these contracts. See <a href="/install/">Install Kujo</a> for the current stable runtime; this historical provider baseline is not its release number.</p>
 <ul>
@@ -618,7 +639,7 @@ print(result[&quot;data&quot;])</code></pre>
 </ul>
 <p>Standalone package evidence date: 2026-08-30. Recheck the linked Kujo repository and official provider documentation before pinning a new release or model in a production system.</p><!--/email_off--></div><nav class="docs-prev-next" aria-label="Previous and next pages"><a class="docs-pagination-link docs-pagination-prev" href="/learn/packages/" rel="prev"><span>Previous</span></a><a class="docs-pagination-link docs-pagination-next" href="/tools/ai-sdk/" rel="next"><span>Next</span></a></nav>
 	</article>
-	<nav class="docs-toc" aria-label="On this page"><h2 id="on-this-page">On this page</h2><ol><li class="toc-level-2"><a href="#choose-a-provider">Choose a provider</a></li><li class="toc-level-2"><a href="#configure-a-provider">Configure a provider</a></li><li class="toc-level-2"><a href="#ai-sdk-presets">AI SDK presets</a></li><li class="toc-level-2"><a href="#provider-sections">Provider sections</a></li><li class="toc-level-2"><a href="#contracts-and-related-guides">Contracts and related guides</a></li></ol></nav>
+	<nav class="docs-toc" aria-label="On this page"><h2 id="on-this-page">On this page</h2><ol><li class="toc-level-2"><a href="#choose-a-provider">Choose a provider</a></li><li class="toc-level-2"><a href="#configure-a-provider">Configure a provider</a></li><li class="toc-level-2"><a href="#ai-sdk-presets">AI SDK presets</a></li><li class="toc-level-2"><a href="#provider-sections">Provider sections</a></li><li class="toc-level-2"><a href="#native-api-operations">Native API operations</a></li><li class="toc-level-2"><a href="#contracts-and-related-guides">Contracts and related guides</a></li></ol></nav>
 </main>
 
 <footer class="docs-footer" id="footer">
