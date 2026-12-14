@@ -11,11 +11,15 @@ audience: all
 difficulty: beginner
 status: dated release inventory
 version: current
-last_updated: 2026-11-20
+last_updated: 2026-12-14
 tags: [ecosystem, releases, versions, installation]
 ---
 
 This inventory was checked against all **86 public kujolang repositories on September 9, 2026**, with Scout and ReaderSignal refreshed from their September 26 releases, the first companion batch from September 28, Workcell/Ability/MCP and Dispatch from September 29, SSG from October 12, Kujo from October 4, Tribunal from October 7, Commerce from October 10, and AI SDK and Agents SDK from October 13. Product releases, protocol versions, repository tags, and the docs site's version are separate. The table lists the latest non-draft, non-prerelease **GitHub Release** found for each package; it does not claim that every current default-branch feature exists in that release.
+
+## Eval 2.0.0
+
+[Eval 2.0.0](https://github.com/kujolang/eval/releases/tag/v2.0.0) adds explicit gate outcomes, verified receipts, and case-aware comparisons. See the [Eval guide](/tools/eval/) before updating a CI or workflow pin.
 
 ## Software Factory 0.2.0
 
@@ -75,7 +79,7 @@ See the [1.8.0 release and checksums](https://github.com/kujolang/kujo/releases/
 | [crud-api](https://github.com/kujolang/crud-api) | [v1.0.1](https://github.com/kujolang/crud-api/releases/tag/v1.0.1) | 2026-10-14 |
 | [dispatch](https://github.com/kujolang/dispatch) | [v1.4.1](https://github.com/kujolang/dispatch/releases/tag/v1.4.1) | 2026-10-22 |
 | [dossier](https://github.com/kujolang/dossier) | [v0.2.0](https://github.com/kujolang/dossier/releases/tag/v0.2.0) | 2026-08-14 |
-| [eval](https://github.com/kujolang/eval) | [v1.1.0](https://github.com/kujolang/eval/releases/tag/v1.1.0) | 2026-10-14 |
+| [eval](https://github.com/kujolang/eval) | [v2.0.0](https://github.com/kujolang/eval/releases/tag/v2.0.0) | 2026-12-14 |
 | [fence](https://github.com/kujolang/fence) | [v1.1.0](https://github.com/kujolang/fence/releases/tag/v1.1.0) | 2026-10-14 |
 | [galleypack](https://github.com/kujolang/galleypack) | [v0.2.0](https://github.com/kujolang/galleypack/releases/tag/v0.2.0) | 2026-08-14 |
 | [howl](https://github.com/kujolang/howl) | [v1.2.0](https://github.com/kujolang/howl/releases/tag/v1.2.0) | 2026-10-16 |
