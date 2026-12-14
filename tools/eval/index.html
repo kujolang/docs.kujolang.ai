@@ -102,7 +102,7 @@
 		</ul>
 	</aside>
 	<article class="docs-article">
-		<h1 id="eval">Eval</h1><p class="docs-description">Run deterministic acceptance checks locally or in CI.</p><div class="docs-meta" aria-label="Page metadata"><span class="docs-badge docs-badge-audience"><span>Audience</span>developer</span><span class="docs-badge docs-badge-difficulty"><span>Difficulty</span>intermediate</span><span class="docs-badge docs-badge-status"><span>Status</span>local scope verified</span><span class="docs-badge docs-badge-version"><span>Version</span>1.1.0</span><span class="docs-badge docs-badge-updated"><span>Updated</span>2026-10-14</span></div>
+		<h1 id="eval">Eval</h1><p class="docs-description">Run deterministic acceptance checks locally or in CI.</p><div class="docs-meta" aria-label="Page metadata"><span class="docs-badge docs-badge-audience"><span>Audience</span>developer</span><span class="docs-badge docs-badge-difficulty"><span>Difficulty</span>intermediate</span><span class="docs-badge docs-badge-status"><span>Status</span>released</span><span class="docs-badge docs-badge-version"><span>Version</span>2.0.0</span><span class="docs-badge docs-badge-updated"><span>Updated</span>2026-12-14</span></div>
 		<div class="docs-body"><!--email_off--><h2 id="use-it-when">Use it when…</h2>
 <p>You need explicit, deterministic checks around JSON, HTTP, files, commands, or a policy decision.</p>
 <h2 id="interface-overview">Interface overview</h2>
@@ -127,17 +127,22 @@
 <td><code>lint</code>, <code>list-checks</code>, <code>policy-explain</code>, and <code>verify-manifest</code></td>
 </tr>
 </tbody></table>
+<h2 id="install">Install</h2>
+<p>Use Kujo <strong>1.10.0 or newer</strong>. In a Kennel project, use <code>kennel add eval@2.0.0</code>. To run the example below, clone the <a href="https://github.com/kujolang/eval/releases/tag/v2.0.0">tagged Eval source</a> and work from its root.</p>
 <h2 id="main-workflows">Main workflows</h2>
 <ul>
 <li>Define acceptance checks in a versioned suite and run them locally with deterministic fixtures.</li>
 <li>Write artifacts and checksums to a dedicated output directory for CI or review.</li>
-<li>Rerun a suite to produce an HTML report, or compare results against a prior snapshot.</li>
+<li>Render a saved run as HTML, or compare it with a frozen baseline. Inspect comparison eligibility before assigning a regression.</li>
 <li>Verify the artifact manifest before treating a copied evidence directory as trustworthy.</li>
 </ul>
 <h2 id="five-minute-example">Five-minute example</h2>
-<pre><code class="language-bash">kujo run main.kujo run examples/release_gate_suite.json --output-dir .eval-run --json
-kujo run main.kujo report examples/release_gate_suite.json --rerun --output-dir .eval-run --format html
-kujo run main.kujo verify-manifest --output-dir .eval-run --json</code></pre>
+<pre><code class="language-bash">kujo run main.kujo run examples/release_gate_suite.json --output-dir .eval-run --artifact-checksums --json
+kujo run main.kujo report examples/release_gate_suite.json --output-dir .eval-run --format html
+kujo run main.kujo verify-manifest --output-dir .eval-run --json
+kujo run main.kujo verify-receipt .eval-run/eval-receipt.json</code></pre>
+<h2 id="ci-verdicts">CI verdicts</h2>
+<p><code>run</code> exits <code>0</code> when the gate passes, <code>1</code> on a failed assertion, and <code>2</code> when evaluation is incomplete, inconclusive, or invalid. Read the recorded gate verdict and coverage before using a run as release evidence. Strict mode also requires bound identity and evidence.</p>
 <h2 id="what-you-get">What you get</h2>
 <p>Check results, policy explanations, snapshots, and a report suitable for local review or CI.</p>
 <h2 id="how-it-fits">How it fits</h2>
@@ -145,14 +150,9 @@ kujo run main.kujo verify-manifest --output-dir .eval-run --json</code></pre>
 <h2 id="boundaries">Boundaries</h2>
 <p>Eval is an acceptance-check runner, not a general sandbox.</p>
 <h2 id="reference">Reference</h2>
-<p>See the <a href="https://github.com/kujolang/eval">Eval repository</a>.</p>
-<h2 id="published-release-and-current-development">Published release and current development</h2>
-<p>The latest published GitHub Release checked on September 9 is <a href="https://github.com/kujolang/eval/releases/tag/v1.0.0">v1.0.0</a>. Recent default-branch work correlates evaluation scores with Watchdog traces and corrects command-policy false positives. Evaluation receipts and live-provider qualification remain separate.</p>
-<p>These newer changes are <a href="https://github.com/kujolang/eval/tree/7ad5caef1b718ab8a6ccdd02ef1b645af93ac133">source work at 7ad5caef1b71</a>; they are not retroactively included in the older release archive.</p>
-<h2 id="october-14-release-update">October 14 release update</h2>
-<p>Portable results and JSON-shape, threshold, snapshot and CLI repairs improve deterministic evaluation; Watchdog correlation preserves observed evidence.</p><!--/email_off--></div><nav class="docs-prev-next" aria-label="Previous and next pages"><a class="docs-pagination-link docs-pagination-prev" href="/tools/spec/" rel="prev"><span>Previous</span></a><a class="docs-pagination-link docs-pagination-next" href="/tools/scout/" rel="next"><span>Next</span></a></nav>
+<p>See the <a href="https://github.com/kujolang/eval/releases/tag/v2.0.0">Eval 2.0.0 release</a>, the <a href="https://github.com/kujolang/eval/blob/v2.0.0/docs/MIGRATION.md">migration guide</a>, and the <a href="https://kennel.kujolang.ai/eval/2.0.0/">Kennel package</a>.</p><!--/email_off--></div><nav class="docs-prev-next" aria-label="Previous and next pages"><a class="docs-pagination-link docs-pagination-prev" href="/tools/spec/" rel="prev"><span>Previous</span></a><a class="docs-pagination-link docs-pagination-next" href="/tools/scout/" rel="next"><span>Next</span></a></nav>
 	</article>
-	<nav class="docs-toc" aria-label="On this page"><h2 id="on-this-page">On this page</h2><ol><li class="toc-level-2"><a href="#use-it-when">Use it when…</a></li><li class="toc-level-2"><a href="#interface-overview">Interface overview</a></li><li class="toc-level-2"><a href="#main-workflows">Main workflows</a></li><li class="toc-level-2"><a href="#five-minute-example">Five-minute example</a></li><li class="toc-level-2"><a href="#what-you-get">What you get</a></li><li class="toc-level-2"><a href="#how-it-fits">How it fits</a></li><li class="toc-level-2"><a href="#boundaries">Boundaries</a></li><li class="toc-level-2"><a href="#reference">Reference</a></li><li class="toc-level-2"><a href="#published-release-and-current-development">Published release and current development</a></li><li class="toc-level-2"><a href="#october-14-release-update">October 14 release update</a></li></ol></nav>
+	<nav class="docs-toc" aria-label="On this page"><h2 id="on-this-page">On this page</h2><ol><li class="toc-level-2"><a href="#use-it-when">Use it when…</a></li><li class="toc-level-2"><a href="#interface-overview">Interface overview</a></li><li class="toc-level-2"><a href="#install">Install</a></li><li class="toc-level-2"><a href="#main-workflows">Main workflows</a></li><li class="toc-level-2"><a href="#five-minute-example">Five-minute example</a></li><li class="toc-level-2"><a href="#ci-verdicts">CI verdicts</a></li><li class="toc-level-2"><a href="#what-you-get">What you get</a></li><li class="toc-level-2"><a href="#how-it-fits">How it fits</a></li><li class="toc-level-2"><a href="#boundaries">Boundaries</a></li><li class="toc-level-2"><a href="#reference">Reference</a></li></ol></nav>
 </main>
 
 <footer class="docs-footer" id="footer">

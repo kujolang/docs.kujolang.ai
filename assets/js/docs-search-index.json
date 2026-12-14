@@ -397,6 +397,7 @@
         "[ecosystem, releases, versions, installation]"
       ],
       "headings": [
+        "Eval 2.0.0",
         "Software Factory 0.2.0",
         "Source 0.1.0 \u2014 October 14, 2026",
         "October 21 companion updates",
@@ -1391,22 +1392,22 @@
       "section": "Tools",
       "audience": "developer",
       "difficulty": "intermediate",
-      "status": "local scope verified",
-      "version": "1.1.0",
+      "status": "released",
+      "version": "2.0.0",
       "tags": [
         "[tool, evaluation, checks]"
       ],
       "headings": [
         "Use it when\u2026",
         "Interface overview",
+        "Install",
         "Main workflows",
         "Five-minute example",
+        "CI verdicts",
         "What you get",
         "How it fits",
         "Boundaries",
-        "Reference",
-        "Published release and current development",
-        "October 14 release update"
+        "Reference"
       ],
       "text": "Use it when\u2026 You need explicit, deterministic checks around JSON, HTTP, files, commands, or a policy decision. Interface overview | Surface | What is available | | --- | --- | | Suites | JSON suite files with JSON, HTTP, file, command, and policy checks | | Execution | run, parallel workers, summary-only output, and output directories | | Review | report, co"
     },
