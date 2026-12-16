@@ -105,27 +105,37 @@
 
 	var input = document.getElementById('docs-search');
 	var panel = document.getElementById('docs-search-results');
-	var index = [];
+	var index = null;
+	var indexRequest = null;
+	var searchActive = false;
 
-	var render = function(items, query) {
+	var render = function(items, query, emptyMessage) {
 		if (!panel) {
 			return;
 		}
+		panel.replaceChildren();
+		panel.classList.toggle('is-open', Boolean(query));
 		if (!query) {
-			panel.classList.remove('is-open');
-			panel.innerHTML = '';
 			return;
 		}
-		if (!items.length) {
-			panel.innerHTML = '<p class="docs-search-empty">No results found.</p>';
-			panel.classList.add('is-open');
-			return;
+		var results = document.createDocumentFragment();
+		items.slice(0, 8).forEach(function(item) {
+			var link = document.createElement('a');
+			var title = document.createElement('strong');
+			var description = document.createElement('span');
+			link.href = item.url;
+			title.textContent = item.title;
+			description.textContent = item.description || item.section || item.route;
+			link.append(title, description);
+			results.append(link);
+		});
+		if (!results.childElementCount) {
+			var empty = document.createElement('p');
+			empty.className = 'docs-search-empty';
+			empty.textContent = emptyMessage || 'No results found.';
+			results.append(empty);
 		}
-		panel.innerHTML = items.slice(0, 8).map(function(item) {
-			var description = item.description || item.section || item.route || '';
-			return '<a href="' + item.url + '"><strong>' + item.title + '</strong><span>' + description + '</span></a>';
-		}).join('');
-		panel.classList.add('is-open');
+		panel.append(results);
 	};
 
 	var search = function(query) {
@@ -172,22 +182,57 @@
 	};
 
 	if (input && panel) {
-		fetch('/assets/js/docs-search-index.json')
-			.then(function(response) { return response.ok ? response.json() : {items: []}; })
-			.then(function(payload) { index = payload.items || []; })
-			.catch(function() { index = []; });
-
 		input.addEventListener('input', function() {
-			render(search(input.value), input.value.trim());
+			searchActive = true;
+			var query = input.value.trim();
+			if (!query || index) {
+				render(query ? search(query) : [], query);
+				return;
+			}
+
+			render([], query, 'Loading search…');
+			if (indexRequest) {
+				return;
+			}
+			indexRequest = fetch('/assets/js/docs-search-index.json', { mode: 'same-origin', redirect: 'error' })
+				.then(function(response) {
+					if (!response.ok) {
+						throw new Error('Search index request failed');
+					}
+					return response.json();
+				})
+				.then(function(payload) {
+					if (!payload || !Array.isArray(payload.items)) {
+						throw new Error('Invalid search index');
+					}
+					index = payload.items.flatMap(function(item) {
+						if (!item || typeof item.title !== 'string' || typeof item.route !== 'string') {
+							return [];
+						}
+						var url = new URL('/' + item.route, window.location.origin);
+						return url.origin === window.location.origin ? [Object.assign({}, item, {url: url.href})] : [];
+					});
+					if (searchActive) {
+						render(search(input.value), input.value.trim());
+					}
+				})
+				.catch(function() {
+					if (searchActive) {
+						render([], input.value.trim(), 'Search is unavailable. Try your search again.');
+					}
+				})
+				.finally(function() { indexRequest = null; });
 		});
 		input.addEventListener('keydown', function(event) {
 			if (event.key === 'Escape') {
+				searchActive = false;
 				input.value = '';
 				render([], '');
 			}
 		});
 		document.addEventListener('click', function(event) {
 			if (!panel.contains(event.target) && event.target !== input) {
+				searchActive = false;
 				panel.classList.remove('is-open');
 			}
 		});
