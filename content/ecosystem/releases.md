@@ -11,11 +11,15 @@ audience: all
 difficulty: beginner
 status: dated release inventory
 version: current
-last_updated: 2026-12-14
+last_updated: 2026-12-16
 tags: [ecosystem, releases, versions, installation]
 ---
 
 This inventory was checked against all **86 public kujolang repositories on September 9, 2026**, with Scout and ReaderSignal refreshed from their September 26 releases, the first companion batch from September 28, Workcell/Ability/MCP and Dispatch from September 29, SSG from October 12, Kujo from October 4, Tribunal from October 7, Commerce from October 10, and AI SDK and Agents SDK from October 13. Product releases, protocol versions, repository tags, and the docs site's version are separate. The table lists the latest non-draft, non-prerelease **GitHub Release** found for each package; it does not claim that every current default-branch feature exists in that release.
+
+## Presentations 0.4.0
+
+[Presentations 0.4.0](https://github.com/kujolang/presentations/releases/tag/v0.4.0) adds 102 new decks across 11 collections and keeps the four original demos. See the [downloads and SiteKit 1.3.0 upgrade instructions](/showcases/presentations/).
 
 ## Eval 2.0.0
 
