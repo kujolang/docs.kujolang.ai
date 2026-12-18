@@ -22,7 +22,7 @@ tags: [install, cli, stable]
 
 Kujo `v1.10.0` is the current stable release. On Linux and macOS, the public ecosystem installer selects the correct archive, verifies its SHA-256 checksum, and places the CLI and requested ecosystem tools under your user directory. On Windows, use the Windows archive from the release or the npm installation path described in the runtime repository.
 
-Using VS Code? Install [Kujo Language Tools](/learn/editor-support/) separately for syntax highlighting, file icons and language server support.
+[Set up your editor](/learn/editor-support/) for VS Code, Cursor, Windsurf (now Devin Desktop), VSCodium or Zed. Install the CLI first for completion and diagnostics.
 
 ## Install Kujo
 
