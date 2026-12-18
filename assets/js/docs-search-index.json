@@ -503,6 +503,8 @@
       ],
       "headings": [
         "VS Code",
+        "Cursor, Windsurf and VSCodium",
+        "Zed",
         "CLI and language server"
       ],
       "text": "The CLI is the compatibility baseline. LSP and editor adapters add completion, definition, references, hover, diagnostics, rename, and code actions where the adapter is available. VS Code Install Kujo Language Tools https://marketplace.visualstudio.com/items?itemName=kujolang.kujo-language-tools from the Visual Studio Marketplace or run this command in a ter"
@@ -603,7 +605,7 @@
         "Verify",
         "Troubleshooting"
       ],
-      "text": "Kujo v1.10.0 is the current stable release. On Linux and macOS, the public ecosystem installer selects the correct archive, verifies its SHA-256 checksum, and places the CLI and requested ecosystem tools under your user directory. On Windows, use the Windows archive from the release or the npm installation path described in the runtime repository. Using VS C"
+      "text": "Kujo v1.10.0 is the current stable release. On Linux and macOS, the public ecosystem installer selects the correct archive, verifies its SHA-256 checksum, and places the CLI and requested ecosystem tools under your user directory. On Windows, use the Windows archive from the release or the npm installation path described in the runtime repository. Set up you"
     },
     {
       "title": "Quickstart",

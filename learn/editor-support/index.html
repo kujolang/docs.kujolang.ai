@@ -109,6 +109,16 @@
 <pre><code class="language-bash">code --install-extension kujolang.kujo-language-tools</code></pre>
 <p>Open a file named <code>hello.kujo</code> and check that the language mode is <strong>Kujo</strong>. Version 0.1.2 includes syntax highlighting and a K icon in Explorer and tabs. If the K is missing, check <strong>Preferences: File Icon Theme</strong>. Some themes override language icons.</p>
 <p>For completion and diagnostics, <a href="/install/">install Kujo</a> and check that <code>kujo lsp --help</code> works in a terminal. If VS Code cannot find Kujo, set <code>kujo.lsp.command</code> to the absolute executable path and the <code>lsp</code> argument. For highlighting alone, set <code>kujo.lsp.enabled</code> to <code>false</code>.</p>
+<h2 id="cursor-windsurf-and-vscodium">Cursor, Windsurf and VSCodium</h2>
+<p><a href="/assets/downloads/kujo-language-tools-0.1.2.vsix">Download Kujo Language Tools 0.1.2</a>. In the command palette, run <strong>Extensions: Install from VSIX...</strong> and select the downloaded file. Install the Kujo CLI for language server features. Open a <code>.kujo</code> file and hover over a function call to check its signature.</p>
+<p>We tested file recognition and hover in Cursor 3.32.10, Devin Desktop 3.14.30833 (formerly Windsurf) and VSCodium 1.143.17232 on macOS. The K icon depends on your file icon theme.</p>
+<p>The VSIX SHA-256 is <code>f623167ee8e3a18ed992081f2c0f4265411d03bbca7753595617df3d90f8d7fd</code>.</p>
+<h2 id="zed">Zed</h2>
+<p><a href="https://github.com/kujolang/kujo-zed">Kujo for Zed</a> is available as a development extension. It uses Tree-sitter for highlighting and outlines, and the local Kujo CLI for hover and completion.</p>
+<p>1. Install Kujo, then install Rust with rustup.</p>
+<p>2. Run <code>rustup target add wasm32-wasip2</code> and then <code>git clone https://github.com/kujolang/kujo-zed.git</code>.</p>
+<p>3. In Zed&apos;s command palette, run <strong>zed: install dev extension</strong> and select the cloned folder. The first build needs an internet connection.</p>
+<p>4. Open a <code>.kujo</code> file and check that the language selector says <strong>Kujo</strong>.</p>
 <h2 id="cli-and-language-server">CLI and language server</h2>
 <p>Kujo 1.8 shares one immutable analyzed-program model between <code>kujo check</code> and</p>
 <p>the LSP. Hover and completion can expose inferred variables, callable</p>
@@ -126,7 +136,7 @@ kujo format src/main.kujo
 kujo lint src/main.kujo</code></pre>
 <p>When an editor integration behaves differently from the CLI, reproduce the issue with the CLI first and capture the exact version and command.</p><!--/email_off--></div><nav class="docs-prev-next" aria-label="Previous and next pages"><a class="docs-pagination-link docs-pagination-prev" href="/learn/packages/" rel="prev"><span>Previous</span></a><a class="docs-pagination-link docs-pagination-next" href="/learn/ai-runtime/" rel="next"><span>Next</span></a></nav>
 	</article>
-	<nav class="docs-toc" aria-label="On this page"><h2 id="on-this-page">On this page</h2><ol><li class="toc-level-2"><a href="#vs-code">VS Code</a></li><li class="toc-level-2"><a href="#cli-and-language-server">CLI and language server</a></li></ol></nav>
+	<nav class="docs-toc" aria-label="On this page"><h2 id="on-this-page">On this page</h2><ol><li class="toc-level-2"><a href="#vs-code">VS Code</a></li><li class="toc-level-2"><a href="#cursor-windsurf-and-vscodium">Cursor, Windsurf and VSCodium</a></li><li class="toc-level-2"><a href="#zed">Zed</a></li><li class="toc-level-2"><a href="#cli-and-language-server">CLI and language server</a></li></ol></nav>
 </main>
 
 <footer class="docs-footer" id="footer">
