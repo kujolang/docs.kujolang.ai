@@ -102,15 +102,8 @@
 		</ul>
 	</aside>
 	<article class="docs-article">
-		<h1 id="editor-and-cli-support">Editor and CLI support</h1><p class="docs-description">Use the CLI, LSP, and editor adapters to keep feedback close to the file you are editing.</p><div class="docs-meta" aria-label="Page metadata"><span class="docs-badge docs-badge-audience"><span>Audience</span>developer</span><span class="docs-badge docs-badge-difficulty"><span>Difficulty</span>beginner</span><span class="docs-badge docs-badge-status"><span>Status</span>stable</span><span class="docs-badge docs-badge-version"><span>Version</span>current</span><span class="docs-badge docs-badge-updated"><span>Updated</span>2026-12-17</span></div>
+		<h1 id="editor-and-cli-support">Editor and CLI support</h1><p class="docs-description">Use the CLI, LSP, and editor adapters to keep feedback close to the file you are editing.</p><div class="docs-meta" aria-label="Page metadata"><span class="docs-badge docs-badge-audience"><span>Audience</span>developer</span><span class="docs-badge docs-badge-difficulty"><span>Difficulty</span>beginner</span><span class="docs-badge docs-badge-status"><span>Status</span>stable</span><span class="docs-badge docs-badge-version"><span>Version</span>current</span><span class="docs-badge docs-badge-updated"><span>Updated</span>2026-10-04</span></div>
 		<div class="docs-body"><!--email_off--><p>The CLI is the compatibility baseline. LSP and editor adapters add completion, definition, references, hover, diagnostics, rename, and code actions where the adapter is available.</p>
-<h2 id="vs-code">VS Code</h2>
-<p><a href="https://github.com/kujolang/kujo/releases/download/extension-v0.1.2/kujo-language-tools-0.1.2.vsix">Download Kujo Language Tools 0.1.2 (VSIX)</a> for syntax highlighting and the Kujo K in Explorer and editor tabs. The extension and runtime have separate versions.</p>
-<p>1. Compare the download’s SHA-256 with the checksum on the <a href="https://github.com/kujolang/kujo/releases/tag/extension-v0.1.2">GitHub release</a>.</p>
-<p>2. In the Command Palette, run <strong>Extensions: Install from VSIX...</strong> and choose the downloaded file.</p>
-<p>3. Open a file named <code>hello.kujo</code>. The K adapts to light and dark themes. If it is missing, check <strong>Preferences: File Icon Theme</strong>. Some themes override language icons.</p>
-<p>4. For completion and diagnostics, <a href="/install/">install Kujo</a> and check that <code>kujo lsp --help</code> works in a terminal. If VS Code cannot find Kujo, set <code>kujo.lsp.command</code> to an array containing the absolute executable path followed by <code>&quot;lsp&quot;</code>.</p>
-<h2 id="cli-and-language-server">CLI and language server</h2>
 <p>Kujo 1.8 shares one immutable analyzed-program model between <code>kujo check</code> and</p>
 <p>the LSP. Hover and completion can expose inferred variables, callable</p>
 <p>signatures, struct fields, methods and imported namespace members. Optional</p>
@@ -127,7 +120,7 @@ kujo format src/main.kujo
 kujo lint src/main.kujo</code></pre>
 <p>When an editor integration behaves differently from the CLI, reproduce the issue with the CLI first and capture the exact version and command.</p><!--/email_off--></div><nav class="docs-prev-next" aria-label="Previous and next pages"><a class="docs-pagination-link docs-pagination-prev" href="/learn/packages/" rel="prev"><span>Previous</span></a><a class="docs-pagination-link docs-pagination-next" href="/learn/ai-runtime/" rel="next"><span>Next</span></a></nav>
 	</article>
-	<nav class="docs-toc" aria-label="On this page"><h2 id="on-this-page">On this page</h2><ol><li class="toc-level-2"><a href="#vs-code">VS Code</a></li><li class="toc-level-2"><a href="#cli-and-language-server">CLI and language server</a></li></ol></nav>
+
 </main>
 
 <footer class="docs-footer" id="footer">
