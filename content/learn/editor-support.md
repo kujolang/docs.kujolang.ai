@@ -11,7 +11,7 @@ audience: developer
 difficulty: beginner
 status: stable
 version: current
-last_updated: 2026-10-04
+last_updated: 2026-12-17
 previous: /learn/packages/
 next: /learn/ai-runtime/
 tags: [editor, lsp, cli]
@@ -19,6 +19,20 @@ tags: [editor, lsp, cli]
 
 
 The CLI is the compatibility baseline. LSP and editor adapters add completion, definition, references, hover, diagnostics, rename, and code actions where the adapter is available.
+
+## VS Code
+
+Install [Kujo Language Tools](https://marketplace.visualstudio.com/items?itemName=kujolang.kujo-language-tools) from the Visual Studio Marketplace or run this command in a terminal.
+
+```bash
+code --install-extension kujolang.kujo-language-tools
+```
+
+Open a file named `hello.kujo` and check that the language mode is **Kujo**. Version 0.1.2 includes syntax highlighting and a K icon in Explorer and tabs. If the K is missing, check **Preferences: File Icon Theme**. Some themes override language icons.
+
+For completion and diagnostics, [install Kujo](/install/) and check that `kujo lsp --help` works in a terminal. If VS Code cannot find Kujo, set `kujo.lsp.command` to the absolute executable path and the `lsp` argument. For highlighting alone, set `kujo.lsp.enabled` to `false`.
+
+## CLI and language server
 
 Kujo 1.8 shares one immutable analyzed-program model between `kujo check` and
 the LSP. Hover and completion can expose inferred variables, callable
