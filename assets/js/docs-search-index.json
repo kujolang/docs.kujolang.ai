@@ -501,8 +501,11 @@
       "tags": [
         "[editor, lsp, cli]"
       ],
-      "headings": [],
-      "text": "The CLI is the compatibility baseline. LSP and editor adapters add completion, definition, references, hover, diagnostics, rename, and code actions where the adapter is available. Kujo 1.8 shares one immutable analyzed-program model between kujo check and the LSP. Hover and completion can expose inferred variables, callable signatures, struct fields, methods"
+      "headings": [
+        "VS Code",
+        "CLI and language server"
+      ],
+      "text": "The CLI is the compatibility baseline. LSP and editor adapters add completion, definition, references, hover, diagnostics, rename, and code actions where the adapter is available. VS Code Download Kujo Language Tools 0.1.2 VSIX https://github.com/kujolang/kujo/releases/download/extension-v0.1.2/kujo-language-tools-0.1.2.vsix for syntax highlighting and the K"
     },
     {
       "title": "Language basics",
@@ -600,7 +603,7 @@
         "Verify",
         "Troubleshooting"
       ],
-      "text": "Kujo v1.10.0 is the current stable release. On Linux and macOS, the public ecosystem installer selects the correct archive, verifies its SHA-256 checksum, and places the CLI and requested ecosystem tools under your user directory. On Windows, use the Windows archive from the release or the npm installation path described in the runtime repository. Install Ku"
+      "text": "Kujo v1.10.0 is the current stable release. On Linux and macOS, the public ecosystem installer selects the correct archive, verifies its SHA-256 checksum, and places the CLI and requested ecosystem tools under your user directory. On Windows, use the Windows archive from the release or the npm installation path described in the runtime repository. Using VS C"
     },
     {
       "title": "Quickstart",
