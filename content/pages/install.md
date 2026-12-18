@@ -10,7 +10,7 @@ audience: developer
 difficulty: beginner
 status: stable
 version: 1.10.0
-last_updated: 2026-11-20
+last_updated: 2026-12-17
 previous: /start-here/
 next: /quickstart/
 prerequisites:
@@ -21,6 +21,8 @@ tags: [install, cli, stable]
 
 
 Kujo `v1.10.0` is the current stable release. On Linux and macOS, the public ecosystem installer selects the correct archive, verifies its SHA-256 checksum, and places the CLI and requested ecosystem tools under your user directory. On Windows, use the Windows archive from the release or the npm installation path described in the runtime repository.
+
+Using VS Code? Install [Kujo Language Tools 0.1.2](/learn/editor-support/) separately for syntax highlighting, file icons and language server support.
 
 ## Install Kujo
 
