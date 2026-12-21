@@ -1,11 +1,11 @@
 # Kujo Docs
 
-[![Version](https://img.shields.io/badge/version-1.4.8-black)](https://github.com/kujolang/docs.kujolang.ai)
+[![Version](https://img.shields.io/badge/version-1.4.9-black)](https://github.com/kujolang/docs.kujolang.ai)
 [![built with Kujo](https://img.shields.io/badge/built%20with-Kujo-white.svg)](https://github.com/kujolang/kujo)
 
 The official documentation site for the Kujo language and ecosystem, published at [docs.kujolang.ai](https://docs.kujolang.ai).
 
-Version **1.4.8**, updated **November 20, 2026**, documents the verified Kujo 1.10.0 runtime, installation and upgrades alongside independently versioned ecosystem tools. Homepage and footer markers are generated from `VERSION` and `release.json` and verified during the build.
+Version **1.4.9**, updated **December 21, 2026**, documents the verified Kujo 1.11.0 runtime, installation and upgrades alongside independently versioned ecosystem tools. Homepage and footer markers are generated from `VERSION` and `release.json` and verified during the build.
 
 ## Build
 
@@ -51,7 +51,7 @@ The release contract runs the same build and checks from one entrypoint:
 bash tests/site-contract.sh
 ```
 
-The `Verify documentation site` GitHub Actions workflow runs this contract on pushes to `main`, pull requests, and manual dispatch. It installs the checksum-verified Kujo 1.10.0 release through an immutable setup action and checks out the pinned sibling SSG revision in `.github/workflows/verify.yml`, then retains the complete generated site as the `docs-site` artifact. Set `KUJO_BIN` to an explicit executable for the equivalent local build. The workflow verifies output; publishing still uses the `gh-pages` branch described below.
+The `Verify documentation site` GitHub Actions workflow runs this contract on pushes to `main`, pull requests, and manual dispatch. It installs the checksum-verified Kujo 1.11.0 release through an immutable setup action and checks out the pinned sibling SSG revision in `.github/workflows/verify.yml`, then retains the complete generated site as the `docs-site` artifact. Set `KUJO_BIN` to an explicit executable for the equivalent local build. The workflow verifies output; publishing still uses the `gh-pages` branch described below.
 
 Before release, also verify the generated sitemap routes, the themed 404 response, desktop and mobile layouts, same-origin links, keyboard interactions, and automated accessibility checks.
 

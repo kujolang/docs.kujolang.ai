@@ -11,7 +11,7 @@ audience: all
 difficulty: beginner
 status: stable
 version: current
-last_updated: 2026-11-20
+last_updated: 2026-12-21
 tags: [release, maturity, scope]
 ---
 
@@ -38,7 +38,7 @@ Use the [dated ecosystem release overview](/ecosystem/releases/) to distinguish 
 
 ## Kujo 1.8 runtime versus experimental contracts
 
-The Kujo **1.10.0 runtime is released** for Linux x64/arm64, macOS x64/arm64 and Windows x64 through native archives and npm. That runtime release does not stabilize companion protocols.
+The Kujo **1.11.0 runtime is released** for Linux x64/arm64, macOS x64/arm64 and Windows x64 through native archives and npm. That runtime release does not stabilize companion protocols.
 
 - **Wave C:** experimental beta, explicit opt-in, required/deny in a bounded single-effect domain; alpha compatibility is retained.
 - **Wave D:** experimental alpha generic handoffs and participant SDK APIs, using trusted local hosts. Participant SDK packages remain private/unpublished.

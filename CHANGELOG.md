@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.9 - 2026-12-21
+
+- Update installation and upgrades for Kujo 1.11.0 and document Find, grep and database queue limits.
+
 ## 1.4.8 - 2026-11-20
 
 - Align install, upgrade and runtime documentation with Kujo 1.10.0.
