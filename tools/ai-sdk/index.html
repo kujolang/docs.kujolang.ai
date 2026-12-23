@@ -102,12 +102,13 @@
 		</ul>
 	</aside>
 	<article class="docs-article">
-		<h1 id="ai-sdk">AI SDK</h1><p class="docs-description">Use normalized chat and embedding contracts with fixtures, retries, and redaction.</p><div class="docs-meta" aria-label="Page metadata"><span class="docs-badge docs-badge-audience"><span>Audience</span>developer</span><span class="docs-badge docs-badge-difficulty"><span>Difficulty</span>intermediate</span><span class="docs-badge docs-badge-status"><span>Status</span>release documented</span><span class="docs-badge docs-badge-version"><span>Version</span>1.2.0</span><span class="docs-badge docs-badge-updated"><span>Updated</span>2026-11-20</span></div>
-		<div class="docs-body"><!--email_off--><h2 id="use-it-when">Use it when</h2>
+		<h1 id="ai-sdk">AI SDK</h1><p class="docs-description">Use normalized chat and embedding contracts with fixtures, retries, and redaction.</p><div class="docs-meta" aria-label="Page metadata"><span class="docs-badge docs-badge-audience"><span>Audience</span>developer</span><span class="docs-badge docs-badge-difficulty"><span>Difficulty</span>intermediate</span><span class="docs-badge docs-badge-status"><span>Status</span>release documented</span><span class="docs-badge docs-badge-version"><span>Version</span>1.3.0</span><span class="docs-badge docs-badge-updated"><span>Updated</span>2026-12-23</span></div>
+		<div class="docs-body"><!--email_off--><p>Kujo 1.11.0 release — <a href="https://github.com/kujolang/ai-sdk/releases/tag/v1.3.0">ai-sdk v1.3.0</a>. Provider verification was offline only.</p>
+<h2 id="use-it-when">Use it when</h2>
 <p>You need chat or embedding calls with a shared response contract, retries, redaction, usage accounting, and offline fixtures.</p>
 <h2 id="install">Install</h2>
-<p>Install the published AI SDK 1.2.0 package with Kennel 1.1.0 or newer and Kujo 1.6.0 or newer. <a href="https://kennel.kujolang.ai/ai-sdk/">Kennel AI SDK releases</a></p>
-<pre><code class="language-bash">kennel add ai-sdk@1.2.0
+<p>Install the published AI SDK 1.3.0 package with Kennel 1.1.0 or newer and Kujo 1.6.0 or newer. <a href="https://kennel.kujolang.ai/ai-sdk/">Kennel AI SDK releases</a></p>
+<pre><code class="language-bash">kennel add github:kujolang/ai-sdk@v1.3.0 --alias ai-sdk
 kennel install</code></pre>
 <p>Import <code>src/ai_sdk.kujo</code> and <code>src/providers.kujo</code>. AI SDK is a library; it has no separate CLI. In a checkout, run <code>kujo run examples/main.kujo</code> to try fixtures without a provider key.</p>
 <h2 id="configure-an-integration-from-source">Configure an integration from source</h2>
@@ -116,7 +117,9 @@ kennel install</code></pre>
 <p>packaged native clients, and 16 built-in native integrations. Use the</p>
 <p><a href="/ecosystem/providers/#configure-a-provider">provider configuration guide</a></p>
 <p>for the source pin, install commands, credentials, and starter code.</p>
-<h2 id="what-1-2-0-changes">What 1.2.0 changes</h2>
+<h2 id="what-changed-in-1-3-0">What changed in 1.3.0</h2>
+<p>This release adds 40 provider registrations and a shared setup interface. On Kujo 1.11.0 the suite passed 211 tests and 329 offline checks across 23 provider packages. Live provider calls were waived for this tag.</p>
+<h2 id="changes-in-1-2-0">Changes in 1.2.0</h2>
 <ul>
 <li>Client copies share persistent process-local counters. Inspect them with <code>client_state</code>; use the documented reset APIs for cleanup.</li>
 <li>Completed provider usage remains charged when a budget or structured-output check rejects a result. Structured-output retries recheck budgets.</li>
@@ -136,8 +139,8 @@ kennel install</code></pre>
 <p>Use <a href="/tools/agents-sdk/">Agents SDK</a> when calls need tools, approvals, handoffs, or stores. See the <a href="/ecosystem/providers/">provider index</a> for native APIs, authentication variables, and driver availability.</p>
 <h2 id="reference">Reference</h2>
 <ul>
-<li><a href="https://github.com/kujolang/ai-sdk/releases/tag/v1.2.0">AI SDK 1.2.0 release</a></li>
-<li><a href="https://github.com/kujolang/ai-sdk/blob/v1.2.0/docs/RELEASE_1_2_0.md">Release notes and runtime requirements</a></li>
+<li><a href="https://github.com/kujolang/ai-sdk/releases/tag/v1.3.0">AI SDK 1.3.0 release</a></li>
+<li><a href="https://github.com/kujolang/ai-sdk/blob/v1.3.0/docs/RELEASE_1_3_0.md">Release notes and runtime requirements</a></li>
 <li><a href="/learn/ai-runtime/">AI runtime basics</a></li>
 </ul>
 <h2 id="license">License</h2>
@@ -145,11 +148,11 @@ kennel install</code></pre>
 <h3 id="runtime-for-incremental-http-collection">Runtime for incremental HTTP collection</h3>
 <p>Kujo 1.8.2 includes <code>http_stream_collect</code>, supporting the optional transport-chunk callback. Older published 1.5/1.6 runtime limitations remain historical compatibility boundaries; upgrading the runtime does not change provider credentials or application retry and streaming policy.</p><!--/email_off--></div><nav class="docs-prev-next" aria-label="Previous and next pages"><a class="docs-pagination-link docs-pagination-prev" href="/tools/rag/" rel="prev"><span>Previous</span></a><a class="docs-pagination-link docs-pagination-next" href="/tools/agents-sdk/" rel="next"><span>Next</span></a></nav>
 	</article>
-	<nav class="docs-toc" aria-label="On this page"><h2 id="on-this-page">On this page</h2><ol><li class="toc-level-2"><a href="#use-it-when">Use it when</a></li><li class="toc-level-2"><a href="#install">Install</a></li><li class="toc-level-2"><a href="#configure-an-integration-from-source">Configure an integration from source</a></li><li class="toc-level-2"><a href="#what-1-2-0-changes">What 1.2.0 changes</a></li><li class="toc-level-2"><a href="#streaming-and-compatibility">Streaming and compatibility</a></li><li class="toc-level-2"><a href="#accounting-boundaries">Accounting boundaries</a></li><li class="toc-level-2"><a href="#verification">Verification</a></li><li class="toc-level-2"><a href="#related-tools">Related tools</a></li><li class="toc-level-2"><a href="#reference">Reference</a></li><li class="toc-level-2"><a href="#license">License</a></li></ol></nav>
+	<nav class="docs-toc" aria-label="On this page"><h2 id="on-this-page">On this page</h2><ol><li class="toc-level-2"><a href="#use-it-when">Use it when</a></li><li class="toc-level-2"><a href="#install">Install</a></li><li class="toc-level-2"><a href="#configure-an-integration-from-source">Configure an integration from source</a></li><li class="toc-level-2"><a href="#what-changed-in-1-3-0">What changed in 1.3.0</a></li><li class="toc-level-2"><a href="#changes-in-1-2-0">Changes in 1.2.0</a></li><li class="toc-level-2"><a href="#streaming-and-compatibility">Streaming and compatibility</a></li><li class="toc-level-2"><a href="#accounting-boundaries">Accounting boundaries</a></li><li class="toc-level-2"><a href="#verification">Verification</a></li><li class="toc-level-2"><a href="#related-tools">Related tools</a></li><li class="toc-level-2"><a href="#reference">Reference</a></li><li class="toc-level-2"><a href="#license">License</a></li></ol></nav>
 </main>
 
 <footer class="docs-footer" id="footer">
-	<div class="docs-footer-brand"><a href="https://kujolang.ai"><img src="../../assets/img/kujo-logomark-black.svg" alt="" width="32" height="32"><strong>Kujo</strong></a><span>Docs v1.4.9</span></div>
+	<div class="docs-footer-brand"><a href="https://kujolang.ai"><img src="../../assets/img/kujo-logomark-black.svg" alt="" width="32" height="32"><strong>Kujo</strong></a><span>Docs v1.4.10</span></div>
 	<nav aria-label="Footer navigation"><a href="/reference/">Reference</a><a href="/support/">Support</a><a href="/release-boundaries/">Release boundaries</a><a href="/llms.txt">llms.txt</a></nav>
 </footer>
 <script src="../../assets/sitekit/sitekit.js"></script>

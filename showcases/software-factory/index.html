@@ -102,8 +102,9 @@
 		</ul>
 	</aside>
 	<article class="docs-article">
-		<h1 id="software-factory">Software Factory</h1><p class="docs-description">Turn a software brief or GitHub issue into a locally tested candidate with evidence you can review and verify offline.</p><div class="docs-meta" aria-label="Page metadata"><span class="docs-badge docs-badge-audience"><span>Audience</span>developer</span><span class="docs-badge docs-badge-difficulty"><span>Difficulty</span>intermediate</span><span class="docs-badge docs-badge-status"><span>Status</span>local scope verified</span><span class="docs-badge docs-badge-version"><span>Version</span>0.2.0</span><span class="docs-badge docs-badge-updated"><span>Updated</span>2026-11-20</span></div>
-		<div class="docs-body"><!--email_off--><p>Start with an idea, a reviewed spec, a supported local repository, or a GitHub issue. Software Factory 0.2.0 gives you a candidate you can inspect, the checks that ran against it, and an evidence bundle a second operator can verify offline.</p>
+		<h1 id="software-factory">Software Factory</h1><p class="docs-description">Turn a software brief or GitHub issue into a locally tested candidate with evidence you can review and verify offline.</p><div class="docs-meta" aria-label="Page metadata"><span class="docs-badge docs-badge-audience"><span>Audience</span>developer</span><span class="docs-badge docs-badge-difficulty"><span>Difficulty</span>intermediate</span><span class="docs-badge docs-badge-status"><span>Status</span>local scope verified</span><span class="docs-badge docs-badge-version"><span>Version</span>0.2.1</span><span class="docs-badge docs-badge-updated"><span>Updated</span>2026-12-23</span></div>
+		<div class="docs-body"><!--email_off--><p>Kujo 1.11.0 release — <a href="https://github.com/kujolang/software-factory/releases/tag/0.2.1">software-factory 0.2.1</a>.</p>
+<p>Start with an idea, a reviewed spec, a supported local repository, or a GitHub issue. Software Factory 0.2.1 gives you a candidate you can inspect, the checks that ran against it, and an evidence bundle a second operator can verify offline.</p>
 <h2 id="what-you-can-do">What you can do</h2>
 <ul>
 <li>Freeze requirements and acceptance criteria with Spec before construction. The pinned catalog includes all 28 Chain of Command roles and 136 skills, and each mission selects the roles it needs.</li>
@@ -113,21 +114,21 @@
 </ul>
 <h2 id="install-the-tagged-release">Install the tagged release</h2>
 <p>Use Git and Node 26.12.1 or a later 26.x release. Live software execution requires a local rootless Docker engine with seccomp. Configure a provider separately for model-backed work.</p>
-<pre><code class="language-sh">git clone --branch 0.2.0 https://github.com/kujolang/software-factory.git
+<pre><code class="language-sh">git clone --branch 0.2.1 https://github.com/kujolang/software-factory.git
 cd software-factory
 npm ci
 npm run setup
 npm run doctor -- --offline</code></pre>
-<p>Follow the versioned <a href="https://github.com/kujolang/software-factory/blob/0.2.0/docs/AGENT-SETUP.md">setup guide</a> to configure the engine, build the image, and run the first mission. Start the loopback Factory Floor with <code>npm start</code>. For a compatible local MCP host, run <code>node bin/software-factory.mjs mcp</code> from the checkout.</p>
+<p>Follow the versioned <a href="https://github.com/kujolang/software-factory/blob/0.2.1/docs/AGENT-SETUP.md">setup guide</a> to configure the engine, build the image, and run the first mission. Start the loopback Factory Floor with <code>npm start</code>. For a compatible local MCP host, run <code>node bin/software-factory.mjs mcp</code> from the checkout.</p>
 <h2 id="review-the-boundaries">Review the boundaries</h2>
 <p>The runtime and integration profiles cover documented project shapes. Independent local acceptance gives you a candidate for review. Pull request publication, merge, deployment, and production migrations require separate authorization. Signed exports authenticate a manifest against a trusted key, while tests and execution records document what was observed.</p>
-<p>See the <a href="https://github.com/kujolang/software-factory/releases/tag/0.2.0">0.2.0 release</a>, <a href="https://github.com/kujolang/software-factory/blob/0.2.0/docs/RELEASE-QUALIFICATION.md">release qualification</a>, <a href="https://github.com/kujolang/software-factory/blob/0.2.0/docs/EVIDENCE.md">evidence guide</a>, and <a href="https://github.com/kujolang/software-factory/blob/0.2.0/docs/KNOWN-LIMITATIONS.md">known limitations</a>.</p><!--/email_off--></div>
+<p>See the <a href="https://github.com/kujolang/software-factory/releases/tag/0.2.1">0.2.1 release</a>, <a href="https://github.com/kujolang/software-factory/blob/0.2.1/docs/RELEASE-QUALIFICATION.md">release qualification</a>, <a href="https://github.com/kujolang/software-factory/blob/0.2.1/docs/EVIDENCE.md">evidence guide</a>, and <a href="https://github.com/kujolang/software-factory/blob/0.2.1/docs/KNOWN-LIMITATIONS.md">known limitations</a>.</p><!--/email_off--></div>
 	</article>
 	<nav class="docs-toc" aria-label="On this page"><h2 id="on-this-page">On this page</h2><ol><li class="toc-level-2"><a href="#what-you-can-do">What you can do</a></li><li class="toc-level-2"><a href="#install-the-tagged-release">Install the tagged release</a></li><li class="toc-level-2"><a href="#review-the-boundaries">Review the boundaries</a></li></ol></nav>
 </main>
 
 <footer class="docs-footer" id="footer">
-	<div class="docs-footer-brand"><a href="https://kujolang.ai"><img src="../../assets/img/kujo-logomark-black.svg" alt="" width="32" height="32"><strong>Kujo</strong></a><span>Docs v1.4.9</span></div>
+	<div class="docs-footer-brand"><a href="https://kujolang.ai"><img src="../../assets/img/kujo-logomark-black.svg" alt="" width="32" height="32"><strong>Kujo</strong></a><span>Docs v1.4.10</span></div>
 	<nav aria-label="Footer navigation"><a href="/reference/">Reference</a><a href="/support/">Support</a><a href="/release-boundaries/">Release boundaries</a><a href="/llms.txt">llms.txt</a></nav>
 </footer>
 <script src="../../assets/sitekit/sitekit.js"></script>

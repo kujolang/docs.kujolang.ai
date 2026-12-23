@@ -10,7 +10,7 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "stable",
-      "version": "1.4.0",
+      "version": "1.5.1",
       "tags": [
         "[ai, agents, credentials, connectors, security]"
       ],
@@ -20,7 +20,7 @@
         "Choose credential scope",
         "Add API-key connectors"
       ],
-      "text": "Kujo stores reusable provider keys in macOS Keychain, Windows Credential Manager, or Linux Secret Service. The project keeps only credential names and ignored local overrides, so secrets do not become part of the agent contract. Save a provider key once auth set accepts masked interactive input. Built-in provider names include OpenAI, OpenRouter, and DeepSee"
+      "text": "Kujo 1.11.0 release \u2014 kujo-agents v1.5.1 https://github.com/kujolang/kujo-agents/releases/tag/v1.5.1 . Kujo stores reusable provider keys in macOS Keychain, Windows Credential Manager, or Linux Secret Service. The project keeps only credential names and ignored local overrides, so secrets do not become part of the agent contract. Save a provider key once aut"
     },
     {
       "title": "Operate and Harden Agent Projects",
@@ -31,7 +31,7 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "stable",
-      "version": "1.4.0",
+      "version": "1.5.1",
       "tags": [
         "[ai, agents, operations, evaluation, security]"
       ],
@@ -41,7 +41,7 @@
         "Isolate effects with Workcell",
         "Make the run reviewable"
       ],
-      "text": "Kujo gives the Agent Project one local lifecycle for people and automation. | Task | Command | | --- | --- | | Diagnose the installed platform | kujo doctor agent | | Describe the resolved contract | kujo agent inspect | | Execute an agent | kujo agent run \"Your prompt\" | | Run the project evaluation | kujo agent eval | Add --json to any of these commands fo"
+      "text": "Kujo 1.11.0 release \u2014 kujo-agents v1.5.1 https://github.com/kujolang/kujo-agents/releases/tag/v1.5.1 . Kujo gives the Agent Project one local lifecycle for people and automation. | Task | Command | | --- | --- | | Diagnose the installed platform | kujo doctor agent | | Describe the resolved contract | kujo agent inspect | | Execute an agent | kujo agent run "
     },
     {
       "title": "Choose an Agent Project Profile",
@@ -52,7 +52,7 @@
       "audience": "developer",
       "difficulty": "beginner",
       "status": "stable",
-      "version": "1.4.0",
+      "version": "1.5.1",
       "tags": [
         "[ai, agents, profiles, integrations]"
       ],
@@ -61,7 +61,7 @@
         "Inspect before running",
         "Understand integration ownership"
       ],
-      "text": "Start with the smallest profile that expresses the agent you intend to own. Every profile produces the same repository-owned contract and can be reviewed before anything is installed or run. Profiles | Profile | Included capability | External requirement | | --- | --- | --- | | basic | Agents SDK fixture execution and Eval | None | | tools | Project tools an"
+      "text": "Kujo 1.11.0 release \u2014 kujo-agents v1.5.1 https://github.com/kujolang/kujo-agents/releases/tag/v1.5.1 . Start with the smallest profile that expresses the agent you intend to own. Every profile produces the same repository-owned contract and can be reviewed before anything is installed or run. Profiles | Profile | Included capability | External requirement | "
     },
     {
       "title": "AI and agents",
@@ -72,14 +72,14 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "stable agent path",
-      "version": "1.4.0",
+      "version": "1.5.1",
       "tags": [
         "[ai, agents, build]"
       ],
       "headings": [
         "Make videos with an agent"
       ],
-      "text": "Start with the ownership boundary that matches the job. For an agent that should live in Git, use Kujo's Agent Development Platform: The basic profile is offline and deterministic. Continue through Agent Projects /build/owned-agent-projects/ , then select a profile /build/agent-profiles/ , add credentials /build/agent-credentials/ only if a live provider is "
+      "text": "Kujo 1.11.0 release \u2014 kujo-agents v1.5.1 https://github.com/kujolang/kujo-agents/releases/tag/v1.5.1 . Start with the ownership boundary that matches the job. For an agent that should live in Git, use Kujo's Agent Development Platform: The basic profile is offline and deterministic. Continue through Agent Projects /build/owned-agent-projects/ , then select a"
     },
     {
       "title": "Applications and publishing",
@@ -138,7 +138,7 @@
       "audience": "developer",
       "difficulty": "beginner",
       "status": "stable",
-      "version": "1.4.0",
+      "version": "1.5.1",
       "tags": [
         "[ai, agents, projects, build]"
       ],
@@ -148,7 +148,7 @@
         "Prove the complete local lifecycle",
         "Continue building"
       ],
-      "text": "An Agent Project keeps the agent in your repository. Its instructions, model preference, skills, tools, knowledge, policies, workflows, evaluation, exact dependency pins, and runtime boundaries remain reviewable files instead of hidden hosted state. Install the focused agent toolchain The public installer downloads the current stable Kujo release assets, ver"
+      "text": "Kujo 1.11.0 release \u2014 kujo-agents v1.5.1 https://github.com/kujolang/kujo-agents/releases/tag/v1.5.1 . An Agent Project keeps the agent in your repository. Its instructions, model preference, skills, tools, knowledge, policies, workflows, evaluation, exact dependency pins, and runtime boundaries remain reviewable files instead of hidden hosted state. Install"
     },
     {
       "title": "Publishing House operator",
@@ -216,14 +216,14 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "local scope verified",
-      "version": "1.4.0",
+      "version": "1.5.1",
       "tags": [
         "[collection, agents, roles]"
       ],
       "headings": [
-        "Current distribution"
+        "Earlier distribution"
       ],
-      "text": "Agent roles should carry a clear objective, boundary, handoff format, and evidence expectation. Use them with Spec /tools/spec/ and Scent /tools/scent/ rather than treating a role prompt as a complete workflow. See the Kujo Agents repository https://github.com/kujolang/kujo-agents . Current distribution Kujo Agents 1.4.0 https://github.com/kujolang/kujo-agen"
+      "text": "Kujo 1.11.0 release \u2014 kujo-agents v1.5.1 https://github.com/kujolang/kujo-agents/releases/tag/v1.5.1 . Agent roles should carry a clear objective, boundary, handoff format, and evidence expectation. Use them with Spec /tools/spec/ and Scent /tools/scent/ rather than treating a role prompt as a complete workflow. See the Kujo Agents repository https://github."
     },
     {
       "title": "Benchmarks",
@@ -293,14 +293,14 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "local scope verified",
-      "version": "0.6.2",
+      "version": "0.6.3",
       "tags": [
         "[collection, workflows, receipts]"
       ],
       "headings": [
         "VideoOps production workflows"
       ],
-      "text": "Workflows connect a task contract to execution and evidence. Each pack should say what it consumes, what it runs, and where the receipt lives. The collection is the 0.6.2 release https://github.com/kujolang/kujo-workflows/releases/tag/v0.6.2 , with 44 local workflows. Kits have individual Ready, Limited, or Experimental labels; hosted runners and blanket pro"
+      "text": "Kujo 1.11.0 release \u2014 kujo-workflows v0.6.3 https://github.com/kujolang/kujo-workflows/releases/tag/v0.6.3 . Workflows connect a task contract to execution and evidence. Each pack should say what it consumes, what it runs, and where the receipt lives. The collection is the 0.6.2 release https://github.com/kujolang/kujo-workflows/releases/tag/v0.6.2 , with 44"
     },
     {
       "title": "Core / Foundation",
@@ -381,7 +381,7 @@
         "Native API operations",
         "Contracts and related guides"
       ],
-      "text": "Kujo has 75 provider integrations. Choose a standalone package choose-a-provider , built-in AI SDK preset ai-sdk-presets , or native API operation native-api-operations . Start each integration with the same setup workflow configure-a-provider . Choose a provider This table lists the 25 standalone provider packages reviewed on 2026-08-30 . AI SDK means the p"
+      "text": "Kujo has 75 provider integrations. Choose a standalone package choose-a-provider , built-in AI SDK preset ai-sdk-presets , or native API operation native-api-operations . Start each integration with the same setup workflow configure-a-provider . Choose a provider These 25 standalone packages expose different interfaces. The AI SDK column identifies packages "
     },
     {
       "title": "Ecosystem releases",
@@ -397,6 +397,15 @@
         "[ecosystem, releases, versions, installation]"
       ],
       "headings": [
+        "Verified releases for Kujo 1.11.0",
+        "Provider packages",
+        "Tools and primitives",
+        "Publishing and commerce",
+        "Packages, frameworks and showcases",
+        "Agents, workflows and factories",
+        "Host integrations and sites",
+        "Developer releases",
+        "Earlier release records",
         "Presentations 0.4.0",
         "Eval 2.0.0",
         "Software Factory 0.2.0",
@@ -405,7 +414,7 @@
         "Start here",
         "What changed in 1.8",
         "Experimental companion contracts",
-        "Published package releases",
+        "Other packages in the earlier inventory",
         "Recent changes worth checking",
         "Tags and source-only packages",
         "Agent discovery",
@@ -419,7 +428,7 @@
         "Kujo 1.9.0 runtime release",
         "Kujo Hermes 0.1.0"
       ],
-      "text": "This inventory was checked against all 86 public kujolang repositories on September 9, 2026 , with Scout and ReaderSignal refreshed from their September 26 releases, the first companion batch from September 28, Workcell/Ability/MCP and Dispatch from September 29, SSG from October 12, Kujo from October 4, Tribunal from October 7, Commerce from October 10, and"
+      "text": "Verified releases for Kujo 1.11.0 These 81 repository releases were checked on December 23, 2026. Versions refer to GitHub releases. Check the package manager or host before choosing an install command. Each project has its own verification scope. Provider packages - openai v0.2.0 https://github.com/kujolang/openai/releases/tag/v0.2.0 - gemini v0.2.0 https:/"
     },
     {
       "title": "Showcase Directory",
@@ -861,7 +870,7 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "local scope verified",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "tags": [
         "[showcase, ai, chat]"
       ],
@@ -874,9 +883,9 @@
         "How it fits",
         "Boundaries",
         "Reference",
-        "Current release and upgrade"
+        "Upgrade notes for 1.3.1"
       ],
-      "text": "Use it when\u2026 You want to run coding, review, content, or operations agents side by side while keeping their permissions, code changes, tool evidence, and recovery controls visible. Interface overview | Surface | What is available | | --- | --- | | App | Local multi-pane chat UI, persistent workspace tabs, live diffs, review comments, plans, steering, checkpo"
+      "text": "Kujo 1.11.0 release \u2014 ai-chat v1.3.2 https://github.com/kujolang/ai-chat/releases/tag/v1.3.2 . Use it when\u2026 You want to run coding, review, content, or operations agents side by side while keeping their permissions, code changes, tool evidence, and recovery controls visible. Interface overview | Surface | What is available | | --- | --- | | App | Local multi"
     },
     {
       "title": "Cinch",
@@ -937,7 +946,7 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "local scope verified",
-      "version": "current",
+      "version": "1.0.3",
       "tags": [
         "[showcase, api, sqlite]"
       ],
@@ -951,7 +960,7 @@
         "Boundaries",
         "Reference"
       ],
-      "text": "Use it when\u2026 You want a conventional API and frontend pattern with SQLite, explicit contracts, and recovery drills. Interface overview | Surface | What is available | | --- | --- | | API | Item and project CRUD, filtering, pagination, search, sorting, and health metadata | | Concurrency | If-Unmodified-Since, 428 preconditions, and 409 conflict responses | |"
+      "text": "Kujo 1.11.0 release \u2014 crud-api v1.0.3 https://github.com/kujolang/crud-api/releases/tag/v1.0.3 . Use it when\u2026 You want a conventional API and frontend pattern with SQLite, explicit contracts, and recovery drills. Interface overview | Surface | What is available | | --- | --- | | API | Item and project CRUD, filtering, pagination, search, sorting, and health "
     },
     {
       "title": "Intake",
@@ -962,7 +971,7 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "GitHub source release for local operators",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "tags": [
         "[showcase, intake, approvals, automation]"
       ],
@@ -974,7 +983,7 @@
         "Recovery",
         "Reference"
       ],
-      "text": "What it demonstrates Intake normalizes manual, file, webhook, Slack, GitHub, Jira, Linear, ClickUp, and email inputs into durable items, applies deterministic rules and safety checks, proposes actions, requires policy-defined approval, and exports reviewed learning. Install and try it Requires patched Node.js 22.23.4+, 24.22.1+, or 26.12.1+. What you get Loc"
+      "text": "Kujo 1.11.0 release \u2014 intake v0.4.0 https://github.com/kujolang/intake/releases/tag/v0.4.0 . What it demonstrates Intake normalizes manual, file, webhook, Slack, GitHub, Jira, Linear, ClickUp, and email inputs into durable items, applies deterministic rules and safety checks, proposes actions, requires policy-defined approval, and exports reviewed learning. "
     },
     {
       "title": "Presentations",
@@ -985,13 +994,13 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "preview",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "tags": [
         "[showcase, presentations, slides, publishing, sitekit]"
       ],
       "headings": [
         "Explore the 106 decks",
-        "Choose a download",
+        "Earlier downloads for 0.4.0",
         "Use it when\u2026",
         "Interface overview",
         "Main workflows",
@@ -1003,7 +1012,7 @@
         "Boundaries",
         "Reference"
       ],
-      "text": "Kujo Presentations turns structured deck source into a browser-native static site. Each deck gets numbered slide URLs, an overview, a reading edition, print and PDF output, and an optional presenter console. The source stays in normal files instead of a proprietary presentation format. Explore the 106 decks Presentations 0.4.0 adds 102 new decks across 11 co"
+      "text": "Kujo 1.11.0 release \u2014 presentations v0.4.1 https://github.com/kujolang/presentations/releases/tag/v0.4.1 . Source preview only. Deployment and human accessibility and language acceptance remain unverified. Kujo Presentations turns structured deck source into a browser-native static site. Each deck gets numbered slide URLs, an overview, a reading edition, pri"
     },
     {
       "title": "Software Factory",
@@ -1014,7 +1023,7 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "local scope verified",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "tags": [
         "[showcase, agents, workcell, testing, evidence]"
       ],
@@ -1023,7 +1032,7 @@
         "Install the tagged release",
         "Review the boundaries"
       ],
-      "text": "Start with an idea, a reviewed spec, a supported local repository, or a GitHub issue. Software Factory 0.2.0 gives you a candidate you can inspect, the checks that ran against it, and an evidence bundle a second operator can verify offline. What you can do - Freeze requirements and acceptance criteria with Spec before construction. The pinned catalog include"
+      "text": "Kujo 1.11.0 release \u2014 software-factory 0.2.1 https://github.com/kujolang/software-factory/releases/tag/0.2.1 . Start with an idea, a reviewed spec, a supported local repository, or a GitHub issue. Software Factory 0.2.1 gives you a candidate you can inspect, the checks that ran against it, and an evidence bundle a second operator can verify offline. What you"
     },
     {
       "title": "SSG",
@@ -1034,7 +1043,7 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "local scope verified",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "tags": [
         "[showcase, static, publishing]"
       ],
@@ -1050,7 +1059,7 @@
         "Boundaries",
         "Reference"
       ],
-      "text": "Use it when\u2026 You need a transparent, deterministic static publishing pipeline whose content, templates, assets, and generated outputs stay visible. Release 1.2.1 https://github.com/kujolang/ssg/releases/tag/v1.2.1 , published October 21, 2026, hardens network/filesystem and JSON-LD boundaries, bounds Ability inspection, replaces text minification with esbuil"
+      "text": "Kujo 1.11.0 release \u2014 ssg v1.2.2 https://github.com/kujolang/ssg/releases/tag/v1.2.2 . Use it when\u2026 You need a transparent, deterministic static publishing pipeline whose content, templates, assets, and generated outputs stay visible. Release 1.2.1 https://github.com/kujolang/ssg/releases/tag/v1.2.1 , published October 21, 2026, hardens network/filesystem an"
     },
     {
       "title": "TotalRecall",
@@ -1085,7 +1094,7 @@
       "audience": "developer",
       "difficulty": "advanced",
       "status": "stable runtime; SDK previews",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "tags": [
         "[tool, contracts, agents, mcp]"
       ],
@@ -1098,7 +1107,7 @@
         "Verify and learn more",
         "Version 1.3.0 and Kujo 1.6"
       ],
-      "text": "Kujo Ability gives an operation a stable identity, input and output schemas, declared effects, and retry semantics. Applications bind that definition to handlers and retain control of identity, permissions, credentials, approvals, storage, and transport. Install Ability 1.3.0 requires Kujo 1.6.0 or newer. Install the tagged release with Kennel /tools/kennel/"
+      "text": "Kujo 1.11.0 release \u2014 ability v1.3.1 https://github.com/kujolang/ability/releases/tag/v1.3.1 . Kujo Ability gives an operation a stable identity, input and output schemas, declared effects, and retry semantics. Applications bind that definition to handlers and retain control of identity, permissions, credentials, approvals, storage, and transport. Install Ab"
     },
     {
       "title": "Agents SDK",
@@ -1109,7 +1118,7 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "local scope verified",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "tags": [
         "[tool, agents, approvals]"
       ],
@@ -1127,7 +1136,7 @@
         "Version 1.1.3",
         "Operational limits"
       ],
-      "text": "Use it when\u2026 An AI call needs tools, approval boundaries, handoffs, tracing, session state, or explicit budgets. Interface overview | Surface | What is available | | --- | --- | | Runtime | Agent configuration, runners, lifecycle events, cancellation, and bounded retries | | Tools and safety | Typed tool registry, permissions, approvals, guardrails, and reda"
+      "text": "Kujo 1.11.0 release \u2014 agents-sdk v1.1.4 https://github.com/kujolang/agents-sdk/releases/tag/v1.1.4 . Use it when\u2026 An AI call needs tools, approval boundaries, handoffs, tracing, session state, or explicit budgets. Interface overview | Surface | What is available | | --- | --- | | Runtime | Agent configuration, runners, lifecycle events, cancellation, and bou"
     },
     {
       "title": "AI SDK",
@@ -1138,7 +1147,7 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "release documented",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "tags": [
         "[tool, ai, providers]"
       ],
@@ -1146,7 +1155,8 @@
         "Use it when",
         "Install",
         "Configure an integration from source",
-        "What 1.2.0 changes",
+        "What changed in 1.3.0",
+        "Changes in 1.2.0",
         "Streaming and compatibility",
         "Accounting boundaries",
         "Verification",
@@ -1155,7 +1165,7 @@
         "License",
         "Runtime for incremental HTTP collection"
       ],
-      "text": "Use it when You need chat or embedding calls with a shared response contract, retries, redaction, usage accounting, and offline fixtures. Install Install the published AI SDK 1.2.0 package with Kennel 1.1.0 or newer and Kujo 1.6.0 or newer. Kennel AI SDK releases https://kennel.kujolang.ai/ai-sdk/ Import src/ai sdk.kujo and src/providers.kujo. AI SDK is a li"
+      "text": "Kujo 1.11.0 release \u2014 ai-sdk v1.3.0 https://github.com/kujolang/ai-sdk/releases/tag/v1.3.0 . Provider verification was offline only. Use it when You need chat or embedding calls with a shared response contract, retries, redaction, usage accounting, and offline fixtures. Install Install the published AI SDK 1.3.0 package with Kennel 1.1.0 or newer and Kujo 1."
     },
     {
       "title": "AssetWorks",
@@ -1166,7 +1176,7 @@
       "audience": "all",
       "difficulty": "advanced",
       "status": "production-oriented local scope",
-      "version": "current",
+      "version": "0.4.0",
       "tags": [
         "[tool, media, provenance, accessibility]"
       ],
@@ -1177,7 +1187,7 @@
         "Boundaries",
         "Reference"
       ],
-      "text": "Use it when\u2026 Media work needs an immutable plan, provenance, captions or accessibility artifacts, deterministic probes, and checksum-backed validation. Five-minute example What you get Immutable records, append-only audit events, deterministic media evidence, optional signed manifests, and portable exports. Boundaries FFmpeg, image tooling, hosted storage, a"
+      "text": "Kujo 1.11.0 release \u2014 assetworks v0.4.0 https://github.com/kujolang/assetworks/releases/tag/v0.4.0 . Use it when\u2026 Media work needs an immutable plan, provenance, captions or accessibility artifacts, deterministic probes, and checksum-backed validation. Five-minute example What you get Immutable records, append-only audit events, deterministic media evidence,"
     },
     {
       "title": "BB Kujo",
@@ -1230,7 +1240,7 @@
       "audience": "developer",
       "difficulty": "beginner",
       "status": "local scope verified",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "tags": [
         "[tool, evidence, failures]"
       ],
@@ -1245,7 +1255,7 @@
         "Reference",
         "October 14 release update"
       ],
-      "text": "Use it when\u2026 A local failure needs to be handed to another person with enough context to reproduce it without leaking secrets. Interface overview | Surface | What is available | | --- | --- | | Capture | A failed command, --from-log, or --manual evidence | | Review | list, show latest, structured case JSON, Markdown, and reproduction notes | | Operations | d"
+      "text": "Kujo 1.11.0 release \u2014 casefile v1.0.3 https://github.com/kujolang/casefile/releases/tag/v1.0.3 . Use it when\u2026 A local failure needs to be handed to another person with enough context to reproduce it without leaking secrets. Interface overview | Surface | What is available | | --- | --- | | Capture | A failed command, --from-log, or --manual evidence | | Revi"
     },
     {
       "title": "ChangeBucket",
@@ -1256,7 +1266,7 @@
       "audience": "developer",
       "difficulty": "beginner",
       "status": "local scope verified",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "[tool, review, blast-radius]"
       ],
@@ -1270,7 +1280,7 @@
         "Boundaries",
         "Reference"
       ],
-      "text": "Use it when\u2026 You need a compact measure of how much changed and which parts of the repository are affected. Interface overview | Surface | What is available | | --- | --- | | Revision scope | --base, --head, and --repo | | Reports | Terminal summary plus --json, --markdown, and --output | | Budgets | check with maximum files, churn, and related thresholds | "
+      "text": "Kujo 1.11.0 release \u2014 changebucket v1.1.1 https://github.com/kujolang/changebucket/releases/tag/v1.1.1 . Use it when\u2026 You need a compact measure of how much changed and which parts of the repository are affected. Interface overview | Surface | What is available | | --- | --- | | Revision scope | --base, --head, and --repo | | Reports | Terminal summary plus "
     },
     {
       "title": "Commerce",
@@ -1280,8 +1290,8 @@
       "section": "Tools",
       "audience": "developer",
       "difficulty": "intermediate",
-      "status": "pre-1.0 release 0.5.1",
-      "version": "0.5.1",
+      "status": "pre-1.0 release 0.5.2",
+      "version": "0.5.2",
       "tags": [
         "[tool, commerce, ssg, web, square, stripe]"
       ],
@@ -1294,7 +1304,7 @@
         "Installation boundary",
         "Reference"
       ],
-      "text": "Use it when\u2026 A site needs validated products, hosted purchase links, a cart, or checkout that resolves trusted product data on the server. Start with Static Mode; add a runtime and durable processing only when needed. Install the released version Requires Node.js 22.23.4+, 24.22.1+, or 26.12.1+ within the supported release lines. Version 0.5.1 is published o"
+      "text": "Kujo 1.11.0 release \u2014 commerce v0.5.2 https://github.com/kujolang/commerce/releases/tag/v0.5.2 . Use it when\u2026 A site needs validated products, hosted purchase links, a cart, or checkout that resolves trusted product data on the server. Start with Static Mode; add a runtime and durable processing only when needed. Install the released version Requires Node.js"
     },
     {
       "title": "Concord",
@@ -1353,7 +1363,7 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "local scope verified",
-      "version": "1.4.1",
+      "version": "1.4.2",
       "tags": [
         "[tool, workflows, orchestration]"
       ],
@@ -1371,7 +1381,7 @@
         "Agent City",
         "Upgrade to 1.4.0"
       ],
-      "text": "Use it when\u2026 A task is a sequence of steps that can pause, resume, require approval, and leave a run receipt. Interface overview | Surface | What is available | | --- | --- | | Execute | demo, workflow templates, workflow files, JSON inputs, and tool allow/deny lists | | Continue | resume and decision-file resume paths | | Inspect | runs, show, inspect, JSON"
+      "text": "Kujo 1.11.0 release \u2014 dispatch v1.4.2 https://github.com/kujolang/dispatch/releases/tag/v1.4.2 . Use it when\u2026 A task is a sequence of steps that can pause, resume, require approval, and leave a run receipt. Interface overview | Surface | What is available | | --- | --- | | Execute | demo, workflow templates, workflow files, JSON inputs, and tool allow/deny l"
     },
     {
       "title": "Dossier",
@@ -1382,7 +1392,7 @@
       "audience": "all",
       "difficulty": "advanced",
       "status": "production-oriented local scope",
-      "version": "current",
+      "version": "0.3.0",
       "tags": [
         "[tool, evidence, claims, editorial]"
       ],
@@ -1393,7 +1403,7 @@
         "Boundaries",
         "Reference"
       ],
-      "text": "Use it when\u2026 Material claims need exact source identity, captured support, evidence classification, conflicts, quote approval, consent, rights, and freshness checks. Five-minute example What you get Immutable, checksum-bound records, bounded reports and packets, audit history, and portable exports. Boundaries Dossier preserves assertions and evidence state; "
+      "text": "Kujo 1.11.0 release \u2014 dossier v0.3.0 https://github.com/kujolang/dossier/releases/tag/v0.3.0 . Use it when\u2026 Material claims need exact source identity, captured support, evidence classification, conflicts, quote approval, consent, rights, and freshness checks. Five-minute example What you get Immutable, checksum-bound records, bounded reports and packets, au"
     },
     {
       "title": "Eval",
@@ -1431,7 +1441,7 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "local scope verified",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "[tool, architecture, boundaries]"
       ],
@@ -1446,7 +1456,7 @@
         "Reference",
         "October 14 release update"
       ],
-      "text": "Use it when\u2026 The repository has architectural boundaries, import rules, or a baseline that should fail loudly when changed. Interface overview | Surface | What is available | | --- | --- | | Setup | init and validate for fence.toml rules | | Checks | Full or --changed-only boundary analysis with optional baselines | | Explanation | explain <path for the rule"
+      "text": "Kujo 1.11.0 release \u2014 fence v1.1.1 https://github.com/kujolang/fence/releases/tag/v1.1.1 . Use it when\u2026 The repository has architectural boundaries, import rules, or a baseline that should fail loudly when changed. Interface overview | Surface | What is available | | --- | --- | | Setup | init and validate for fence.toml rules | | Checks | Full or --changed-"
     },
     {
       "title": "GalleyPack",
@@ -1457,7 +1467,7 @@
       "audience": "all",
       "difficulty": "advanced",
       "status": "production-oriented local scope",
-      "version": "current",
+      "version": "0.3.0",
       "tags": [
         "[tool, editorial, packaging, checksums]"
       ],
@@ -1468,7 +1478,7 @@
         "Boundaries",
         "Reference"
       ],
-      "text": "Use it when\u2026 Editorial artifacts need exact file binding, lineage, upstream evidence and review references, package freezing, comparison, and drift detection. Five-minute example What you get Immutable artifact and package records, manifests, hashes, lineage, comparisons, reports, history, and exports. Boundaries GalleyPack fails closed on unsafe paths, syml"
+      "text": "Kujo 1.11.0 release \u2014 galleypack v0.3.0 https://github.com/kujolang/galleypack/releases/tag/v0.3.0 . Use it when\u2026 Editorial artifacts need exact file binding, lineage, upstream evidence and review references, package freezing, comparison, and drift detection. Five-minute example What you get Immutable artifact and package records, manifests, hashes, lineage,"
     },
     {
       "title": "Howl",
@@ -1479,7 +1489,7 @@
       "audience": "developer",
       "difficulty": "beginner",
       "status": "local scope verified",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "tags": [
         "[tool, examples, publishing]"
       ],
@@ -1495,7 +1505,7 @@
         "Boundaries",
         "Reference"
       ],
-      "text": "Use it when\u2026 Examples need deterministic cards, captions, galleries, or HTML artifacts that can be reviewed beside the source. Interface overview | Surface | What is available | | --- | --- | | Setup | howl init scaffolds howl.json and starter examples without overwriting | | Review | validate, list, show <id , and caption <id | | Render | SVG, Markdown, HTM"
+      "text": "Kujo 1.11.0 release \u2014 howl v1.2.1 https://github.com/kujolang/howl/releases/tag/v1.2.1 . Use it when\u2026 Examples need deterministic cards, captions, galleries, or HTML artifacts that can be reviewed beside the source. Interface overview | Surface | What is available | | --- | --- | | Setup | howl init scaffolds howl.json and starter examples without overwritin"
     },
     {
       "title": "Kennel",
@@ -1506,7 +1516,7 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "stable",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "tags": [
         "[tool, packages, dependencies]"
       ],
@@ -1519,11 +1529,11 @@
         "How it fits",
         "Boundaries",
         "Reference",
-        "Current release: 1.2.1",
+        "Current release: 1.2.2",
         "Agent City",
         "October 14 release update"
       ],
-      "text": "Use it when\u2026 Your project needs a dependency manifest, resolved lockfile, source policy, or trust decision that should be reviewable. Interface overview | Surface | What is available | | --- | --- | | Project setup | new, init, and manifest generation | | Dependencies | add, install, and frozen lockfile validation | | Sources | Official HTTPS registry, local"
+      "text": "Kujo 1.11.0 release \u2014 kennel v1.2.2 https://github.com/kujolang/kennel/releases/tag/v1.2.2 . Use it when\u2026 Your project needs a dependency manifest, resolved lockfile, source policy, or trust decision that should be reviewable. Interface overview | Surface | What is available | | --- | --- | | Project setup | new, init, and manifest generation | | Dependencie"
     },
     {
       "title": "Kujo CMD",
@@ -1534,7 +1544,7 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "released",
-      "version": "0.3.0",
+      "version": "0.3.2",
       "tags": [
         "[tool, command-code, mcp, agents, integration]"
       ],
@@ -1547,7 +1557,7 @@
         "Optional browser checks",
         "Operate and upgrade"
       ],
-      "text": "Use it when\u2026 You want Command Code to discover and run a broad set of Kujo tools through one local MCP server while preserving Kujo approvals, receipts, identities, and project boundaries. Install The GitHub release is live. npm publication is temporarily pending restoration of the package's trusted-publisher or NPM TOKEN authorization, so the command above "
+      "text": "Kujo 1.11.0 release \u2014 kujo-cmd v0.3.2 https://github.com/kujolang/kujo-cmd/releases/tag/v0.3.2 . Use it when\u2026 You want Command Code to discover and run a broad set of Kujo tools through one local MCP server while preserving Kujo approvals, receipts, identities, and project boundaries. Install The first setup downloads 25 pinned Kujo source projects and the K"
     },
     {
       "title": "Kujo Hermes",
@@ -1558,7 +1568,7 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "released",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "tags": [
         "[tool, hermes, agents, ability, integration]"
       ],
@@ -1569,7 +1579,7 @@
         "Keep execution under your control",
         "Sources and next steps"
       ],
-      "text": "Kujo Hermes connects Hermes directly to canonical Kujo tools. It works with repositories in the languages supported by those tools; it is not limited to writing Kujo code. Install in your repository With Hermes 0.22.7 or newer, Git, and the official Kujo runtime installed, run: Accept Hermes's dependency and enable prompts, then start a new conversation. Set"
+      "text": "Kujo 1.11.0 release \u2014 kujo-hermes v0.1.1 https://github.com/kujolang/kujo-hermes/releases/tag/v0.1.1 . Kujo Hermes connects Hermes directly to canonical Kujo tools. It works with repositories in the languages supported by those tools; it is not limited to writing Kujo code. Install in your repository With Hermes 0.22.7 or newer, Git, and the official Kujo ru"
     },
     {
       "title": "Kujo OpenCode",
@@ -1579,8 +1589,8 @@
       "section": "Tools",
       "audience": "developer",
       "difficulty": "intermediate",
-      "status": "released",
-      "version": "0.2.1",
+      "status": "developer source release",
+      "version": "0.2.2",
       "tags": [
         "[tool, opencode, agents, ability, integration]"
       ],
@@ -1596,7 +1606,7 @@
         "Update and recover",
         "Verified release scope"
       ],
-      "text": "Use it when You want OpenCode to inspect a repository, build and test Kujo programs, review changes, check browser workflows, or collect release evidence. Kujo OpenCode provides a native plugin, six focused specialists, and a local MCP fallback. OpenCode owns the model connection; Kujo runs supported tools locally. Install and verify Requirements: Node.js 22"
+      "text": "Kujo 1.11.0 release \u2014 kujo-opencode v0.2.2 https://github.com/kujolang/kujo-opencode/releases/tag/v0.2.2 . Developer source only. The npm install below uses 0.2.1. Live specialist acceptance remains unverified. Use it when You want OpenCode to inspect a repository, build and test Kujo programs, review changes, check browser workflows, or collect release evid"
     },
     {
       "title": "Kujo Pi",
@@ -1607,7 +1617,7 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "released",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "tags": [
         "[tool, pi, integrations, telemetry, ability]"
       ],
@@ -1618,7 +1628,7 @@
         "Receipts and compatibility",
         "Reference"
       ],
-      "text": "Install and start Kujo Pi 1.2.1 is a separate npm package for the Pi host. It requires Node.js 22.23.4 on 22.x, 24.22.1 on 24.x, or 26.12.1 and later; npm 10 or newer; and Pi 0.84.3 or newer below 2.0. Use an existing Kujo runtime /install/ , or explicitly preview and approve the managed Kujo/Kennel setup on macOS and Linux. Windows users can use an existing"
+      "text": "Kujo 1.11.0 release \u2014 kujo-pi v1.2.2 https://github.com/kujolang/kujo-pi/releases/tag/v1.2.2 . Install and start Kujo Pi 1.2.2 is a separate npm package for the Pi host. It requires Node.js 22.23.4 on 22.x, 24.22.1 on 24.x, or 26.12.1 and later; npm 10 or newer; and Pi 0.84.3 or newer below 2.0. Use an existing Kujo runtime /install/ , or explicitly preview "
     },
     {
       "title": "Kujo",
@@ -1688,7 +1698,7 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "local scope verified",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "tags": [
         "[tool, browser, visual-qa]"
       ],
@@ -1702,7 +1712,7 @@
         "Boundaries",
         "Reference"
       ],
-      "text": "Use it when\u2026 A browser surface needs deterministic flow, screenshot, accessibility, link, or visual baseline checks. Interface overview | Surface | What is available | | --- | --- | | Checks | Page load, screenshots, assertions, links, accessibility, performance, and crawls | | Inspection | lens inspect for semantic browser state and safe selector evidence |"
+      "text": "Kujo 1.11.0 release \u2014 lens v1.2.0 https://github.com/kujolang/lens/releases/tag/v1.2.0 . Use it when\u2026 A browser surface needs deterministic flow, screenshot, accessibility, link, or visual baseline checks. Interface overview | Surface | What is available | | --- | --- | | Checks | Page load, screenshots, assertions, links, accessibility, performance, and cra"
     },
     {
       "title": "MCP",
@@ -1713,7 +1723,7 @@
       "audience": "developer",
       "difficulty": "advanced",
       "status": "local scope verified",
-      "version": "1.3.3",
+      "version": "1.3.4",
       "tags": [
         "[tool, mcp, integrations]"
       ],
@@ -1731,7 +1741,7 @@
         "Version 1.3.3 and Kujo 1.7",
         "October 14 release update"
       ],
-      "text": "Use it when\u2026 An agent needs a deliberate server boundary for tools or resources with roots, limits, auth, and a visible safety tier. Interface overview | Surface | What is available | | --- | --- | | Generator | make <repo with output and artifact-directory controls | | Profiles | Repo-specific discovery plus profile-only or artifacts-only generation | | Con"
+      "text": "Kujo 1.11.0 release \u2014 mcp v1.3.4 https://github.com/kujolang/mcp/releases/tag/v1.3.4 . Use it when\u2026 An agent needs a deliberate server boundary for tools or resources with roots, limits, auth, and a visible safety tier. Interface overview | Surface | What is available | | --- | --- | | Generator | make <repo with output and artifact-directory controls | | Pr"
     },
     {
       "title": "Muzzle",
@@ -1742,7 +1752,7 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "local scope verified",
-      "version": "1.1.3",
+      "version": "1.2.0",
       "tags": [
         "[tool, workflows, logs]"
       ],
@@ -1757,7 +1767,7 @@
         "Boundaries",
         "Reference"
       ],
-      "text": "Use it when\u2026 A trusted workflow produces too much console noise but its complete log and outcome still need to remain available. Interface overview | Surface | What is available | | --- | --- | | Setup | muzzle init and workflow definitions under .muzzle/workflows/ | | Execution | muzzle run <name , arguments, timeouts, dry-run, JSON, and verbose modes | | R"
+      "text": "Kujo 1.11.0 release \u2014 muzzle v1.2.0 https://github.com/kujolang/muzzle/releases/tag/v1.2.0 . Use it when\u2026 A trusted workflow produces too much console noise but its complete log and outcome still need to remain available. Interface overview | Surface | What is available | | --- | --- | | Setup | muzzle init and workflow definitions under .muzzle/workflows/ |"
     },
     {
       "title": "PackWrite",
@@ -1768,7 +1778,7 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "released",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "tags": [
         "[tool, agents, packs, planning, review]"
       ],
@@ -1788,7 +1798,7 @@
         "Boundaries",
         "Reference"
       ],
-      "text": "Use it when\u2026 You have a substantial project brief, feature plan, or repository migration that is too large to trust to one transient chat. PackWrite turns that intent into a versionable agent/ operating manual with bounded phases, acceptance criteria, handoff state, decisions, and reviewer guidance. PackWrite is local-first and AI-assisted. It compiles the p"
+      "text": "Kujo 1.11.0 release \u2014 packwrite v1.2.0 https://github.com/kujolang/packwrite/releases/tag/v1.2.0 . Use it when\u2026 You have a substantial project brief, feature plan, or repository migration that is too large to trust to one transient chat. PackWrite turns that intent into a versionable agent/ operating manual with bounded phases, acceptance criteria, handoff s"
     },
     {
       "title": "Kujo for Paperclip",
@@ -1822,7 +1832,7 @@
       "audience": "developer",
       "difficulty": "beginner",
       "status": "local scope verified",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "tags": [
         "[tool, review, diff]"
       ],
@@ -1837,7 +1847,7 @@
         "Reference",
         "October 14 release update"
       ],
-      "text": "Use it when\u2026 The implementation is done and a reviewer needs the intent, changed files, risk, and test evidence in one compact brief. Interface overview | Surface | What is available | | --- | --- | | Summary | summarize for intent, changed files, risk, and diff statistics | | Tests | suggest-tests for evidence matched to the change | | Handoff | handoff for"
+      "text": "Kujo 1.11.0 release \u2014 patchbrief v1.0.4 https://github.com/kujolang/patchbrief/releases/tag/v1.0.4 . Use it when\u2026 The implementation is done and a reviewer needs the intent, changed files, risk, and test evidence in one compact brief. Interface overview | Surface | What is available | | --- | --- | | Summary | summarize for intent, changed files, risk, and d"
     },
     {
       "title": "PressWire",
@@ -1848,7 +1858,7 @@
       "audience": "all",
       "difficulty": "advanced",
       "status": "production-oriented local scope",
-      "version": "current",
+      "version": "0.3.0",
       "tags": [
         "[tool, publishing, approvals, receipts]"
       ],
@@ -1859,7 +1869,7 @@
         "Boundaries",
         "Reference"
       ],
-      "text": "Use it when\u2026 A publication effect needs preflight checks, approval evidence, idempotency, resumable reconciliation, explicit compensation, corrections, and a durable receipt. Five-minute example What you get Immutable publication records, append-only audit events, bounded effect state, receipts, correction evidence, and optional VersionSeal verification. Bou"
+      "text": "Kujo 1.11.0 release \u2014 presswire v0.3.0 https://github.com/kujolang/presswire/releases/tag/v0.3.0 . Use it when\u2026 A publication effect needs preflight checks, approval evidence, idempotency, resumable reconciliation, explicit compensation, corrections, and a durable receipt. Five-minute example What you get Immutable publication records, append-only audit even"
     },
     {
       "title": "RAG",
@@ -1896,7 +1906,7 @@
       "audience": "all",
       "difficulty": "advanced",
       "status": "production-oriented local scope",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "tags": [
         "[tool, analytics, privacy, learning]"
       ],
@@ -1909,7 +1919,7 @@
         "Boundaries",
         "Reference"
       ],
-      "text": "Use it when\u2026 Audience learning needs immutable measurement snapshots, feedback, compatible comparisons, and evidence links. Statistical sampling, retention decisions, and adapter privacy checks are Kujo module APIs; the CLI operates on stored records. Install 0.3.0 Requires POSIX Kujo 1.5.0 at revision d501c2c46c51718ee10c4434f6cf9750bbd81453 or a compatible"
+      "text": "Kujo 1.11.0 release \u2014 readersignal v0.3.1 https://github.com/kujolang/readersignal/releases/tag/v0.3.1 . Use it when\u2026 Audience learning needs immutable measurement snapshots, feedback, compatible comparisons, and evidence links. Statistical sampling, retention decisions, and adapter privacy checks are Kujo module APIs; the CLI operates on stored records. Ins"
     },
     {
       "title": "Redact",
@@ -1920,7 +1930,7 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "stable 1.0 local scope",
-      "version": "current",
+      "version": "1.2.0",
       "tags": [
         "[tool, privacy, redaction]"
       ],
@@ -1931,7 +1941,7 @@
         "Boundaries",
         "Reference"
       ],
-      "text": "Use it when\u2026 Text or Markdown must be sanitized before it enters an AI context pack, evidence bundle, or external handoff. Five-minute example What you get A sanitized file and an audit run tied to the selected policy. Boundaries Redact is a deterministic aid, not a promise of complete PII detection. It supports local .txt and .md paths in its stable scope, "
+      "text": "Kujo 1.11.0 release \u2014 redact v1.2.0 https://github.com/kujolang/redact/releases/tag/v1.2.0 . Use it when\u2026 Text or Markdown must be sanitized before it enters an AI context pack, evidence bundle, or external handoff. Five-minute example What you get A sanitized file and an audit run tied to the selected policy. Boundaries Redact is a deterministic aid, not a "
     },
     {
       "title": "Relay",
@@ -1941,8 +1951,8 @@
       "section": "Tools",
       "audience": "developer",
       "difficulty": "advanced",
-      "status": "stable v1 local scope",
-      "version": "current",
+      "status": "developer source release",
+      "version": "1.1.1",
       "tags": [
         "[tool, agents, missions, orchestration]"
       ],
@@ -1953,7 +1963,7 @@
         "Boundaries",
         "Reference"
       ],
-      "text": "Use it when\u2026 An agent mission needs fixture or Watchdog-routed chat, policy-bound tools, an existing repository or isolated worktree, pause/resume controls, and integrity-checked evidence. Five-minute example What you get Mission state, tool and policy evidence, run listings, verification, and portable run exports. Boundaries Relay is not hosted orchestratio"
+      "text": "Kujo 1.11.0 release \u2014 relay v1.1.1 https://github.com/kujolang/relay/releases/tag/v1.1.1 . Developer release. Live model and Watchdog acceptance remain unverified. Use it when\u2026 An agent mission needs fixture or Watchdog-routed chat, policy-bound tools, an existing repository or isolated worktree, pause/resume controls, and integrity-checked evidence. Five-mi"
     },
     {
       "title": "RunLedger",
@@ -1964,7 +1974,7 @@
       "audience": "developer",
       "difficulty": "beginner",
       "status": "local scope verified",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "tags": [
         "[tool, evidence, receipts]"
       ],
@@ -1979,7 +1989,7 @@
         "Reference",
         "Published release and current development"
       ],
-      "text": "Use it when\u2026 You need a durable receipt for what ran, when it ran, what it used, and whether it passed. Interface overview | Surface | What is available | | --- | --- | | Lifecycle | start and finish with task, status, verdict, and git metadata | | Accounting | usage, cost, and notes attached to a run | | Review | list, show, compare, and Markdown report | |"
+      "text": "Kujo 1.11.0 release \u2014 runledger v1.2.2 https://github.com/kujolang/runledger/releases/tag/v1.2.2 . Use it when\u2026 You need a durable receipt for what ran, when it ran, what it used, and whether it passed. Interface overview | Surface | What is available | | --- | --- | | Lifecycle | start and finish with task, status, verdict, and git metadata | | Accounting |"
     },
     {
       "title": "Scent",
@@ -1990,7 +2000,7 @@
       "audience": "developer",
       "difficulty": "beginner",
       "status": "local scope verified",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "[tool, context, redaction]"
       ],
@@ -2005,7 +2015,7 @@
         "Reference",
         "October 14 release update"
       ],
-      "text": "Use it when\u2026 The repository is larger than the task and the next agent or reviewer needs a compact, scoped context pack. Interface overview | Surface | What is available | | --- | --- | | Selection | Task text, model target, token budget, changed/staged filters, and path selectors | | Preview | --dry-run, compact --json, estimates, warnings, and no artifact "
+      "text": "Kujo 1.11.0 release \u2014 scent v1.1.1 https://github.com/kujolang/scent/releases/tag/v1.1.1 . Use it when\u2026 The repository is larger than the task and the next agent or reviewer needs a compact, scoped context pack. Interface overview | Surface | What is available | | --- | --- | | Selection | Task text, model target, token budget, changed/staged filters, and pa"
     },
     {
       "title": "Scout",
@@ -2016,7 +2026,7 @@
       "audience": "developer",
       "difficulty": "beginner",
       "status": "local scope verified",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "tags": [
         "[tool, context, repository]"
       ],
@@ -2030,7 +2040,7 @@
         "Boundaries",
         "Reference"
       ],
-      "text": "Use it when\u2026 You need to understand a repository's files, entry points, contracts, dependencies, and risk before changing it. Interface overview | Surface | What is available | | --- | --- | | Scan | Repository path, depth, quick mode, and output-directory controls | | Focus | Skip dependency, route, or security analysis when it is outside the task | | Secur"
+      "text": "Kujo 1.11.0 release \u2014 scout v1.1.1 https://github.com/kujolang/scout/releases/tag/v1.1.1 . Use it when\u2026 You need to understand a repository's files, entry points, contracts, dependencies, and risk before changing it. Interface overview | Surface | What is available | | --- | --- | | Scan | Repository path, depth, quick mode, and output-directory controls | |"
     },
     {
       "title": "SearchBridge",
@@ -2040,8 +2050,8 @@
       "section": "Tools",
       "audience": "developer",
       "difficulty": "advanced",
-      "status": "stable 1.0.2",
-      "version": "1.0.2",
+      "status": "stable 1.0.4",
+      "version": "1.0.4",
       "tags": [
         "[tool, search, analytics, web]"
       ],
@@ -2054,7 +2064,7 @@
         "Boundaries",
         "Reference"
       ],
-      "text": "Use it when\u2026 A WebOps workflow needs one bounded contract for search performance, analytics, URL inspection, PageSpeed, CrUX, backlinks, keyword data, or explicit index submission. Five-minute example What you get Credential-redacted, bounded searchbridge.result/v1 evidence that can use deterministic fixtures, caches, protected replay, or explicitly configur"
+      "text": "Kujo 1.11.0 release \u2014 searchbridge v1.0.4 https://github.com/kujolang/searchbridge/releases/tag/v1.0.4 . Use it when\u2026 A WebOps workflow needs one bounded contract for search performance, analytics, URL inspection, PageSpeed, CrUX, backlinks, keyword data, or explicit index submission. Five-minute example What you get Credential-redacted, bounded searchbridge"
     },
     {
       "title": "ShipCheck",
@@ -2065,7 +2075,7 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "local scope verified",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "tags": [
         "[tool, release, gates]"
       ],
@@ -2080,7 +2090,7 @@
         "Reference",
         "October 14 release update"
       ],
-      "text": "Use it when\u2026 You want a release checklist and gate report that makes missing proof visible. Interface overview | Surface | What is available | | --- | --- | | Discovery | scan a repository for release-readiness evidence | | Checklist | Generate the applicable release checks and missing items | | Enforcement | gate with process-friendly exit semantics | | Com"
+      "text": "Kujo 1.11.0 release \u2014 shipcheck v1.0.3 https://github.com/kujolang/shipcheck/releases/tag/v1.0.3 . Use it when\u2026 You want a release checklist and gate report that makes missing proof visible. Interface overview | Surface | What is available | | --- | --- | | Discovery | scan a repository for release-readiness evidence | | Checklist | Generate the applicable r"
     },
     {
       "title": "SiteKit",
@@ -2162,7 +2172,7 @@
       "audience": "developer",
       "difficulty": "beginner",
       "status": "local scope verified",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "tags": [
         "[tool, contracts, tasks]"
       ],
@@ -2176,7 +2186,7 @@
         "Boundaries",
         "Reference"
       ],
-      "text": "Use it when\u2026 The request is too open-ended to evaluate safely and needs an objective, constraints, acceptance checks, and completion state. Interface overview | Surface | What is available | | --- | --- | | Contracts | .spec.yml, .spec.yaml, .spec.toml, and .spec.json | | Authoring | spec init, template, list, search, and status | | Validation | spec validat"
+      "text": "Kujo 1.11.0 release \u2014 spec v1.0.3 https://github.com/kujolang/spec/releases/tag/v1.0.3 . Use it when\u2026 The request is too open-ended to evaluate safely and needs an objective, constraints, acceptance checks, and completion state. Interface overview | Surface | What is available | | --- | --- | | Contracts | .spec.yml, .spec.yaml, .spec.toml, and .spec.json | "
     },
     {
       "title": "StoryDesk",
@@ -2187,7 +2197,7 @@
       "audience": "all",
       "difficulty": "intermediate",
       "status": "production-oriented local scope",
-      "version": "current",
+      "version": "0.3.1",
       "tags": [
         "[tool, editorial, planning, workflow]"
       ],
@@ -2198,7 +2208,7 @@
         "Boundaries",
         "Reference"
       ],
-      "text": "Use it when\u2026 An editorial operation needs a control desk for ideas, campaigns, commissions, assignment, status, blockers, handoffs, daily packets, and human review queues. Five-minute example What you get Immutable local records, audit-oriented history, deterministic packets, review queues, and portable exports with optional signing. Boundaries StoryDesk rec"
+      "text": "Kujo 1.11.0 release \u2014 storydesk v0.3.1 https://github.com/kujolang/storydesk/releases/tag/v0.3.1 . Use it when\u2026 An editorial operation needs a control desk for ideas, campaigns, commissions, assignment, status, blockers, handoffs, daily packets, and human review queues. Five-minute example What you get Immutable local records, audit-oriented history, determi"
     },
     {
       "title": "Tribunal",
@@ -2208,21 +2218,21 @@
       "section": "Tools",
       "audience": "all",
       "difficulty": "advanced",
-      "status": "stable 1.0.2 operator-controlled scope",
-      "version": "current",
+      "status": "stable 1.0.3 operator-controlled scope",
+      "version": "1.0.3",
       "tags": [
         "[tool, decisions, review, evidence]"
       ],
       "headings": [
         "Use it when\u2026",
-        "Current release: 1.0.2",
+        "Earlier release 1.0.2",
         "Five-minute example",
         "What you get",
         "Boundaries",
         "Recover an interrupted index update",
         "Reference"
       ],
-      "text": "Use it when\u2026 A consequential proposal needs independent specialist testimony, cross-examination, a fatal-flaw pass, a ruling, and an execution-ready decision packet. Current release: 1.0.2 Tribunal 1.0.2 https://github.com/kujolang/tribunal/releases/tag/v1.0.2 is a patch release for local and operator-controlled review. It hardens conditional store publicati"
+      "text": "Kujo 1.11.0 release \u2014 tribunal v1.0.3 https://github.com/kujolang/tribunal/releases/tag/v1.0.3 . Use it when\u2026 A consequential proposal needs independent specialist testimony, cross-examination, a fatal-flaw pass, a ruling, and an execution-ready decision packet. Earlier release 1.0.2 Tribunal 1.0.2 https://github.com/kujolang/tribunal/releases/tag/v1.0.2 is "
     },
     {
       "title": "VersionSeal",
@@ -2233,7 +2243,7 @@
       "audience": "all",
       "difficulty": "advanced",
       "status": "production-oriented local scope",
-      "version": "current",
+      "version": "0.3.1",
       "tags": [
         "[tool, approval, checksums, governance]"
       ],
@@ -2244,7 +2254,7 @@
         "Boundaries",
         "Reference"
       ],
-      "text": "Use it when\u2026 An approval must identify an exact artifact version, actor authority, policy, expiry, quorum, separation of duties, and revocation state. Five-minute example What you get Immutable approval and revocation records, checksum verification, audit events, policy evaluation, optional RSA/HMAC evidence, and portable exports. Boundaries VersionSeal does"
+      "text": "Kujo 1.11.0 release \u2014 versionseal v0.3.1 https://github.com/kujolang/versionseal/releases/tag/v0.3.1 . Use it when\u2026 An approval must identify an exact artifact version, actor authority, policy, expiry, quorum, separation of duties, and revocation state. Five-minute example What you get Immutable approval and revocation records, checksum verification, audit e"
     },
     {
       "title": "Ward",
@@ -2280,7 +2290,7 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "local scope verified",
-      "version": "1.2.2",
+      "version": "2.0.1",
       "tags": [
         "[tool, telemetry, ai]"
       ],
@@ -2293,11 +2303,11 @@
         "How it fits",
         "Boundaries",
         "Reference",
-        "Published release",
+        "Earlier 1.x releases",
         "Retained 1.1 behavior",
         "Agent City"
       ],
-      "text": "Use it when\u2026 You need a local proxy or dashboard to understand AI request volume, cost, latency, errors, and audit records. Interface overview | Surface | What is available | | --- | --- | | Proxy | OpenAI-compatible requests under /proxy/v1 with passthrough or override auth | | APIs | /api/requests, /api/proxy-config, health, readiness, and structured expor"
+      "text": "Kujo 1.11.0 release \u2014 watchdog v2.0.1 https://github.com/kujolang/watchdog/releases/tag/v2.0.1 . Use it when\u2026 You need a local proxy or dashboard to understand AI request volume, cost, latency, errors, and audit records. Interface overview | Surface | What is available | | --- | --- | | Proxy | OpenAI-compatible requests under /proxy/v1 with passthrough or o"
     },
     {
       "title": "Workcell",
@@ -2308,7 +2318,7 @@
       "audience": "developer",
       "difficulty": "advanced",
       "status": "stable within local and CI scope",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "tags": [
         "[tool, execution, containers, security]"
       ],
@@ -2323,7 +2333,7 @@
         "Version 1.3.0 and Kujo 1.6",
         "Agent City"
       ],
-      "text": "Use it when\u2026 A workflow needs a disposable Git worktree, bounded container resources, explicit network and filesystem policy, declared artifact export, and an integrity-verifiable receipt. Interface overview Workcell validates an execution definition, prepares a disposable Git workspace, runs the workload through Docker or Podman, exports declared artifacts,"
+      "text": "Kujo 1.11.0 release \u2014 workcell v1.3.1 https://github.com/kujolang/workcell/releases/tag/v1.3.1 . Use it when\u2026 A workflow needs a disposable Git worktree, bounded container resources, explicit network and filesystem policy, declared artifact export, and an integrity-verifiable receipt. Interface overview Workcell validates an execution definition, prepares a "
     }
   ]
 }

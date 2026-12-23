@@ -102,8 +102,9 @@
 		</ul>
 	</aside>
 	<article class="docs-article">
-		<h1 id="watchdog">Watchdog</h1><p class="docs-description">Observe AI requests, tools, costs, latency, errors, and audit events.</p><div class="docs-meta" aria-label="Page metadata"><span class="docs-badge docs-badge-audience"><span>Audience</span>developer</span><span class="docs-badge docs-badge-difficulty"><span>Difficulty</span>intermediate</span><span class="docs-badge docs-badge-status"><span>Status</span>local scope verified</span><span class="docs-badge docs-badge-version"><span>Version</span>1.2.2</span><span class="docs-badge docs-badge-updated"><span>Updated</span>2026-10-21</span></div>
-		<div class="docs-body"><!--email_off--><h2 id="use-it-when">Use it when…</h2>
+		<h1 id="watchdog">Watchdog</h1><p class="docs-description">Observe AI requests, tools, costs, latency, errors, and audit events.</p><div class="docs-meta" aria-label="Page metadata"><span class="docs-badge docs-badge-audience"><span>Audience</span>developer</span><span class="docs-badge docs-badge-difficulty"><span>Difficulty</span>intermediate</span><span class="docs-badge docs-badge-status"><span>Status</span>local scope verified</span><span class="docs-badge docs-badge-version"><span>Version</span>2.0.1</span><span class="docs-badge docs-badge-updated"><span>Updated</span>2026-12-23</span></div>
+		<div class="docs-body"><!--email_off--><p>Kujo 1.11.0 release — <a href="https://github.com/kujolang/watchdog/releases/tag/v2.0.1">watchdog v2.0.1</a>.</p>
+<h2 id="use-it-when">Use it when…</h2>
 <p>You need a local proxy or dashboard to understand AI request volume, cost, latency, errors, and audit records.</p>
 <h2 id="interface-overview">Interface overview</h2>
 <table><thead><tr>
@@ -151,7 +152,7 @@ curl http://127.0.0.1:7700/api/proxy-config</code></pre>
 <p>Watchdog is not a managed observability service; credentials and deployment remain integrator-owned.</p>
 <h2 id="reference">Reference</h2>
 <p>See the <a href="https://github.com/kujolang/watchdog">Watchdog repository</a>.</p>
-<h2 id="published-release">Published release</h2>
+<h2 id="earlier-1-x-releases">Earlier 1.x releases</h2>
 <p><a href="https://github.com/kujolang/watchdog/releases/tag/v1.2.2">Watchdog v1.2.2</a> fixes gateway credential forwarding, sensitive metadata handling, OTLP retries and delivery queue limits. It reduces canonical intake work, client cloning and backup memory use. Provider and OpenRouter pricing catalogs are refreshed; displayed costs remain estimates.</p>
 <p>Existing routes and schema versions remain compatible. Invalid typed telemetry now returns an error, and changed OTLP records with an existing identity return 409. Keep API, gateway and provider credentials separate. Copy <code>config/proxy.example.json</code> when creating a local proxy configuration.</p>
 <p>Use Kujo 1.6.0 or newer. Runtime measurement references and RunLedger correlation remain observational: they do not authorize execution or replay and do not prove business effects. Operators still own authentication, retention and deployment. Use an independent edge limiter when you need abuse protection; Watchdog&apos;s per-session buckets trust caller-supplied identity headers.</p>
@@ -161,11 +162,11 @@ curl http://127.0.0.1:7700/api/proxy-config</code></pre>
 <h2 id="agent-city">Agent City</h2>
 <p><a href="/showcases/agent-city/">Agent City</a> uses Watchdog telemetry to show observed agent work and source health in a pixel-art city.</p><!--/email_off--></div><nav class="docs-prev-next" aria-label="Previous and next pages"><a class="docs-pagination-link docs-pagination-prev" href="/tools/fence/" rel="prev"><span>Previous</span></a><a class="docs-pagination-link docs-pagination-next" href="/tools/leash/" rel="next"><span>Next</span></a></nav>
 	</article>
-	<nav class="docs-toc" aria-label="On this page"><h2 id="on-this-page">On this page</h2><ol><li class="toc-level-2"><a href="#use-it-when">Use it when…</a></li><li class="toc-level-2"><a href="#interface-overview">Interface overview</a></li><li class="toc-level-2"><a href="#main-workflows">Main workflows</a></li><li class="toc-level-2"><a href="#five-minute-example">Five-minute example</a></li><li class="toc-level-2"><a href="#what-you-get">What you get</a></li><li class="toc-level-2"><a href="#how-it-fits">How it fits</a></li><li class="toc-level-2"><a href="#boundaries">Boundaries</a></li><li class="toc-level-2"><a href="#reference">Reference</a></li><li class="toc-level-2"><a href="#published-release">Published release</a></li><li class="toc-level-2"><a href="#agent-city">Agent City</a></li></ol></nav>
+	<nav class="docs-toc" aria-label="On this page"><h2 id="on-this-page">On this page</h2><ol><li class="toc-level-2"><a href="#use-it-when">Use it when…</a></li><li class="toc-level-2"><a href="#interface-overview">Interface overview</a></li><li class="toc-level-2"><a href="#main-workflows">Main workflows</a></li><li class="toc-level-2"><a href="#five-minute-example">Five-minute example</a></li><li class="toc-level-2"><a href="#what-you-get">What you get</a></li><li class="toc-level-2"><a href="#how-it-fits">How it fits</a></li><li class="toc-level-2"><a href="#boundaries">Boundaries</a></li><li class="toc-level-2"><a href="#reference">Reference</a></li><li class="toc-level-2"><a href="#earlier-1-x-releases">Earlier 1.x releases</a></li><li class="toc-level-2"><a href="#agent-city">Agent City</a></li></ol></nav>
 </main>
 
 <footer class="docs-footer" id="footer">
-	<div class="docs-footer-brand"><a href="https://kujolang.ai"><img src="../../assets/img/kujo-logomark-black.svg" alt="" width="32" height="32"><strong>Kujo</strong></a><span>Docs v1.4.9</span></div>
+	<div class="docs-footer-brand"><a href="https://kujolang.ai"><img src="../../assets/img/kujo-logomark-black.svg" alt="" width="32" height="32"><strong>Kujo</strong></a><span>Docs v1.4.10</span></div>
 	<nav aria-label="Footer navigation"><a href="/reference/">Reference</a><a href="/support/">Support</a><a href="/release-boundaries/">Release boundaries</a><a href="/llms.txt">llms.txt</a></nav>
 </footer>
 <script src="../../assets/sitekit/sitekit.js"></script>
