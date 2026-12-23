@@ -9,12 +9,14 @@ order: 60
 audience: developer
 difficulty: intermediate
 status: GitHub source release for local operators
-version: 0.3.0
-last_updated: "2026-10-22"
+version: "0.4.0"
+last_updated: "2026-12-23"
 scope: local-first reference application
 source_repo: intake
 tags: [showcase, intake, approvals, automation]
 ---
+
+Kujo 1.11.0 release — [intake v0.4.0](https://github.com/kujolang/intake/releases/tag/v0.4.0).
 
 ## What it demonstrates
 
@@ -25,7 +27,7 @@ Intake normalizes manual, file, webhook, Slack, GitHub, Jira, Linear, ClickUp, a
 Requires patched Node.js 22.23.4+, 24.22.1+, or 26.12.1+.
 
 ```bash
-git clone --branch v0.3.0 https://github.com/kujolang/intake.git
+git clone --branch v0.4.0 https://github.com/kujolang/intake.git
 cd intake
 npm ci
 npm link

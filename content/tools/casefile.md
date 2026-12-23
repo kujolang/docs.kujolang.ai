@@ -9,14 +9,16 @@ order: 220
 audience: developer
 difficulty: beginner
 status: local scope verified
-version: "1.0.2"
-last_updated: "2026-10-21"
+version: "1.0.3"
+last_updated: "2026-12-23"
 scope: local-first
 source_repo: casefile
 previous: /tools/packwrite/
 next: /tools/lens/
 tags: [tool, evidence, failures]
 ---
+
+Kujo 1.11.0 release — [casefile v1.0.3](https://github.com/kujolang/casefile/releases/tag/v1.0.3).
 
 
 ## Use it when…

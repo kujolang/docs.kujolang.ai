@@ -9,14 +9,16 @@ order: 110
 audience: developer
 difficulty: beginner
 status: local scope verified
-version: 1.1.0
-last_updated: "2026-10-14"
+version: "1.1.1"
+last_updated: "2026-12-23"
 scope: local-first
 source_repo: scent
 previous: /tools/agents-sdk/
 next: /tools/fence/
 tags: [tool, context, redaction]
 ---
+
+Kujo 1.11.0 release — [scent v1.1.1](https://github.com/kujolang/scent/releases/tag/v1.1.1).
 
 
 ## Use it when…

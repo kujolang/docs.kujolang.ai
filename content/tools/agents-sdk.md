@@ -9,14 +9,16 @@ order: 100
 audience: developer
 difficulty: intermediate
 status: local scope verified
-version: 1.1.3
-last_updated: 2026-10-13
+version: "1.1.4"
+last_updated: "2026-12-23"
 scope: local-first
 source_repo: agents-sdk
 previous: /tools/ai-sdk/
 next: /tools/scent/
 tags: [tool, agents, approvals]
 ---
+
+Kujo 1.11.0 release — [agents-sdk v1.1.4](https://github.com/kujolang/agents-sdk/releases/tag/v1.1.4).
 
 
 ## Use it when…
@@ -44,11 +46,11 @@ An AI call needs tools, approval boundaries, handoffs, tracing, session state, o
 Use Kujo 1.6.0 or newer and Kennel 1.1.0 or newer:
 
 ```bash
-kennel add agents-sdk@1.1.3
+kennel add agents-sdk@1.1.4
 kennel install
 ```
 
-The package pins Ability 1.0.1 to an exact Git commit, so installation requires Git
+The package pins Ability to an exact Git commit, so installation requires Git
 and GitHub access. Model calls use host callbacks; offline examples need no provider
 credentials.
 

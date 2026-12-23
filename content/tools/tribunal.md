@@ -8,19 +8,21 @@ nav_title: Tribunal
 order: 125
 audience: all
 difficulty: advanced
-status: stable 1.0.2 operator-controlled scope
-version: current
-last_updated: 2026-10-07
+status: stable 1.0.3 operator-controlled scope
+version: "1.0.3"
+last_updated: "2026-12-23"
 scope: local and operator-controlled
 source_repo: tribunal
 tags: [tool, decisions, review, evidence]
 ---
 
+Kujo 1.11.0 release — [tribunal v1.0.3](https://github.com/kujolang/tribunal/releases/tag/v1.0.3).
+
 ## Use it when…
 
 A consequential proposal needs independent specialist testimony, cross-examination, a fatal-flaw pass, a ruling, and an execution-ready decision packet.
 
-## Current release: 1.0.2
+## Earlier release 1.0.2
 
 [Tribunal 1.0.2](https://github.com/kujolang/tribunal/releases/tag/v1.0.2) is a patch release for local and operator-controlled review. It hardens conditional store publication, governance history, event validation, encrypted inventories, and concurrent index locking. Archives contain only clean, committed inputs, and existing-directory handling avoids redundant parent traversal. The v1 library API and evidence formats are unchanged.
 

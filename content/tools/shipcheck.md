@@ -9,14 +9,16 @@ order: 200
 audience: developer
 difficulty: intermediate
 status: local scope verified
-version: "1.0.2"
-last_updated: "2026-10-21"
+version: "1.0.3"
+last_updated: "2026-12-23"
 scope: local-first
 source_repo: shipcheck
 previous: /tools/concord/
 next: /tools/packwrite/
 tags: [tool, release, gates]
 ---
+
+Kujo 1.11.0 release — [shipcheck v1.0.3](https://github.com/kujolang/shipcheck/releases/tag/v1.0.3).
 
 
 ## Use it when…

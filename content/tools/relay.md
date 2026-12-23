@@ -8,13 +8,15 @@ nav_title: Relay
 order: 127
 audience: developer
 difficulty: advanced
-status: stable v1 local scope
-version: current
-last_updated: 2026-08-23
+status: developer source release
+version: "1.1.1"
+last_updated: "2026-12-23"
 scope: local and operator-controlled
 source_repo: relay
 tags: [tool, agents, missions, orchestration]
 ---
+
+Kujo 1.11.0 release — [relay v1.1.1](https://github.com/kujolang/relay/releases/tag/v1.1.1). Developer release. Live model and Watchdog acceptance remain unverified.
 
 ## Use it when…
 

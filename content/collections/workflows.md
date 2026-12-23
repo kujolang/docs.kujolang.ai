@@ -9,14 +9,16 @@ order: 20
 audience: developer
 difficulty: intermediate
 status: local scope verified
-version: 0.6.2
-last_updated: 2026-10-22
+version: "0.6.3"
+last_updated: "2026-12-23"
 scope: local-first
 source_repo: kujo-workflows
 previous: /collections/video-skills/
 next: /collections/agents/
 tags: [collection, workflows, receipts]
 ---
+
+Kujo 1.11.0 release — [kujo-workflows v0.6.3](https://github.com/kujolang/kujo-workflows/releases/tag/v0.6.3).
 
 
 Workflows connect a task contract to execution and evidence. Each pack should say what it consumes, what it runs, and where the receipt lives.

@@ -10,14 +10,16 @@ order: 130
 audience: developer
 difficulty: intermediate
 status: local scope verified
-version: 1.2.2
-last_updated: 2026-10-21
+version: "2.0.1"
+last_updated: "2026-12-23"
 scope: local-first
 source_repo: watchdog
 previous: /tools/fence/
 next: /tools/leash/
 tags: [tool, telemetry, ai]
 ---
+
+Kujo 1.11.0 release — [watchdog v2.0.1](https://github.com/kujolang/watchdog/releases/tag/v2.0.1).
 
 
 ## Use it when…
@@ -66,7 +68,7 @@ Watchdog is not a managed observability service; credentials and deployment rema
 
 See the [Watchdog repository](https://github.com/kujolang/watchdog).
 
-## Published release
+## Earlier 1.x releases
 
 [Watchdog v1.2.2](https://github.com/kujolang/watchdog/releases/tag/v1.2.2) fixes gateway credential forwarding, sensitive metadata handling, OTLP retries and delivery queue limits. It reduces canonical intake work, client cloning and backup memory use. Provider and OpenRouter pricing catalogs are refreshed; displayed costs remain estimates.
 

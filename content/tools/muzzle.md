@@ -9,14 +9,16 @@ order: 150
 audience: developer
 difficulty: intermediate
 status: local scope verified
-version: 1.1.3
-last_updated: 2026-10-21
+version: "1.2.0"
+last_updated: "2026-12-23"
 scope: local-first
 source_repo: muzzle
 previous: /tools/leash/
 next: /tools/runledger/
 tags: [tool, workflows, logs]
 ---
+
+Kujo 1.11.0 release — [muzzle v1.2.0](https://github.com/kujolang/muzzle/releases/tag/v1.2.0).
 
 
 ## Use it when…
@@ -41,7 +43,7 @@ A trusted workflow produces too much console noise but its complete log and outc
 
 ## Install or update
 
-Muzzle **v1.1.3** is the current release. With [Kennel](/tools/kennel/) installed:
+Muzzle **v1.2.0** is the current release. With [Kennel](/tools/kennel/) installed:
 
 ```bash
 kennel tool install muzzle
@@ -54,7 +56,7 @@ kennel tool update muzzle
 muzzle version
 ```
 
-The version output starts with `Muzzle v1.1.3`. Use `kennel add muzzle` for a project dependency. Source installations can check out [v1.1.3](https://github.com/kujolang/muzzle/releases/tag/v1.1.3) and run `bash scripts/install.sh --prefix /absolute/prefix`; use `--force` only to replace an existing launcher intentionally.
+The version output starts with `Muzzle v1.2.0`. Use `kennel add muzzle` for a project dependency. Source installations can check out [v1.2.0](https://github.com/kujolang/muzzle/releases/tag/v1.2.0) and run `bash scripts/install.sh --prefix /absolute/prefix`; use `--force` only to replace an existing launcher intentionally.
 
 ## Five-minute example
 

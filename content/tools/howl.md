@@ -9,14 +9,16 @@ order: 250
 audience: developer
 difficulty: beginner
 status: local scope verified
-version: 1.2.0
-last_updated: 2026-10-16
+version: "1.2.1"
+last_updated: "2026-12-23"
 scope: local-first
 source_repo: howl
 previous: /tools/ward/
 next: /tools/paperclip/
 tags: [tool, examples, publishing]
 ---
+
+Kujo 1.11.0 release — [howl v1.2.1](https://github.com/kujolang/howl/releases/tag/v1.2.1).
 
 
 ## Use it when…

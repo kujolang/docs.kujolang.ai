@@ -10,11 +10,13 @@ order: 10
 audience: developer
 difficulty: intermediate
 status: stable agent path
-version: 1.4.0
-last_updated: 2026-09-09
+version: "1.5.1"
+last_updated: "2026-12-23"
 next: /build/owned-agent-projects/
 tags: [ai, agents, build]
 ---
+
+Kujo 1.11.0 release — [kujo-agents v1.5.1](https://github.com/kujolang/kujo-agents/releases/tag/v1.5.1).
 
 
 Start with the ownership boundary that matches the job.

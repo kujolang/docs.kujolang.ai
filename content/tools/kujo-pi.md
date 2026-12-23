@@ -9,19 +9,21 @@ order: 75
 audience: developer
 difficulty: intermediate
 status: released
-version: 1.2.1
-last_updated: "2026-10-21"
+version: "1.2.2"
+last_updated: "2026-12-23"
 scope: opt-in Pi integration
 source_repo: kujo-pi
 tags: [tool, pi, integrations, telemetry, ability]
 ---
 
+Kujo 1.11.0 release — [kujo-pi v1.2.2](https://github.com/kujolang/kujo-pi/releases/tag/v1.2.2).
+
 ## Install and start
 
-Kujo Pi 1.2.1 is a separate npm package for the Pi host. It requires Node.js 22.23.4 on 22.x, 24.22.1 on 24.x, or 26.12.1 and later; npm 10 or newer; and Pi 0.84.3 or newer below 2.0. Use an existing [Kujo runtime](/install/), or explicitly preview and approve the managed Kujo/Kennel setup on macOS and Linux. Windows users can use an existing runtime or WSL for Kennel-managed tools.
+Kujo Pi 1.2.2 is a separate npm package for the Pi host. It requires Node.js 22.23.4 on 22.x, 24.22.1 on 24.x, or 26.12.1 and later; npm 10 or newer; and Pi 0.84.3 or newer below 2.0. Use an existing [Kujo runtime](/install/), or explicitly preview and approve the managed Kujo/Kennel setup on macOS and Linux. Windows users can use an existing runtime or WSL for Kennel-managed tools.
 
 ```bash
-pi install npm:@kujolang/kujo-pi@1.2.1
+pi install npm:@kujolang/kujo-pi@1.2.2
 ```
 
 Start Pi in a trusted repository, configure `KUJO_BIN` or put Kujo on PATH, then run:
@@ -66,7 +68,7 @@ Artifact snapshots cover at most 128 files, 10,000,000 content bytes and 4,096 e
 
 ## Reference
 
-- [Kujo Pi 1.2.1 release](https://github.com/kujolang/kujo-pi/releases/tag/v1.2.1)
-- [Pinned onboarding guide](https://github.com/kujolang/kujo-pi/blob/v1.2.1/docs/pi-onboarding.md)
-- [Telemetry configuration and recovery](https://github.com/kujolang/kujo-pi/blob/v1.2.1/docs/watchdog-telemetry-bridge.md)
-- [Operation and receipt contracts](https://github.com/kujolang/kujo-pi/blob/v1.2.1/docs/contracts.md)
+- [Kujo Pi 1.2.2 release](https://github.com/kujolang/kujo-pi/releases/tag/v1.2.2)
+- [Pinned onboarding guide](https://github.com/kujolang/kujo-pi/blob/v1.2.2/docs/pi-onboarding.md)
+- [Telemetry configuration and recovery](https://github.com/kujolang/kujo-pi/blob/v1.2.2/docs/watchdog-telemetry-bridge.md)
+- [Operation and receipt contracts](https://github.com/kujolang/kujo-pi/blob/v1.2.2/docs/contracts.md)

@@ -9,14 +9,16 @@ order: 230
 audience: developer
 difficulty: intermediate
 status: local scope verified
-version: 1.1.1
-last_updated: 2026-10-22
+version: "1.2.0"
+last_updated: "2026-12-23"
 scope: local-first
 source_repo: lens
 previous: /tools/casefile/
 next: /tools/kujo-cmd/
 tags: [tool, browser, visual-qa]
 ---
+
+Kujo 1.11.0 release — [lens v1.2.0](https://github.com/kujolang/lens/releases/tag/v1.2.0).
 
 
 ## Use it when…

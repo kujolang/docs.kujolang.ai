@@ -9,14 +9,16 @@ order: 60
 audience: developer
 difficulty: intermediate
 status: local scope verified
-version: 1.4.1
-last_updated: "2026-10-21"
+version: "1.4.2"
+last_updated: "2026-12-23"
 scope: local-first
 source_repo: dispatch
 previous: /tools/scout/
 next: /tools/mcp/
 tags: [tool, workflows, orchestration]
 ---
+
+Kujo 1.11.0 release — [dispatch v1.4.2](https://github.com/kujolang/dispatch/releases/tag/v1.4.2).
 
 
 ## Use it when…

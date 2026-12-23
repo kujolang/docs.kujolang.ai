@@ -9,14 +9,16 @@ order: 160
 audience: developer
 difficulty: beginner
 status: local scope verified
-version: "1.2.1"
-last_updated: "2026-10-21"
+version: "1.2.2"
+last_updated: "2026-12-23"
 scope: local-first
 source_repo: runledger
 previous: /tools/muzzle/
 next: /tools/changebucket/
 tags: [tool, evidence, receipts]
 ---
+
+Kujo 1.11.0 release — [runledger v1.2.2](https://github.com/kujolang/runledger/releases/tag/v1.2.2).
 
 
 ## Use it when…
@@ -65,6 +67,6 @@ See the [RunLedger repository](https://github.com/kujolang/runledger).
 
 ## Published release and current development
 
-The latest published GitHub Release checked on September 9 is [1.2.1](https://github.com/kujolang/runledger/releases/tag/v1.2.1). Recent default-branch work adds cross-system telemetry correlation links. These link evidence across systems without transferring execution or authorization authority.
+Telemetry correlation links connect evidence across systems without transferring execution or authorization authority.
 
 These newer changes are [source work at 92cb06344386](https://github.com/kujolang/runledger/tree/92cb06344386fc0a78d92b1db92f417edb22b285); they are not retroactively included in the older release archive.

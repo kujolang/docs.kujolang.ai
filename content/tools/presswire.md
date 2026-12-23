@@ -9,12 +9,14 @@ order: 320
 audience: all
 difficulty: advanced
 status: production-oriented local scope
-version: current
-last_updated: 2026-08-23
+version: "0.3.0"
+last_updated: "2026-12-23"
 scope: local-first publication gateway
 source_repo: presswire
 tags: [tool, publishing, approvals, receipts]
 ---
+
+Kujo 1.11.0 release — [presswire v0.3.0](https://github.com/kujolang/presswire/releases/tag/v0.3.0).
 
 ## Use it when…
 

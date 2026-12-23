@@ -9,8 +9,8 @@ order: 30
 audience: developer
 difficulty: intermediate
 status: local scope verified
-version: 1.4.0
-last_updated: 2026-09-09
+version: "1.5.1"
+last_updated: "2026-12-23"
 scope: local-first
 source_repo: kujo-agents
 previous: /collections/workflows/
@@ -18,12 +18,14 @@ next: /collections/benchmarks/
 tags: [collection, agents, roles]
 ---
 
+Kujo 1.11.0 release — [kujo-agents v1.5.1](https://github.com/kujolang/kujo-agents/releases/tag/v1.5.1).
+
 
 Agent roles should carry a clear objective, boundary, handoff format, and evidence expectation. Use them with [Spec](/tools/spec/) and [Scent](/tools/scent/) rather than treating a role prompt as a complete workflow.
 
 See the [Kujo Agents repository](https://github.com/kujolang/kujo-agents).
 
-## Current distribution
+## Earlier distribution
 
 [Kujo Agents 1.4.0](https://github.com/kujolang/kujo-agents/releases/tag/v1.4.0) includes versioned VideoOps production requests, provider authorization evidence, and exact-candidate review contracts. Shared media tools and schemas live in `kujo-agents/videoops/tools`; workflow and skill packages consume that canonical implementation.
 

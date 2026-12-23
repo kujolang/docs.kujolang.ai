@@ -9,12 +9,14 @@ order: 11
 audience: developer
 difficulty: intermediate
 status: stable
-version: 1.4.0
-last_updated: 2026-09-09
+version: "1.5.1"
+last_updated: "2026-12-23"
 previous: /build/agent-credentials/
 next: /review/
 tags: [ai, agents, operations, evaluation, security]
 ---
+
+Kujo 1.11.0 release — [kujo-agents v1.5.1](https://github.com/kujolang/kujo-agents/releases/tag/v1.5.1).
 
 Kujo gives the Agent Project one local lifecycle for people and automation.
 

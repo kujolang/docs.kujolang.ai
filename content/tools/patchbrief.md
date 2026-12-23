@@ -9,14 +9,16 @@ order: 180
 audience: developer
 difficulty: beginner
 status: local scope verified
-version: "1.0.3"
-last_updated: "2026-10-21"
+version: "1.0.4"
+last_updated: "2026-12-23"
 scope: local-first
 source_repo: patchbrief
 previous: /tools/changebucket/
 next: /tools/concord/
 tags: [tool, review, diff]
 ---
+
+Kujo 1.11.0 release — [patchbrief v1.0.4](https://github.com/kujolang/patchbrief/releases/tag/v1.0.4).
 
 
 ## Use it when…

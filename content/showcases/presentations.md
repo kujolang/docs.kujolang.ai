@@ -1,6 +1,6 @@
 ---
 title: Presentations
-seo_title: "Kujo Presentations 0.4.0 — Build and Upgrade Slide Decks"
+seo_title: "Kujo Presentations 0.4.1 — Build and Upgrade Slide Decks"
 description: Presentations 0.4.0 adds 102 new decks to the four original demos. Explore 106 browser-native decks, download the source, or upgrade to SiteKit 1.3.0.
 template: docs
 section: Showcases
@@ -9,14 +9,16 @@ order: 45
 audience: developer
 difficulty: intermediate
 status: preview
-version: 0.4.0
-last_updated: "2026-12-16"
+version: "0.4.1"
+last_updated: "2026-12-23"
 scope: optional presentation package
 source_repo: presentations
 previous: /showcases/ssg/
 next: /showcases/totalrecall/
 tags: [showcase, presentations, slides, publishing, sitekit]
 ---
+
+Kujo 1.11.0 release — [presentations v0.4.1](https://github.com/kujolang/presentations/releases/tag/v0.4.1). Source preview only. Deployment and human accessibility and language acceptance remain unverified.
 
 Kujo Presentations turns structured deck source into a browser-native static site. Each deck gets numbered slide URLs, an overview, a reading edition, print and PDF output, and an optional presenter console. The source stays in normal files instead of a proprietary presentation format.
 
@@ -26,7 +28,7 @@ Presentations 0.4.0 adds **102 new decks** across 11 collections. Together they 
 
 Compare the [Northline HVAC proposal](https://presentations.kujolang.ai/northline-hvac/) with the [Brassline Plumbing proposal](https://presentations.kujolang.ai/brassline-plumbing/), or [download the 40-second reel](https://github.com/kujolang/presentations/releases/download/v0.4.0/Kujo-Presentations-102.mp4) to see one slide from each new deck.
 
-## Choose a download
+## Earlier downloads for 0.4.0
 
 - [Source ZIP](https://github.com/kujolang/presentations/releases/download/v0.4.0/Presentations-0.4.0-source.zip) includes the editable decks and artwork. The smaller Kennel package includes the authoring tools and starters only.
 - [Static site ZIP](https://github.com/kujolang/presentations/releases/download/v0.4.0/Presentations-0.4.0-site.zip) contains the built gallery. Serve it at the root of an HTTP site.
@@ -58,7 +60,7 @@ You need a deck that can be reviewed in Git, hosted as static files, read withou
 Install Git, Kujo 1.5 or later, and a patched Node release (22.23.4+, 24.22.1+ or 26.12.1+). Run these commands in a new directory.
 
 ```bash
-git clone --branch v0.4.0 --depth 1 https://github.com/kujolang/presentations.git
+git clone --branch v0.4.1 --depth 1 https://github.com/kujolang/presentations.git
 cd presentations
 npm ci
 npm run deck -- start investor my-pitch --title "My company"
@@ -84,8 +86,8 @@ Back up your projects, private notes and untracked assets. Keep your previous bu
 
 ```bash
 git rev-parse HEAD
-git fetch origin tag v0.4.0
-git switch --detach v0.4.0
+git fetch origin tag v0.4.1
+git switch --detach v0.4.1
 npm ci
 npm run upgrade:sitekit
 npm run deck -- doctor

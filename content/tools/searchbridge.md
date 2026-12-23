@@ -8,13 +8,15 @@ nav_title: SearchBridge
 order: 275
 audience: developer
 difficulty: advanced
-status: stable 1.0.2
-version: 1.0.2
-last_updated: 2026-10-13
+status: stable 1.0.4
+version: "1.0.4"
+last_updated: "2026-12-23"
 scope: local CLI and SDK evidence gateway
 source_repo: searchbridge
 tags: [tool, search, analytics, web]
 ---
+
+Kujo 1.11.0 release — [searchbridge v1.0.4](https://github.com/kujolang/searchbridge/releases/tag/v1.0.4).
 
 ## Use it when…
 

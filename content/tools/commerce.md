@@ -8,13 +8,15 @@ nav_title: Commerce
 order: 265
 audience: developer
 difficulty: intermediate
-status: pre-1.0 release 0.5.1
-version: 0.5.1
-last_updated: 2026-10-22
+status: pre-1.0 release 0.5.2
+version: "0.5.2"
+last_updated: "2026-12-23"
 scope: static and dynamic commerce with optional durable payment processing
 source_repo: commerce
 tags: [tool, commerce, ssg, web, square, stripe]
 ---
+
+Kujo 1.11.0 release — [commerce v0.5.2](https://github.com/kujolang/commerce/releases/tag/v0.5.2).
 
 ## Use it when…
 

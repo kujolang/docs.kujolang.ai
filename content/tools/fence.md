@@ -9,14 +9,16 @@ order: 120
 audience: developer
 difficulty: intermediate
 status: local scope verified
-version: 1.1.0
-last_updated: "2026-10-14"
+version: "1.1.1"
+last_updated: "2026-12-23"
 scope: local-first
 source_repo: fence
 previous: /tools/scent/
 next: /tools/watchdog/
 tags: [tool, architecture, boundaries]
 ---
+
+Kujo 1.11.0 release — [fence v1.1.1](https://github.com/kujolang/fence/releases/tag/v1.1.1).
 
 
 ## Use it when…

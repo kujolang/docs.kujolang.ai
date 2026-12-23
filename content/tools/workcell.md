@@ -9,12 +9,14 @@ order: 25
 audience: developer
 difficulty: advanced
 status: stable within local and CI scope
-version: 1.3.0
-last_updated: 2026-10-22
+version: "1.3.1"
+last_updated: "2026-12-23"
 scope: local and CI
 source_repo: workcell
 tags: [tool, execution, containers, security]
 ---
+
+Kujo 1.11.0 release — [workcell v1.3.1](https://github.com/kujolang/workcell/releases/tag/v1.3.1).
 
 ## Use it when…
 

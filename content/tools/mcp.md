@@ -9,14 +9,16 @@ order: 70
 audience: developer
 difficulty: advanced
 status: local scope verified
-version: 1.3.3
-last_updated: 2026-10-22
+version: "1.3.4"
+last_updated: "2026-12-23"
 scope: local-first
 source_repo: mcp
 previous: /tools/dispatch/
 next: /tools/rag/
 tags: [tool, mcp, integrations]
 ---
+
+Kujo 1.11.0 release — [mcp v1.3.4](https://github.com/kujolang/mcp/releases/tag/v1.3.4).
 
 
 ## Use it when…
@@ -70,7 +72,7 @@ Use [Ability](/tools/ability/) to preserve an operation’s identity, schemas, e
 
 The public endpoint at [mcp.kujolang.ai/mcp](https://mcp.kujolang.ai/mcp) is a separate read-only catalog of Kujo projects, skills, workflows, installation guidance, and release boundaries. Its catalog revision identifies the deployed snapshot; its service version is not the programming-language version. Use `get_catalog_item` with `slug: "kujo"` for the runtime release, and `get_installation` for the `core`, `agent`, `ai`, `quality`, `showcases`, or `operating` profile.
 
-The latest published MCP framework release is [1.3.3](https://github.com/kujolang/mcp/releases/tag/v1.3.3). Its application Ability gateways, host certification receipts, and operator controls remain separate from public catalog discovery. Certification applies to the exact tested source revisions and host tiers; newer Agents SDK or Kujo Pi source changes are not automatically certified by older receipts.
+The latest published MCP framework release is [1.3.4](https://github.com/kujolang/mcp/releases/tag/v1.3.4). Its application Ability gateways, host certification receipts, and operator controls remain separate from public catalog discovery. Certification applies to the exact tested source revisions and host tiers; newer Agents SDK or Kujo Pi source changes are not automatically certified by older receipts.
 
 ## Version 1.3.3 and Kujo 1.7
 

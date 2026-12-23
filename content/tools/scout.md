@@ -9,14 +9,16 @@ order: 50
 audience: developer
 difficulty: beginner
 status: local scope verified
-version: 1.1.0
-last_updated: "2026-10-14"
+version: "1.1.1"
+last_updated: "2026-12-23"
 scope: local-first
 source_repo: scout
 previous: /tools/eval/
 next: /tools/dispatch/
 tags: [tool, context, repository]
 ---
+
+Kujo 1.11.0 release — [scout v1.1.1](https://github.com/kujolang/scout/releases/tag/v1.1.1).
 
 
 ## Use it when…
@@ -44,7 +46,7 @@ You need to understand a repository's files, entry points, contracts, dependenci
 ## Five-minute example
 
 ```bash
-git clone --depth 1 --branch v1.1.0 https://github.com/kujolang/scout.git
+git clone --depth 1 --branch v1.1.1 https://github.com/kujolang/scout.git
 cd scout
 kujo run scout.kujo -- . --quick
 kujo run scout.kujo -- ./src -o ./reports -d 3

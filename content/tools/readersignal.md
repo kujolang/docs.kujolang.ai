@@ -9,12 +9,14 @@ order: 325
 audience: all
 difficulty: advanced
 status: production-oriented local scope
-version: 0.3.0
-last_updated: 2026-09-26
+version: "0.3.1"
+last_updated: "2026-12-23"
 scope: local-first measurement
 source_repo: readersignal
 tags: [tool, analytics, privacy, learning]
 ---
+
+Kujo 1.11.0 release — [readersignal v0.3.1](https://github.com/kujolang/readersignal/releases/tag/v0.3.1).
 
 ## Use it when…
 
@@ -23,7 +25,7 @@ Audience learning needs immutable measurement snapshots, feedback, compatible co
 ## Install 0.3.0
 
 ```bash
-git clone --branch v0.3.0 https://github.com/kujolang/readersignal.git
+git clone --branch v0.3.1 https://github.com/kujolang/readersignal.git
 cd readersignal
 export KUJO_BIN=/absolute/path/to/kujo
 export PATH="$PWD/bin:$PATH"

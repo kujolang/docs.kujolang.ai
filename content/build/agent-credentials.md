@@ -9,12 +9,14 @@ order: 10
 audience: developer
 difficulty: intermediate
 status: stable
-version: 1.4.0
-last_updated: 2026-09-09
+version: "1.5.1"
+last_updated: "2026-12-23"
 previous: /build/agent-profiles/
 next: /build/agent-operations/
 tags: [ai, agents, credentials, connectors, security]
 ---
+
+Kujo 1.11.0 release — [kujo-agents v1.5.1](https://github.com/kujolang/kujo-agents/releases/tag/v1.5.1).
 
 Kujo stores reusable provider keys in macOS Keychain, Windows Credential Manager, or Linux Secret Service. The project keeps only credential names and ignored local overrides, so secrets do not become part of the agent contract.
 

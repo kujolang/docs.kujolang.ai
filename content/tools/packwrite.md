@@ -9,14 +9,16 @@ order: 210
 audience: developer
 difficulty: intermediate
 status: released
-version: 1.1.1
-last_updated: 2026-10-13
+version: "1.2.0"
+last_updated: "2026-12-23"
 scope: local-first
 source_repo: packwrite
 previous: /tools/shipcheck/
 next: /tools/casefile/
 tags: [tool, agents, packs, planning, review]
 ---
+
+Kujo 1.11.0 release — [packwrite v1.2.0](https://github.com/kujolang/packwrite/releases/tag/v1.2.0).
 
 
 ## Use it when…
@@ -66,7 +68,7 @@ The launcher preserves your current working directory, so configuration discover
 PackWrite is written in Kujo and requires the `kujo` interpreter. Clone the repository and run its launcher directly, or install the launcher symlink:
 
 ```bash
-git clone --branch v1.1.1 --depth 1 https://github.com/kujolang/packwrite.git
+git clone --branch v1.2.0 --depth 1 https://github.com/kujolang/packwrite.git
 cd packwrite
 ./bin/packwrite --help
 make install

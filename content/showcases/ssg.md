@@ -9,14 +9,16 @@ order: 40
 audience: developer
 difficulty: intermediate
 status: local scope verified
-version: "1.2.1"
-last_updated: "2026-10-21"
+version: "1.2.2"
+last_updated: "2026-12-23"
 scope: local-first
 source_repo: ssg
 previous: /showcases/ai-chat/
 next: /showcases/presentations/
 tags: [showcase, static, publishing]
 ---
+
+Kujo 1.11.0 release — [ssg v1.2.2](https://github.com/kujolang/ssg/releases/tag/v1.2.2).
 
 
 ## Use it when…

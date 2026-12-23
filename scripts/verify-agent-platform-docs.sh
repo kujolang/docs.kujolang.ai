@@ -183,10 +183,10 @@ reject_text "install/index.html" "&lt;!--email_off--&gt;"
 reject_text "install/index.html" '<h1 id="kujo-1-8-0">'
 
 # SSG release migration requirements remain visible and linked.
-require_text "showcases/ssg/index.html" "https://github.com/kujolang/ssg/releases/tag/v1.2.1"
+require_text "showcases/ssg/index.html" "https://github.com/kujolang/ssg/releases/tag/v1.2.2"
 require_text "showcases/ssg/index.html" "npm ci --ignore-scripts"
 require_text "showcases/ssg/index.html" "--repository-check-timeout"
-require_text "ecosystem/releases/index.html" "https://github.com/kujolang/ssg/releases/tag/v1.2.1"
+require_text "ecosystem/releases/index.html" "https://github.com/kujolang/ssg/releases/tag/v1.2.2"
 
 # Released OpenCode integration must be reachable, installable, and scope its evidence.
 require_file tools/kujo-opencode/index.html
@@ -199,3 +199,10 @@ require_text tools/kujo-opencode/index.html '<!--email_off-->'
 reject_text tools/kujo-opencode/index.html '&lt;!--email_off--&gt;'
 
 python3 scripts/verify-sitekit.py
+
+# Keep developer source releases distinct from the package install channels.
+require_text tools/kujo-opencode/index.html 'https://github.com/kujolang/kujo-opencode/releases/tag/v0.2.2'
+require_text tools/kujo-cmd/index.html 'npx @kujolang/kujo-cmd@0.3.2 setup'
+require_text tools/kujo-pi/index.html 'pi install npm:@kujolang/kujo-pi@1.2.2'
+require_text ecosystem/releases/index.html 'https://github.com/kujolang/kujo-openai/releases/tag/v0.1.0'
+require_text ecosystem/releases/index.html 'https://github.com/kujolang/relay/releases/tag/v1.1.1'

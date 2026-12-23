@@ -9,12 +9,14 @@ order: 238
 audience: developer
 difficulty: intermediate
 status: released
-version: 0.1.0
-last_updated: 2026-11-10
+version: "0.1.1"
+last_updated: "2026-12-23"
 scope: native Hermes integration
 source_repo: kujo-hermes
 tags: [tool, hermes, agents, ability, integration]
 ---
+
+Kujo 1.11.0 release — [kujo-hermes v0.1.1](https://github.com/kujolang/kujo-hermes/releases/tag/v0.1.1).
 
 Kujo Hermes connects Hermes directly to canonical Kujo tools. It works with repositories in the languages supported by those tools; it is not limited to writing Kujo code.
 

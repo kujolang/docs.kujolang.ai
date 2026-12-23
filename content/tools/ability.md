@@ -9,12 +9,14 @@ order: 69
 audience: developer
 difficulty: advanced
 status: stable runtime; SDK previews
-version: "1.3.0"
-last_updated: "2026-10-21"
+version: "1.3.1"
+last_updated: "2026-12-23"
 scope: local-first
 source_repo: ability
 tags: [tool, contracts, agents, mcp]
 ---
+
+Kujo 1.11.0 release — [ability v1.3.1](https://github.com/kujolang/ability/releases/tag/v1.3.1).
 
 Kujo Ability gives an operation a stable identity, input and output schemas, declared effects, and retry semantics. Applications bind that definition to handlers and retain control of identity, permissions, credentials, approvals, storage, and transport.
 

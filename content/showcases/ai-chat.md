@@ -9,14 +9,16 @@ order: 30
 audience: developer
 difficulty: intermediate
 status: local scope verified
-version: "1.3.1"
-last_updated: "2026-10-21"
+version: "1.3.2"
+last_updated: "2026-12-23"
 scope: local-first
 source_repo: ai-chat
 previous: /showcases/crud-api/
 next: /showcases/ssg/
 tags: [showcase, ai, chat]
 ---
+
+Kujo 1.11.0 release — [ai-chat v1.3.2](https://github.com/kujolang/ai-chat/releases/tag/v1.3.2).
 
 
 ## Use it when…
@@ -66,7 +68,7 @@ This is a local multi-provider showcase, not a managed chat service or deployed 
 
 See the [AI Chat repository](https://github.com/kujolang/ai-chat) for API, provider, and deployment configuration.
 
-## Current release and upgrade
+## Upgrade notes for 1.3.1
 
 [AI Chat 1.3.1](https://github.com/kujolang/ai-chat/releases/tag/v1.3.1) ships harness roadmap items HR-01 through HR-10: live per-pane code diffs, review comments, encrypted checkpoints and rewind, plans and steering, managed Git worktrees, typed attachments, execution artifacts, scoped MCP connections, an attention inbox, a command palette, and persistent multi-chat tabs. Deferred tools and external MCP capabilities remain subject to request-scoped authorization and interactive approvals.
 
