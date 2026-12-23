@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.10 - 2026-12-23
+
+- Update the provider release table, AI SDK 1.3.0 setup and dated Kujo 1.11.0 ecosystem inventory.
+
 ## 1.4.9 - 2026-12-21
 
 - Update installation and upgrades for Kujo 1.11.0 and document Find, grep and database queue limits.

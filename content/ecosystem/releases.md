@@ -11,9 +11,85 @@ audience: all
 difficulty: beginner
 status: dated release inventory
 version: current
-last_updated: 2026-12-16
+last_updated: 2026-12-23
 tags: [ecosystem, releases, versions, installation]
 ---
+
+## Verified releases for Kujo 1.11.0
+
+The following GitHub releases were verified by December 23, 2026. Each project has its own test scope. AI SDK 1.3.0 used offline provider checks. Presentations 0.4.1 is a source preview without deployment or human accessibility and language acceptance.
+
+- [openai v0.2.0](https://github.com/kujolang/openai/releases/tag/v0.2.0)
+- [gemini v0.2.0](https://github.com/kujolang/gemini/releases/tag/v0.2.0)
+- [deepseek v0.2.0](https://github.com/kujolang/deepseek/releases/tag/v0.2.0)
+- [xai v0.2.0](https://github.com/kujolang/xai/releases/tag/v0.2.0)
+- [mistral v0.2.0](https://github.com/kujolang/mistral/releases/tag/v0.2.0)
+- [groq v0.2.0](https://github.com/kujolang/groq/releases/tag/v0.2.0)
+- [cerebras v0.2.0](https://github.com/kujolang/cerebras/releases/tag/v0.2.0)
+- [together v0.2.0](https://github.com/kujolang/together/releases/tag/v0.2.0)
+- [fireworks v0.2.0](https://github.com/kujolang/fireworks/releases/tag/v0.2.0)
+- [deepinfra v0.2.0](https://github.com/kujolang/deepinfra/releases/tag/v0.2.0)
+- [baseten v0.2.0](https://github.com/kujolang/baseten/releases/tag/v0.2.0)
+- [nvidia-nim v0.2.0](https://github.com/kujolang/nvidia-nim/releases/tag/v0.2.0)
+- [openrouter v0.2.0](https://github.com/kujolang/openrouter/releases/tag/v0.2.0)
+- [huggingface v0.2.0](https://github.com/kujolang/huggingface/releases/tag/v0.2.0)
+- [cohere v0.2.0](https://github.com/kujolang/cohere/releases/tag/v0.2.0)
+- [perplexity v0.2.0](https://github.com/kujolang/perplexity/releases/tag/v0.2.0)
+- [zai v0.2.0](https://github.com/kujolang/zai/releases/tag/v0.2.0)
+- [cloudflare-ai v0.2.0](https://github.com/kujolang/cloudflare-ai/releases/tag/v0.2.0)
+- [azure-ai v0.2.0](https://github.com/kujolang/azure-ai/releases/tag/v0.2.0)
+- [bedrock v0.2.0](https://github.com/kujolang/bedrock/releases/tag/v0.2.0)
+- [vertex-ai v0.2.0](https://github.com/kujolang/vertex-ai/releases/tag/v0.2.0)
+- [fal v0.2.0](https://github.com/kujolang/fal/releases/tag/v0.2.0)
+- [replicate v0.2.0](https://github.com/kujolang/replicate/releases/tag/v0.2.0)
+- [scent v1.1.1](https://github.com/kujolang/scent/releases/tag/v1.1.1)
+- [fence v1.1.1](https://github.com/kujolang/fence/releases/tag/v1.1.1)
+- [redact v1.2.0](https://github.com/kujolang/redact/releases/tag/v1.2.0)
+- [packwrite v1.2.0](https://github.com/kujolang/packwrite/releases/tag/v1.2.0)
+- [howl v1.2.1](https://github.com/kujolang/howl/releases/tag/v1.2.1)
+- [muzzle v1.2.0](https://github.com/kujolang/muzzle/releases/tag/v1.2.0)
+- [spec v1.0.3](https://github.com/kujolang/spec/releases/tag/v1.0.3)
+- [scout v1.1.1](https://github.com/kujolang/scout/releases/tag/v1.1.1)
+- [patchbrief v1.0.4](https://github.com/kujolang/patchbrief/releases/tag/v1.0.4)
+- [changebucket v1.1.1](https://github.com/kujolang/changebucket/releases/tag/v1.1.1)
+- [casefile v1.0.3](https://github.com/kujolang/casefile/releases/tag/v1.0.3)
+- [lens v1.2.0](https://github.com/kujolang/lens/releases/tag/v1.2.0)
+- [watchdog v2.0.1](https://github.com/kujolang/watchdog/releases/tag/v2.0.1)
+- [runledger v1.2.2](https://github.com/kujolang/runledger/releases/tag/v1.2.2)
+- [shipcheck v1.0.3](https://github.com/kujolang/shipcheck/releases/tag/v1.0.3)
+- [tribunal v1.0.3](https://github.com/kujolang/tribunal/releases/tag/v1.0.3)
+- [ssg v1.2.2](https://github.com/kujolang/ssg/releases/tag/v1.2.2)
+- [searchbridge v1.0.4](https://github.com/kujolang/searchbridge/releases/tag/v1.0.4)
+- [commerce v0.5.2](https://github.com/kujolang/commerce/releases/tag/v0.5.2)
+- [intake v0.4.0](https://github.com/kujolang/intake/releases/tag/v0.4.0)
+- [storydesk v0.3.1](https://github.com/kujolang/storydesk/releases/tag/v0.3.1)
+- [dossier v0.3.0](https://github.com/kujolang/dossier/releases/tag/v0.3.0)
+- [assetworks v0.4.0](https://github.com/kujolang/assetworks/releases/tag/v0.4.0)
+- [galleypack v0.3.0](https://github.com/kujolang/galleypack/releases/tag/v0.3.0)
+- [versionseal v0.3.1](https://github.com/kujolang/versionseal/releases/tag/v0.3.1)
+- [presswire v0.3.0](https://github.com/kujolang/presswire/releases/tag/v0.3.0)
+- [readersignal v0.3.1](https://github.com/kujolang/readersignal/releases/tag/v0.3.1)
+- [kennel v1.2.2](https://github.com/kujolang/kennel/releases/tag/v1.2.2)
+- [ability v1.3.1](https://github.com/kujolang/ability/releases/tag/v1.3.1)
+- [ai-sdk v1.3.0](https://github.com/kujolang/ai-sdk/releases/tag/v1.3.0)
+- [agents-sdk v1.1.4](https://github.com/kujolang/agents-sdk/releases/tag/v1.1.4)
+- [mcp v1.3.4](https://github.com/kujolang/mcp/releases/tag/v1.3.4)
+- [crud-api v1.0.3](https://github.com/kujolang/crud-api/releases/tag/v1.0.3)
+- [replay-lab v0.2.0](https://github.com/kujolang/replay-lab/releases/tag/v0.2.0)
+- [presentations v0.4.1](https://github.com/kujolang/presentations/releases/tag/v0.4.1)
+- [sitekit-docs-template v1.0.1](https://github.com/kujolang/sitekit-docs-template/releases/tag/v1.0.1)
+- [ai-chat v1.3.2](https://github.com/kujolang/ai-chat/releases/tag/v1.3.2)
+- [kujo-agents v1.5.1](https://github.com/kujolang/kujo-agents/releases/tag/v1.5.1)
+- [kujo-workflows v0.6.3](https://github.com/kujolang/kujo-workflows/releases/tag/v0.6.3)
+- [webops-factory v0.1.1](https://github.com/kujolang/webops-factory/releases/tag/v0.1.1)
+- [publishing-house-factory v0.1.1](https://github.com/kujolang/publishing-house-factory/releases/tag/v0.1.1)
+- [videoops-factory v0.1.1](https://github.com/kujolang/videoops-factory/releases/tag/v0.1.1)
+- [product-launch-factory v0.1.1](https://github.com/kujolang/product-launch-factory/releases/tag/v0.1.1)
+- [kujo-hermes v0.1.1](https://github.com/kujolang/kujo-hermes/releases/tag/v0.1.1)
+- [kujo-gemini-cli v0.9.3](https://github.com/kujolang/kujo-gemini-cli/releases/tag/v0.9.3)
+- [kujo-kiro v0.2.1](https://github.com/kujolang/kujo-kiro/releases/tag/v0.2.1)
+
+## Earlier release records
 
 This inventory was checked against all **86 public kujolang repositories on September 9, 2026**, with Scout and ReaderSignal refreshed from their September 26 releases, the first companion batch from September 28, Workcell/Ability/MCP and Dispatch from September 29, SSG from October 12, Kujo from October 4, Tribunal from October 7, Commerce from October 10, and AI SDK and Agents SDK from October 13. Product releases, protocol versions, repository tags, and the docs site's version are separate. The table lists the latest non-draft, non-prerelease **GitHub Release** found for each package; it does not claim that every current default-branch feature exists in that release.
 

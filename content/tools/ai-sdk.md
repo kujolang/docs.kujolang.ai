@@ -9,8 +9,8 @@ order: 90
 audience: developer
 difficulty: intermediate
 status: release documented
-version: 1.2.0
-last_updated: 2026-11-20
+version: 1.3.0
+last_updated: 2026-12-23
 scope: local-first
 source_repo: ai-sdk
 previous: /tools/rag/
@@ -25,10 +25,10 @@ You need chat or embedding calls with a shared response contract, retries, redac
 
 ## Install
 
-Install the published AI SDK 1.2.0 package with Kennel 1.1.0 or newer and Kujo 1.6.0 or newer. [Kennel AI SDK releases](https://kennel.kujolang.ai/ai-sdk/)
+Install the published AI SDK 1.3.0 package with Kennel 1.1.0 or newer and Kujo 1.6.0 or newer. [Kennel AI SDK releases](https://kennel.kujolang.ai/ai-sdk/)
 
 ```bash
-kennel add ai-sdk@1.2.0
+kennel add github:kujolang/ai-sdk@v1.3.0 --alias ai-sdk
 kennel install
 ```
 
@@ -42,7 +42,11 @@ packaged native clients, and 16 built-in native integrations. Use the
 [provider configuration guide](/ecosystem/providers/#configure-a-provider)
 for the source pin, install commands, credentials, and starter code.
 
-## What 1.2.0 changes
+## What changed in 1.3.0
+
+This release adds 40 provider registrations and a shared setup interface. On Kujo 1.11.0 the suite passed 211 tests and 329 offline checks across 23 provider packages. Live provider calls were waived for this tag.
+
+## Changes in 1.2.0
 
 - Client copies share persistent process-local counters. Inspect them with `client_state`; use the documented reset APIs for cleanup.
 - Completed provider usage remains charged when a budget or structured-output check rejects a result. Structured-output retries recheck budgets.
@@ -72,8 +76,8 @@ Use [Agents SDK](/tools/agents-sdk/) when calls need tools, approvals, handoffs,
 
 ## Reference
 
-- [AI SDK 1.2.0 release](https://github.com/kujolang/ai-sdk/releases/tag/v1.2.0)
-- [Release notes and runtime requirements](https://github.com/kujolang/ai-sdk/blob/v1.2.0/docs/RELEASE_1_2_0.md)
+- [AI SDK 1.3.0 release](https://github.com/kujolang/ai-sdk/releases/tag/v1.3.0)
+- [Release notes and runtime requirements](https://github.com/kujolang/ai-sdk/blob/v1.3.0/docs/RELEASE_1_3_0.md)
 - [AI runtime basics](/learn/ai-runtime/)
 
 ## License
