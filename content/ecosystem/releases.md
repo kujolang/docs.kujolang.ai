@@ -11,9 +11,13 @@ audience: all
 difficulty: beginner
 status: dated release inventory
 version: current
-last_updated: 2026-12-23
+last_updated: 2026-12-28
 tags: [ecosystem, releases, versions, installation]
 ---
+
+## Developer previews
+
+- [Kujo Email 0.1.0](/tools/email/) was released on December 28, 2026 for local evaluation. [Get the GitHub prerelease](https://github.com/kujolang/email/releases/tag/v0.1.0). Public mail delivery remains uncertified.
 
 ## Verified releases for Kujo 1.11.0
 

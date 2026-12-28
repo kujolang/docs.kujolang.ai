@@ -27,5 +27,6 @@ tags: [applications, publishing, showcases]
 - [Intake](/showcases/intake/) demonstrates policy-gated inbound work and learning export.
 - [Cinch](/showcases/cinch/) demonstrates a local desktop prompt-to-PR development surface.
 - [Commerce](/tools/commerce/) adds catalog and checkout contracts to a static site.
+- [Kujo Email](/tools/email/) lets you test a transactional receipt retry in a local queue.
 
 These are copyable examples. Read the boundary note on each showcase before treating it as a production deployment pattern.

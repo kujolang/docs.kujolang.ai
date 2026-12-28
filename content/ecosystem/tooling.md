@@ -35,6 +35,7 @@ Web and publishing tools include:
 
 - [SiteKit](/tools/site-kit/) — accessible, token-driven static-site components and themes.
 - [Commerce](/tools/commerce/) — hosted checkout and verified events for static or dynamic sites, with optional durable Square payment workflows.
+- [Kujo Email](/tools/email/) lets you test a transactional receipt retry in a local queue.
 - [SiteProbe](/tools/siteprobe/) — bounded, read-only website intelligence and evidence.
 - [SearchBridge](/tools/searchbridge/) — normalized search, analytics, performance, and submission adapters.
 - [ContentGraph](/tools/contentgraph/) — inspectable content relationships, clusters, gaps, and link opportunities.
