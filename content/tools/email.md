@@ -52,7 +52,7 @@ kujo doctor email --json
 
 The adapter self-check reports 10 tools and `network_started: false`. Doctor should return exit code 1, `SECURITY_FAILED` and `production_send_enabled: false` for this example domain. Leave the public checks unmet during local testing. If Doctor cannot find the profile, run it from the Email checkout.
 
-The [public catalog](https://mcp.kujolang.ai/mcp) provides read-only discovery. Operating your own queue requires the [local Email adapter](https://github.com/kujolang/email/blob/v0.1.0/docs/MCP.md) and a scoped credential.
+The [public catalog](/tools/mcp/) provides read-only discovery. Operating your own queue requires the [local Email adapter](https://github.com/kujolang/email/blob/v0.1.0/docs/MCP.md) and a scoped credential.
 
 ## Next steps
 

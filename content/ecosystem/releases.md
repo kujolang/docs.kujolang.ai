@@ -226,7 +226,7 @@ Kujo Pi 1.1.0 is published on GitHub and npm; install `npm:@kujolang/kujo-pi@1.1
 
 ## Agent discovery
 
-The public [Kujo MCP catalog](https://mcp.kujolang.ai/mcp) exposes read-only project, skill, workflow, and installer guidance. It is separate from the MCP framework and from private application gateways. Refreshes publish a reviewed static snapshot; they do not execute installer commands or grant application permissions.
+The public [Kujo MCP catalog](/tools/mcp/) exposes read-only project, skill, workflow, and installer guidance. It is separate from the MCP framework and from private application gateways. Refreshes publish a reviewed static snapshot; they do not execute installer commands or grant application permissions.
 
 ## Kujo 1.8 runtime and companion delivery
 
