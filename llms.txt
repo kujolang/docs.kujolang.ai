@@ -74,6 +74,7 @@ A local-first path through the Kujo language and ecosystem.
 - [ContentGraph](https://docs.kujolang.ai/tools/contentgraph/) — Build an inspectable graph of content relationships, clusters, gaps, and link opportunities.
 - [Dispatch](https://docs.kujolang.ai/tools/dispatch/) — Orchestrate resumable, approved, and auditable workflows.
 - [Dossier](https://docs.kujolang.ai/tools/dossier/) — Preserve claims, sources, evidence, quotations, consent, rights, and freshness.
+- [Kujo Email](https://docs.kujolang.ai/tools/email/) — Submit a receipt twice with the same idempotency key, check the queue and interpret Email Doctor diagnostics in the local developer preview.
 - [Eval](https://docs.kujolang.ai/tools/eval/) — Run deterministic acceptance checks locally or in CI.
 - [Fence](https://docs.kujolang.ai/tools/fence/) — Check architecture boundaries and import rules.
 - [GalleyPack](https://docs.kujolang.ai/tools/galleypack/) — Bind editorial artifacts into versioned, checksum-backed production packages.
