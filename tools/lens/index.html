@@ -102,8 +102,8 @@
 		</ul>
 	</aside>
 	<article class="docs-article">
-		<h1 id="lens">Lens</h1><p class="docs-description">Review browser behavior with screenshots, accessibility, links, and flows.</p><div class="docs-meta" aria-label="Page metadata"><span class="docs-badge docs-badge-audience"><span>Audience</span>developer</span><span class="docs-badge docs-badge-difficulty"><span>Difficulty</span>intermediate</span><span class="docs-badge docs-badge-status"><span>Status</span>local scope verified</span><span class="docs-badge docs-badge-version"><span>Version</span>1.2.0</span><span class="docs-badge docs-badge-updated"><span>Updated</span>2026-12-23</span></div>
-		<div class="docs-body"><!--email_off--><p>Kujo 1.11.0 release — <a href="https://github.com/kujolang/lens/releases/tag/v1.2.0">lens v1.2.0</a>.</p>
+		<h1 id="lens">Lens</h1><p class="docs-description">Review browser behavior with screenshots, accessibility, links, and flows.</p><div class="docs-meta" aria-label="Page metadata"><span class="docs-badge docs-badge-audience"><span>Audience</span>developer</span><span class="docs-badge docs-badge-difficulty"><span>Difficulty</span>intermediate</span><span class="docs-badge docs-badge-status"><span>Status</span>local scope verified</span><span class="docs-badge docs-badge-version"><span>Version</span>1.2.1</span><span class="docs-badge docs-badge-updated"><span>Updated</span>2026-12-28</span></div>
+		<div class="docs-body"><!--email_off--><p><a href="https://github.com/kujolang/lens/releases/tag/v1.2.1">Lens v1.2.1</a> requires Kujo 1.4.0 or later and was tested with Kujo 1.11.0.</p>
 <h2 id="use-it-when">Use it when…</h2>
 <p>A browser surface needs deterministic flow, screenshot, accessibility, link, or visual baseline checks.</p>
 <h2 id="interface-overview">Interface overview</h2>
@@ -138,6 +138,9 @@
 <h2 id="five-minute-example">Five-minute example</h2>
 <pre><code class="language-bash">lens check http://localhost:3000 --check-links --accessibility
 lens flow flow.json --validate</code></pre>
+<p>To check up to five pages, including the starting page, run</p>
+<pre><code class="language-bash">lens check http://localhost:3000 --quick --crawl --max-pages 5</code></pre>
+<p>Quick crawls visit one URL at a time by default to limit peak memory. Add <code>--max-concurrency 4</code> to overlap up to four eligible sibling pages. This can shorten the crawl at the cost of higher peak memory.</p>
 <h2 id="what-you-get">What you get</h2>
 <p>Run artifacts, screenshots, accessibility findings, link checks, and an Agent Repair Brief when a flow fails.</p>
 <h2 id="how-it-fits">How it fits</h2>

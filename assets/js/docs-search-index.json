@@ -1720,7 +1720,7 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "local scope verified",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "tags": [
         "[tool, browser, visual-qa]"
       ],
@@ -1734,7 +1734,7 @@
         "Boundaries",
         "Reference"
       ],
-      "text": "Kujo 1.11.0 release \u2014 lens v1.2.0 https://github.com/kujolang/lens/releases/tag/v1.2.0 . Use it when\u2026 A browser surface needs deterministic flow, screenshot, accessibility, link, or visual baseline checks. Interface overview | Surface | What is available | | --- | --- | | Checks | Page load, screenshots, assertions, links, accessibility, performance, and cra"
+      "text": "Lens v1.2.1 https://github.com/kujolang/lens/releases/tag/v1.2.1 requires Kujo 1.4.0 or later and was tested with Kujo 1.11.0. Use it when\u2026 A browser surface needs deterministic flow, screenshot, accessibility, link, or visual baseline checks. Interface overview | Surface | What is available | | --- | --- | | Checks | Page load, screenshots, assertions, link"
     },
     {
       "title": "MCP",
