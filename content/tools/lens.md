@@ -9,8 +9,8 @@ order: 230
 audience: developer
 difficulty: intermediate
 status: local scope verified
-version: "1.2.0"
-last_updated: "2026-12-23"
+version: "1.2.1"
+last_updated: "2026-12-28"
 scope: local-first
 source_repo: lens
 previous: /tools/casefile/
@@ -18,8 +18,7 @@ next: /tools/kujo-cmd/
 tags: [tool, browser, visual-qa]
 ---
 
-Kujo 1.11.0 release — [lens v1.2.0](https://github.com/kujolang/lens/releases/tag/v1.2.0).
-
+[Lens v1.2.1](https://github.com/kujolang/lens/releases/tag/v1.2.1) requires Kujo 1.4.0 or later and was tested with Kujo 1.11.0.
 
 ## Use it when…
 
@@ -47,6 +46,14 @@ A browser surface needs deterministic flow, screenshot, accessibility, link, or 
 lens check http://localhost:3000 --check-links --accessibility
 lens flow flow.json --validate
 ```
+
+To check up to five pages, including the starting page, run
+
+```bash
+lens check http://localhost:3000 --quick --crawl --max-pages 5
+```
+
+Quick crawls visit one URL at a time by default to limit peak memory. Add `--max-concurrency 4` to overlap up to four eligible sibling pages. This can shorten the crawl at the cost of higher peak memory.
 
 ## What you get
 

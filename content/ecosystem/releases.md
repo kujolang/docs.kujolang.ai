@@ -62,7 +62,7 @@ These 81 repository releases were checked on December 23, 2026. Versions refer t
 - [patchbrief v1.0.4](https://github.com/kujolang/patchbrief/releases/tag/v1.0.4)
 - [changebucket v1.1.1](https://github.com/kujolang/changebucket/releases/tag/v1.1.1)
 - [casefile v1.0.3](https://github.com/kujolang/casefile/releases/tag/v1.0.3)
-- [lens v1.2.0](https://github.com/kujolang/lens/releases/tag/v1.2.0)
+- [lens v1.2.1](https://github.com/kujolang/lens/releases/tag/v1.2.1)
 - [watchdog v2.0.1](https://github.com/kujolang/watchdog/releases/tag/v2.0.1)
 - [runledger v1.2.2](https://github.com/kujolang/runledger/releases/tag/v1.2.2)
 - [shipcheck v1.0.3](https://github.com/kujolang/shipcheck/releases/tag/v1.0.3)
