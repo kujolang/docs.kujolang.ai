@@ -102,8 +102,8 @@
 		</ul>
 	</aside>
 	<article class="docs-article">
-		<h1 id="dispatch">Dispatch</h1><p class="docs-description">Orchestrate resumable, approved, and auditable workflows.</p><div class="docs-meta" aria-label="Page metadata"><span class="docs-badge docs-badge-audience"><span>Audience</span>developer</span><span class="docs-badge docs-badge-difficulty"><span>Difficulty</span>intermediate</span><span class="docs-badge docs-badge-status"><span>Status</span>local scope verified</span><span class="docs-badge docs-badge-version"><span>Version</span>1.4.2</span><span class="docs-badge docs-badge-updated"><span>Updated</span>2026-12-23</span></div>
-		<div class="docs-body"><!--email_off--><p>Kujo 1.11.0 release — <a href="https://github.com/kujolang/dispatch/releases/tag/v1.4.2">dispatch v1.4.2</a>.</p>
+		<h1 id="dispatch">Dispatch</h1><p class="docs-description">Orchestrate resumable, approved, and auditable workflows.</p><div class="docs-meta" aria-label="Page metadata"><span class="docs-badge docs-badge-audience"><span>Audience</span>developer</span><span class="docs-badge docs-badge-difficulty"><span>Difficulty</span>intermediate</span><span class="docs-badge docs-badge-status"><span>Status</span>local scope verified</span><span class="docs-badge docs-badge-version"><span>Version</span>1.4.2</span><span class="docs-badge docs-badge-updated"><span>Updated</span>2026-12-31</span></div>
+		<div class="docs-body"><!--email_off--><p><a href="/install/">Install Kujo 1.12.0</a> and check the requirements for <a href="https://github.com/kujolang/dispatch/releases/tag/v1.4.2">dispatch v1.4.2</a>.</p>
 <h2 id="use-it-when">Use it when…</h2>
 <p>A task is a sequence of steps that can pause, resume, require approval, and leave a run receipt.</p>
 <h2 id="interface-overview">Interface overview</h2>
@@ -162,13 +162,13 @@ kujo run dispatch.kujo runs</code></pre>
 <p><code>resume-decision</code> preserves configured tool authorization. An approval applies to</p>
 <p>its reviewed step, not every later gate; concurrent delivery cannot create another</p>
 <p>permission. Dispatch remains the sole replay/admission authority.</p>
-<h3 id="experimental-companion-contracts">Experimental companion contracts</h3>
+<h3 id="companion-contracts">Companion contracts</h3>
 <p>Wave C beta assurance remains opt-in in the bounded single-effect required/deny</p>
 <p>domain; alpha compatibility remains. SQLite, Workcell Git CAS and Ability supply</p>
 <p>live effect verification. Wave D alpha handoffs correlate participant and result</p>
 <p>references without granting replay permission. Participant SDKs remain alpha and</p>
 <p>unpublished under the trusted-local-host model. Effect-set diagnostics are</p>
-<p>read-only. A separate experimental operator API admits one explicitly selected,</p>
+<p>read-only. A separate opt-in operator API admits one explicitly selected,</p>
 <p>verified not-started SQLite effect. It does not replay the parent action or</p>
 <p>automatically execute the remaining effects.</p>
 <p>No exactly-once effect guarantee, universal rollback, general machine-loss</p>
@@ -179,7 +179,7 @@ kujo run dispatch.kujo runs</code></pre>
 <h2 id="agent-city">Agent City</h2>
 <p><a href="/showcases/agent-city/">Agent City</a> shows supported Dispatch task and workflow state alongside the underlying evidence.</p>
 <h2 id="upgrade-to-1-4-0">Upgrade to 1.4.0</h2>
-<p>Dispatch 1.4.0 adds revision-bound approval recovery, graph settlement and retained-host recovery, with resource and attempt accounting. Back up persisted state and stop older workers before upgrading. Filesystem and SQLite paused-workflow upgrade, restart and recovery checks passed. Experimental graph/operator state remains bound to its original source and dependency identities; automatic cross-version graph migration is not supported. Follow the <a href="https://github.com/kujolang/dispatch/blob/v1.4.0/docs/RELEASE_1_4_0.md">release and upgrade evidence</a>.</p><!--/email_off--></div><nav class="docs-prev-next" aria-label="Previous and next pages"><a class="docs-pagination-link docs-pagination-prev" href="/tools/scout/" rel="prev"><span>Previous</span></a><a class="docs-pagination-link docs-pagination-next" href="/tools/mcp/" rel="next"><span>Next</span></a></nav>
+<p>Dispatch 1.4.0 adds revision-bound approval recovery, graph settlement and retained-host recovery, with resource and attempt accounting. Back up persisted state and stop older workers before upgrading. Filesystem and SQLite paused-workflow upgrade, restart and recovery checks passed. Opt-in graph/operator state remains bound to its original source and dependency identities; automatic cross-version graph migration is not supported. Follow the <a href="https://github.com/kujolang/dispatch/blob/v1.4.0/docs/RELEASE_1_4_0.md">release and upgrade evidence</a>.</p><!--/email_off--></div><nav class="docs-prev-next" aria-label="Previous and next pages"><a class="docs-pagination-link docs-pagination-prev" href="/tools/scout/" rel="prev"><span>Previous</span></a><a class="docs-pagination-link docs-pagination-next" href="/tools/mcp/" rel="next"><span>Next</span></a></nav>
 	</article>
 	<nav class="docs-toc" aria-label="On this page"><h2 id="on-this-page">On this page</h2><ol><li class="toc-level-2"><a href="#use-it-when">Use it when…</a></li><li class="toc-level-2"><a href="#interface-overview">Interface overview</a></li><li class="toc-level-2"><a href="#main-workflows">Main workflows</a></li><li class="toc-level-2"><a href="#five-minute-example">Five-minute example</a></li><li class="toc-level-2"><a href="#what-you-get">What you get</a></li><li class="toc-level-2"><a href="#how-it-fits">How it fits</a></li><li class="toc-level-2"><a href="#boundaries">Boundaries</a></li><li class="toc-level-2"><a href="#reference">Reference</a></li><li class="toc-level-2"><a href="#dispatch-1-4-1">Dispatch 1.4.1</a></li><li class="toc-level-2"><a href="#agent-city">Agent City</a></li><li class="toc-level-2"><a href="#upgrade-to-1-4-0">Upgrade to 1.4.0</a></li></ol></nav>
 </main>
