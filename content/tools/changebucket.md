@@ -10,7 +10,7 @@ audience: developer
 difficulty: beginner
 status: local scope verified
 version: "1.1.1"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first
 source_repo: changebucket
 previous: /tools/runledger/
@@ -18,7 +18,7 @@ next: /tools/patchbrief/
 tags: [tool, review, blast-radius]
 ---
 
-Kujo 1.11.0 release — [changebucket v1.1.1](https://github.com/kujolang/changebucket/releases/tag/v1.1.1).
+[Install Kujo 1.12.0](/install/) and check the requirements for [changebucket v1.1.1](https://github.com/kujolang/changebucket/releases/tag/v1.1.1).
 
 
 ## Use it when…

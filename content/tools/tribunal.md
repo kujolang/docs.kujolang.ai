@@ -10,13 +10,13 @@ audience: all
 difficulty: advanced
 status: stable 1.0.3 operator-controlled scope
 version: "1.0.3"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local and operator-controlled
 source_repo: tribunal
 tags: [tool, decisions, review, evidence]
 ---
 
-Kujo 1.11.0 release — [tribunal v1.0.3](https://github.com/kujolang/tribunal/releases/tag/v1.0.3).
+[Install Kujo 1.12.0](/install/) and check the requirements for [tribunal v1.0.3](https://github.com/kujolang/tribunal/releases/tag/v1.0.3).
 
 ## Use it when…
 

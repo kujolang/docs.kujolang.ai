@@ -10,7 +10,7 @@ audience: developer
 difficulty: intermediate
 status: local scope verified
 version: "1.0.3"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first
 source_repo: crud-api
 previous: /showcases/cms/
@@ -18,7 +18,7 @@ next: /showcases/ai-chat/
 tags: [showcase, api, sqlite]
 ---
 
-Kujo 1.11.0 release — [crud-api v1.0.3](https://github.com/kujolang/crud-api/releases/tag/v1.0.3).
+[Install Kujo 1.12.0](/install/) and check the requirements for [crud-api v1.0.3](https://github.com/kujolang/crud-api/releases/tag/v1.0.3).
 
 
 ## Use it when…

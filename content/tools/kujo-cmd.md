@@ -8,8 +8,8 @@ order: 235
 audience: developer
 difficulty: intermediate
 status: released
-version: "0.3.2"
-last_updated: "2026-12-23"
+version: "0.3.3"
+last_updated: "2026-12-31"
 scope: local-first Command Code integration
 source_repo: kujo-cmd
 previous: /tools/lens/
@@ -17,7 +17,7 @@ next: /tools/ward/
 tags: [tool, command-code, mcp, agents, integration]
 ---
 
-Kujo 1.11.0 release — [kujo-cmd v0.3.2](https://github.com/kujolang/kujo-cmd/releases/tag/v0.3.2).
+[Install Kujo 1.12.0](/install/) and check the requirements for [kujo-cmd v0.3.3](https://github.com/kujolang/kujo-cmd/releases/tag/v0.3.3).
 
 ## Use it when…
 
@@ -29,7 +29,7 @@ and project boundaries.
 
 ```bash
 cd /path/to/your/project
-npx @kujolang/kujo-cmd@0.3.2 setup
+npx @kujolang/kujo-cmd@0.3.3 setup
 command-code
 ```
 

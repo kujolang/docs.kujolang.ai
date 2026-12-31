@@ -10,7 +10,7 @@ audience: developer
 difficulty: intermediate
 status: local scope verified
 version: "1.0.3"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first
 source_repo: shipcheck
 previous: /tools/concord/
@@ -18,7 +18,7 @@ next: /tools/packwrite/
 tags: [tool, release, gates]
 ---
 
-Kujo 1.11.0 release — [shipcheck v1.0.3](https://github.com/kujolang/shipcheck/releases/tag/v1.0.3).
+[Install Kujo 1.12.0](/install/) and check the requirements for [shipcheck v1.0.3](https://github.com/kujolang/shipcheck/releases/tag/v1.0.3).
 
 
 ## Use it when…
@@ -58,7 +58,7 @@ Use [Concord](/tools/concord/) for drift and [Fence](/tools/fence/) for architec
 
 ## Boundaries
 
-Preview/experimental wording stays visible. A gate report is not a production certification.
+Preview features are marked separately. A gate report is not a production certification.
 
 ## Reference
 

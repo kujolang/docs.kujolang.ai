@@ -10,7 +10,7 @@ audience: developer
 difficulty: intermediate
 status: local scope verified
 version: "1.2.0"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first
 source_repo: muzzle
 previous: /tools/leash/
@@ -18,7 +18,7 @@ next: /tools/runledger/
 tags: [tool, workflows, logs]
 ---
 
-Kujo 1.11.0 release — [muzzle v1.2.0](https://github.com/kujolang/muzzle/releases/tag/v1.2.0).
+[Install Kujo 1.12.0](/install/) and check the requirements for [muzzle v1.2.0](https://github.com/kujolang/muzzle/releases/tag/v1.2.0).
 
 
 ## Use it when…

@@ -10,13 +10,13 @@ audience: developer
 difficulty: advanced
 status: stable within local and CI scope
 version: "1.3.1"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local and CI
 source_repo: workcell
 tags: [tool, execution, containers, security]
 ---
 
-Kujo 1.11.0 release — [workcell v1.3.1](https://github.com/kujolang/workcell/releases/tag/v1.3.1).
+[Install Kujo 1.12.0](/install/) and check the requirements for [workcell v1.3.1](https://github.com/kujolang/workcell/releases/tag/v1.3.1).
 
 ## Use it when…
 
@@ -57,7 +57,7 @@ See the [Workcell repository](https://github.com/kujolang/workcell) for installa
 
 ## Version 1.3.0 and Kujo 1.6
 
-Workcell 1.3.0 requires Kujo 1.6.0 and adds retained-workspace observations, experimental checked Git boundaries, and cancellation improvements alongside bounded preservation and portable execution results. The Git CAS assurance profile and controlled process participant are experimental; Dispatch decides replay. Stable Docker/Podman scope and remote-adapter alpha boundaries remain unchanged.
+Workcell 1.3.0 requires Kujo 1.6.0 and adds retained-workspace observations, opt-in checked Git boundaries, and cancellation improvements alongside bounded preservation and portable execution results. The Git CAS assurance profile and controlled process participant are opt-in; Dispatch decides replay. Stable Docker/Podman scope and remote-adapter alpha boundaries remain unchanged.
 
 See the [1.3.0 release](https://github.com/kujolang/workcell/releases/tag/v1.3.0) for the exact source and release evidence. Assurance beta remains opt-in, required/deny and single-effect; controlled handoffs remain alpha. These package releases do not stabilize remote trust or participant SDKs.
 

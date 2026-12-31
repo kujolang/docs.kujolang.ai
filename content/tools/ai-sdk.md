@@ -10,7 +10,7 @@ audience: developer
 difficulty: intermediate
 status: release documented
 version: "1.3.0"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first
 source_repo: ai-sdk
 previous: /tools/rag/
@@ -18,7 +18,7 @@ next: /tools/agents-sdk/
 tags: [tool, ai, providers]
 ---
 
-Kujo 1.11.0 release — [ai-sdk v1.3.0](https://github.com/kujolang/ai-sdk/releases/tag/v1.3.0). Provider verification was offline only.
+[Install Kujo 1.12.0](/install/) and check the requirements for [ai-sdk v1.3.0](https://github.com/kujolang/ai-sdk/releases/tag/v1.3.0). Provider verification was offline only.
 
 
 ## Use it when

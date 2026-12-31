@@ -10,7 +10,7 @@ audience: developer
 difficulty: intermediate
 status: stable
 version: "1.2.2"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: official registry and local development
 source_repo: kennel
 previous: /tools/kujo/
@@ -18,7 +18,7 @@ next: /tools/spec/
 tags: [tool, packages, dependencies]
 ---
 
-Kujo 1.11.0 release — [kennel v1.2.2](https://github.com/kujolang/kennel/releases/tag/v1.2.2).
+[Install Kujo 1.12.0](/install/) and check the requirements for [kennel v1.2.2](https://github.com/kujolang/kennel/releases/tag/v1.2.2).
 
 
 ## Use it when…

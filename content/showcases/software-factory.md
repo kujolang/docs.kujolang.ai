@@ -10,13 +10,13 @@ audience: developer
 difficulty: intermediate
 status: local scope verified
 version: "0.2.1"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local software construction and independent release checks
 source_repo: software-factory
 tags: [showcase, agents, workcell, testing, evidence]
 ---
 
-Kujo 1.11.0 release — [software-factory 0.2.1](https://github.com/kujolang/software-factory/releases/tag/0.2.1).
+[Install Kujo 1.12.0](/install/) and check the requirements for [software-factory 0.2.1](https://github.com/kujolang/software-factory/releases/tag/0.2.1).
 
 Start with an idea, a reviewed spec, a supported local repository, or a GitHub issue. Software Factory 0.2.1 gives you a candidate you can inspect, the checks that ran against it, and an evidence bundle a second operator can verify offline.
 

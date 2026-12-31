@@ -10,7 +10,7 @@ audience: developer
 difficulty: beginner
 status: local scope verified
 version: "1.0.3"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first
 source_repo: spec
 previous: /tools/kennel/
@@ -18,7 +18,7 @@ next: /tools/eval/
 tags: [tool, contracts, tasks]
 ---
 
-Kujo 1.11.0 release — [spec v1.0.3](https://github.com/kujolang/spec/releases/tag/v1.0.3).
+[Install Kujo 1.12.0](/install/) and check the requirements for [spec v1.0.3](https://github.com/kujolang/spec/releases/tag/v1.0.3).
 
 
 ## Use it when…

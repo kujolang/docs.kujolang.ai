@@ -10,13 +10,13 @@ audience: developer
 difficulty: beginner
 status: stable
 version: "1.5.1"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 previous: /build/owned-agent-projects/
 next: /build/agent-credentials/
 tags: [ai, agents, profiles, integrations]
 ---
 
-Kujo 1.11.0 release — [kujo-agents v1.5.1](https://github.com/kujolang/kujo-agents/releases/tag/v1.5.1).
+[Install Kujo 1.12.0](/install/) and check the requirements for [kujo-agents v1.5.1](https://github.com/kujolang/kujo-agents/releases/tag/v1.5.1).
 
 Start with the smallest profile that expresses the agent you intend to own. Every profile produces the same repository-owned contract and can be reviewed before anything is installed or run.
 

@@ -10,13 +10,13 @@ audience: all
 difficulty: advanced
 status: production-oriented local scope
 version: "0.3.0"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first evidence ledger
 source_repo: dossier
 tags: [tool, evidence, claims, editorial]
 ---
 
-Kujo 1.11.0 release — [dossier v0.3.0](https://github.com/kujolang/dossier/releases/tag/v0.3.0).
+[Install Kujo 1.12.0](/install/) and check the requirements for [dossier v0.3.0](https://github.com/kujolang/dossier/releases/tag/v0.3.0).
 
 ## Use it when…
 

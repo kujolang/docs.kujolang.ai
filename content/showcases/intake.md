@@ -10,13 +10,13 @@ audience: developer
 difficulty: intermediate
 status: GitHub source release for local operators
 version: "0.4.0"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first reference application
 source_repo: intake
 tags: [showcase, intake, approvals, automation]
 ---
 
-Kujo 1.11.0 release — [intake v0.4.0](https://github.com/kujolang/intake/releases/tag/v0.4.0).
+[Install Kujo 1.12.0](/install/) and check the requirements for [intake v0.4.0](https://github.com/kujolang/intake/releases/tag/v0.4.0).
 
 ## What it demonstrates
 

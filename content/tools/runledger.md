@@ -10,7 +10,7 @@ audience: developer
 difficulty: beginner
 status: local scope verified
 version: "1.2.2"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first
 source_repo: runledger
 previous: /tools/muzzle/
@@ -18,7 +18,7 @@ next: /tools/changebucket/
 tags: [tool, evidence, receipts]
 ---
 
-Kujo 1.11.0 release — [runledger v1.2.2](https://github.com/kujolang/runledger/releases/tag/v1.2.2).
+[Install Kujo 1.12.0](/install/) and check the requirements for [runledger v1.2.2](https://github.com/kujolang/runledger/releases/tag/v1.2.2).
 
 
 ## Use it when…

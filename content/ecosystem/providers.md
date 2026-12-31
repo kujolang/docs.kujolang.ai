@@ -10,7 +10,7 @@ audience: developer
 difficulty: beginner
 status: source-backed inventory
 version: current
-last_updated: 2026-12-23
+last_updated: 2026-12-31
 previous: /learn/packages/
 next: /tools/ai-sdk/
 tags: [ecosystem, providers, ai, packages, LM Studio, vLLM, llama.cpp, SGLang, Moonshot AI, Kimi, MiniMax, SiliconFlow, Novita AI, Voyage AI, Jina AI]
@@ -56,7 +56,7 @@ Compare integrations and open their starters in the [Kujo Providers directory](h
 
 ## Configure a provider
 
-Use Kujo 1.11.0 and the published AI SDK v1.3.0 provider registry. From your application directory, check out the release.
+Use Kujo 1.12.0 and the published AI SDK v1.3.0 provider registry. From your application directory, check out the release.
 
 ```bash
 git clone https://github.com/kujolang/ai-sdk.git

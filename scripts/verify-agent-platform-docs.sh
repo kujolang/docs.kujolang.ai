@@ -171,10 +171,10 @@ print('docs release markers: all pages passed')
 PY
 
 # Current runtime release does not promote companion contracts.
-require_text "tools/kujo/index.html" "1.11.0"
+require_text "tools/kujo/index.html" "1.12.0"
 require_text "tools/kujo/index.html" "private/unpublished"
 require_text "tools/kujo/index.html" "human adopter usability remains post-release validation"
-require_text "install/index.html" "@kujolang/kujo-runtime@1.11.0"
+require_text "install/index.html" "@kujolang/kujo-runtime@1.12.0"
 require_text "install/index.html" "Windows x64"
 reject_text "install/index.html" "v1.4.0</code> is the current stable release"
 
@@ -202,7 +202,7 @@ python3 scripts/verify-sitekit.py
 
 # Keep developer source releases distinct from the package install channels.
 require_text tools/kujo-opencode/index.html 'https://github.com/kujolang/kujo-opencode/releases/tag/v0.2.2'
-require_text tools/kujo-cmd/index.html 'npx @kujolang/kujo-cmd@0.3.2 setup'
+require_text tools/kujo-cmd/index.html 'npx @kujolang/kujo-cmd@0.3.3 setup'
 require_text tools/kujo-pi/index.html 'pi install npm:@kujolang/kujo-pi@1.2.2'
 require_text ecosystem/releases/index.html 'https://github.com/kujolang/kujo-openai/releases/tag/v0.1.0'
 require_text ecosystem/releases/index.html 'https://github.com/kujolang/relay/releases/tag/v1.1.1'

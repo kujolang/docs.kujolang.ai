@@ -10,7 +10,7 @@ audience: developer
 difficulty: beginner
 status: local scope verified
 version: "1.1.1"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first
 source_repo: scent
 previous: /tools/agents-sdk/
@@ -18,7 +18,7 @@ next: /tools/fence/
 tags: [tool, context, redaction]
 ---
 
-Kujo 1.11.0 release — [scent v1.1.1](https://github.com/kujolang/scent/releases/tag/v1.1.1).
+[Install Kujo 1.12.0](/install/) and check the requirements for [scent v1.1.1](https://github.com/kujolang/scent/releases/tag/v1.1.1).
 
 
 ## Use it when…

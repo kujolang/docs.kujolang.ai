@@ -10,13 +10,13 @@ audience: developer
 difficulty: intermediate
 status: stable 1.0 local scope
 version: "1.2.0"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first
 source_repo: redact
 tags: [tool, privacy, redaction]
 ---
 
-Kujo 1.11.0 release — [redact v1.2.0](https://github.com/kujolang/redact/releases/tag/v1.2.0).
+[Install Kujo 1.12.0](/install/) and check the requirements for [redact v1.2.0](https://github.com/kujolang/redact/releases/tag/v1.2.0).
 
 ## Use it when…
 

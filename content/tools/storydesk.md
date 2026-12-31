@@ -10,13 +10,13 @@ audience: all
 difficulty: intermediate
 status: production-oriented local scope
 version: "0.3.1"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first editorial operations
 source_repo: storydesk
 tags: [tool, editorial, planning, workflow]
 ---
 
-Kujo 1.11.0 release — [storydesk v0.3.1](https://github.com/kujolang/storydesk/releases/tag/v0.3.1).
+[Install Kujo 1.12.0](/install/) and check the requirements for [storydesk v0.3.1](https://github.com/kujolang/storydesk/releases/tag/v0.3.1).
 
 ## Use it when…
 

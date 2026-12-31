@@ -10,13 +10,13 @@ audience: all
 difficulty: advanced
 status: production-oriented local scope
 version: "0.4.0"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first media operations
 source_repo: assetworks
 tags: [tool, media, provenance, accessibility]
 ---
 
-Kujo 1.11.0 release — [assetworks v0.4.0](https://github.com/kujolang/assetworks/releases/tag/v0.4.0).
+[Install Kujo 1.12.0](/install/) and check the requirements for [assetworks v0.4.0](https://github.com/kujolang/assetworks/releases/tag/v0.4.0).
 
 ## Use it when…
 

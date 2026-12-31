@@ -16,7 +16,7 @@ source_repo: email
 tags: [tool, email, smtp, mcp]
 ---
 
-[Kujo Email 0.1.0](https://github.com/kujolang/email/releases/tag/v0.1.0) lets you test transactional email locally. This exercise simulates a checkout retry after a lost response. You need [Kujo 1.11.0](/install/), Git and a shell. Use a fresh checkout with no live delivery settings.
+[Kujo Email 0.1.0](https://github.com/kujolang/email/releases/tag/v0.1.0) lets you test transactional email locally. This exercise simulates a checkout retry after a lost response. You need [Kujo 1.12.0](/install/), Git and a shell. Use a fresh checkout with no live delivery settings.
 
 ## Initialize a local queue
 

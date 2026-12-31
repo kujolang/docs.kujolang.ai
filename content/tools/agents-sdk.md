@@ -10,7 +10,7 @@ audience: developer
 difficulty: intermediate
 status: local scope verified
 version: "1.1.4"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first
 source_repo: agents-sdk
 previous: /tools/ai-sdk/
@@ -18,7 +18,7 @@ next: /tools/scent/
 tags: [tool, agents, approvals]
 ---
 
-Kujo 1.11.0 release — [agents-sdk v1.1.4](https://github.com/kujolang/agents-sdk/releases/tag/v1.1.4).
+[Install Kujo 1.12.0](/install/) and check the requirements for [agents-sdk v1.1.4](https://github.com/kujolang/agents-sdk/releases/tag/v1.1.4).
 
 
 ## Use it when…
@@ -113,7 +113,7 @@ Cost telemetry uses `cost_cents`, while the generic budget counter uses
 `cost_microunits`; automatic conversion is undefined. Use host/provider cost
 limits until that contract is defined.
 
-Controlled Ability handoffs remain experimental alpha. Dispatch owns review and
+Controlled Ability handoffs remain alpha. Dispatch owns review and
 replay admission. Application identity, approvals, credentials, file roots,
 retention, and multiwriter coordination remain host responsibilities.
 

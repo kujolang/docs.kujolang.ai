@@ -10,7 +10,7 @@ audience: developer
 difficulty: advanced
 status: local scope verified
 version: "1.3.4"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first
 source_repo: mcp
 previous: /tools/dispatch/
@@ -18,7 +18,7 @@ next: /tools/rag/
 tags: [tool, mcp, integrations]
 ---
 
-Kujo 1.11.0 release — [mcp v1.3.4](https://github.com/kujolang/mcp/releases/tag/v1.3.4).
+[Install Kujo 1.12.0](/install/) and check the requirements for [mcp v1.3.4](https://github.com/kujolang/mcp/releases/tag/v1.3.4).
 
 
 ## Use it when…
@@ -78,7 +78,7 @@ The latest published MCP framework release is [1.3.4](https://github.com/kujolan
 
 ## Version 1.3.3 and Kujo 1.7
 
-MCP 1.3.3 targets Kujo 1.7.0 and retains the first-class `kujo mcp make` workflow, standard MCP JSON-RPC methods, fail-closed generated-server configuration, bounded repository scans and audit-safe operation metadata. The portable `kujo-ability` host package includes the executable bridge plus Codex, Copilot, Cursor, VS Code and generic MCP configuration. Experimental controlled local STDIO Ability handoffs retain one-use host admission and bounded evidence references. Lost completion remains uncertain until the effect owner verifies it; Dispatch alone decides replay.
+MCP 1.3.3 targets Kujo 1.7.0 and retains the first-class `kujo mcp make` workflow, standard MCP JSON-RPC methods, fail-closed generated-server configuration, bounded repository scans and audit-safe operation metadata. The portable `kujo-ability` host package includes the executable bridge plus Codex, Copilot, Cursor, VS Code and generic MCP configuration. Opt-in local STDIO Ability handoffs retain one-use host admission and bounded evidence references. Lost completion remains uncertain until the effect owner verifies it; Dispatch alone decides replay.
 
 See the [1.3.3 release](https://github.com/kujolang/mcp/releases/tag/v1.3.3) for the exact source and release evidence. Assurance beta remains opt-in, required/deny and single-effect; controlled handoffs remain alpha. These package releases do not stabilize remote trust or participant SDKs.
 

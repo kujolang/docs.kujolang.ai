@@ -10,13 +10,13 @@ audience: developer
 difficulty: intermediate
 status: released
 version: "1.2.2"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: opt-in Pi integration
 source_repo: kujo-pi
 tags: [tool, pi, integrations, telemetry, ability]
 ---
 
-Kujo 1.11.0 release — [kujo-pi v1.2.2](https://github.com/kujolang/kujo-pi/releases/tag/v1.2.2).
+[Install Kujo 1.12.0](/install/) and check the requirements for [kujo-pi v1.2.2](https://github.com/kujolang/kujo-pi/releases/tag/v1.2.2).
 
 ## Install and start
 

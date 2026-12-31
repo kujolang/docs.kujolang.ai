@@ -10,7 +10,7 @@ audience: developer
 difficulty: intermediate
 status: local scope verified
 version: "1.5.1"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first
 source_repo: kujo-agents
 previous: /collections/workflows/
@@ -18,7 +18,7 @@ next: /collections/benchmarks/
 tags: [collection, agents, roles]
 ---
 
-Kujo 1.11.0 release — [kujo-agents v1.5.1](https://github.com/kujolang/kujo-agents/releases/tag/v1.5.1).
+[Install Kujo 1.12.0](/install/) and check the requirements for [kujo-agents v1.5.1](https://github.com/kujolang/kujo-agents/releases/tag/v1.5.1).
 
 
 Agent roles should carry a clear objective, boundary, handoff format, and evidence expectation. Use them with [Spec](/tools/spec/) and [Scent](/tools/scent/) rather than treating a role prompt as a complete workflow.

@@ -10,13 +10,13 @@ audience: all
 difficulty: advanced
 status: production-oriented local scope
 version: "0.3.1"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first measurement
 source_repo: readersignal
 tags: [tool, analytics, privacy, learning]
 ---
 
-Kujo 1.11.0 release — [readersignal v0.3.1](https://github.com/kujolang/readersignal/releases/tag/v0.3.1).
+[Install Kujo 1.12.0](/install/) and check the requirements for [readersignal v0.3.1](https://github.com/kujolang/readersignal/releases/tag/v0.3.1).
 
 ## Use it when…
 

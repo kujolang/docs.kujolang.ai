@@ -11,7 +11,7 @@ audience: developer
 difficulty: intermediate
 status: local scope verified
 version: "2.0.1"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first
 source_repo: watchdog
 previous: /tools/fence/
@@ -19,7 +19,7 @@ next: /tools/leash/
 tags: [tool, telemetry, ai]
 ---
 
-Kujo 1.11.0 release — [watchdog v2.0.1](https://github.com/kujolang/watchdog/releases/tag/v2.0.1).
+[Install Kujo 1.12.0](/install/) and check the requirements for [watchdog v2.0.1](https://github.com/kujolang/watchdog/releases/tag/v2.0.1).
 
 
 ## Use it when…

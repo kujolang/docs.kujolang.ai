@@ -11,12 +11,12 @@ audience: developer
 difficulty: beginner
 status: stable
 version: "1.5.1"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 next: /build/agent-profiles/
 tags: [ai, agents, projects, build]
 ---
 
-Kujo 1.11.0 release — [kujo-agents v1.5.1](https://github.com/kujolang/kujo-agents/releases/tag/v1.5.1).
+[Install Kujo 1.12.0](/install/) and check the requirements for [kujo-agents v1.5.1](https://github.com/kujolang/kujo-agents/releases/tag/v1.5.1).
 
 An Agent Project keeps the agent in your repository. Its instructions, model preference, skills, tools, knowledge, policies, workflows, evaluation, exact dependency pins, and runtime boundaries remain reviewable files instead of hidden hosted state.
 

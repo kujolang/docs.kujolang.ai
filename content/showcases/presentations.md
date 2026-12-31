@@ -10,7 +10,7 @@ audience: developer
 difficulty: intermediate
 status: preview
 version: "0.4.1"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: optional presentation package
 source_repo: presentations
 previous: /showcases/ssg/
@@ -18,7 +18,7 @@ next: /showcases/totalrecall/
 tags: [showcase, presentations, slides, publishing, sitekit]
 ---
 
-Kujo 1.11.0 release — [presentations v0.4.1](https://github.com/kujolang/presentations/releases/tag/v0.4.1). Source preview only. Deployment and human accessibility and language acceptance remain unverified.
+[Install Kujo 1.12.0](/install/) and check the requirements for [presentations v0.4.1](https://github.com/kujolang/presentations/releases/tag/v0.4.1). Source preview only. Deployment and human accessibility and language acceptance remain unverified.
 
 Kujo Presentations turns structured deck source into a browser-native static site. Each deck gets numbered slide URLs, an overview, a reading edition, print and PDF output, and an optional presenter console. The source stays in normal files instead of a proprietary presentation format.
 

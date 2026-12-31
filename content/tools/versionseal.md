@@ -10,13 +10,13 @@ audience: all
 difficulty: advanced
 status: production-oriented local scope
 version: "0.3.1"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first approval evidence
 source_repo: versionseal
 tags: [tool, approval, checksums, governance]
 ---
 
-Kujo 1.11.0 release — [versionseal v0.3.1](https://github.com/kujolang/versionseal/releases/tag/v0.3.1).
+[Install Kujo 1.12.0](/install/) and check the requirements for [versionseal v0.3.1](https://github.com/kujolang/versionseal/releases/tag/v0.3.1).
 
 ## Use it when…
 

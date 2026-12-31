@@ -10,7 +10,7 @@ audience: developer
 difficulty: intermediate
 status: local scope verified
 version: "1.4.2"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first
 source_repo: dispatch
 previous: /tools/scout/
@@ -18,7 +18,7 @@ next: /tools/mcp/
 tags: [tool, workflows, orchestration]
 ---
 
-Kujo 1.11.0 release — [dispatch v1.4.2](https://github.com/kujolang/dispatch/releases/tag/v1.4.2).
+[Install Kujo 1.12.0](/install/) and check the requirements for [dispatch v1.4.2](https://github.com/kujolang/dispatch/releases/tag/v1.4.2).
 
 
 ## Use it when…
@@ -80,14 +80,14 @@ protected-state formats across versions. Follow the repository's
 its reviewed step, not every later gate; concurrent delivery cannot create another
 permission. Dispatch remains the sole replay/admission authority.
 
-### Experimental companion contracts
+### Companion contracts
 
 Wave C beta assurance remains opt-in in the bounded single-effect required/deny
 domain; alpha compatibility remains. SQLite, Workcell Git CAS and Ability supply
 live effect verification. Wave D alpha handoffs correlate participant and result
 references without granting replay permission. Participant SDKs remain alpha and
 unpublished under the trusted-local-host model. Effect-set diagnostics are
-read-only. A separate experimental operator API admits one explicitly selected,
+read-only. A separate opt-in operator API admits one explicitly selected,
 verified not-started SQLite effect. It does not replay the parent action or
 automatically execute the remaining effects.
 
@@ -103,4 +103,4 @@ remains separate. See the
 
 ## Upgrade to 1.4.0
 
-Dispatch 1.4.0 adds revision-bound approval recovery, graph settlement and retained-host recovery, with resource and attempt accounting. Back up persisted state and stop older workers before upgrading. Filesystem and SQLite paused-workflow upgrade, restart and recovery checks passed. Experimental graph/operator state remains bound to its original source and dependency identities; automatic cross-version graph migration is not supported. Follow the [release and upgrade evidence](https://github.com/kujolang/dispatch/blob/v1.4.0/docs/RELEASE_1_4_0.md).
+Dispatch 1.4.0 adds revision-bound approval recovery, graph settlement and retained-host recovery, with resource and attempt accounting. Back up persisted state and stop older workers before upgrading. Filesystem and SQLite paused-workflow upgrade, restart and recovery checks passed. Opt-in graph/operator state remains bound to its original source and dependency identities; automatic cross-version graph migration is not supported. Follow the [release and upgrade evidence](https://github.com/kujolang/dispatch/blob/v1.4.0/docs/RELEASE_1_4_0.md).

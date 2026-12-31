@@ -10,13 +10,13 @@ audience: developer
 difficulty: intermediate
 status: pre-1.0 release 0.5.2
 version: "0.5.2"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: static and dynamic commerce with optional durable payment processing
 source_repo: commerce
 tags: [tool, commerce, ssg, web, square, stripe]
 ---
 
-Kujo 1.11.0 release — [commerce v0.5.2](https://github.com/kujolang/commerce/releases/tag/v0.5.2).
+[Install Kujo 1.12.0](/install/) and check the requirements for [commerce v0.5.2](https://github.com/kujolang/commerce/releases/tag/v0.5.2).
 
 ## Use it when…
 

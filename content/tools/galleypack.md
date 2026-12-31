@@ -10,13 +10,13 @@ audience: all
 difficulty: advanced
 status: production-oriented local scope
 version: "0.3.0"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first package control
 source_repo: galleypack
 tags: [tool, editorial, packaging, checksums]
 ---
 
-Kujo 1.11.0 release — [galleypack v0.3.0](https://github.com/kujolang/galleypack/releases/tag/v0.3.0).
+[Install Kujo 1.12.0](/install/) and check the requirements for [galleypack v0.3.0](https://github.com/kujolang/galleypack/releases/tag/v0.3.0).
 
 ## Use it when…
 

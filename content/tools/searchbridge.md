@@ -10,13 +10,13 @@ audience: developer
 difficulty: advanced
 status: stable 1.0.4
 version: "1.0.4"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local CLI and SDK evidence gateway
 source_repo: searchbridge
 tags: [tool, search, analytics, web]
 ---
 
-Kujo 1.11.0 release — [searchbridge v1.0.4](https://github.com/kujolang/searchbridge/releases/tag/v1.0.4).
+[Install Kujo 1.12.0](/install/) and check the requirements for [searchbridge v1.0.4](https://github.com/kujolang/searchbridge/releases/tag/v1.0.4).
 
 ## Use it when…
 

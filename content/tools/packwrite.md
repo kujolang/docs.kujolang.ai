@@ -10,7 +10,7 @@ audience: developer
 difficulty: intermediate
 status: released
 version: "1.2.0"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first
 source_repo: packwrite
 previous: /tools/shipcheck/
@@ -18,7 +18,7 @@ next: /tools/casefile/
 tags: [tool, agents, packs, planning, review]
 ---
 
-Kujo 1.11.0 release — [packwrite v1.2.0](https://github.com/kujolang/packwrite/releases/tag/v1.2.0).
+[Install Kujo 1.12.0](/install/) and check the requirements for [packwrite v1.2.0](https://github.com/kujolang/packwrite/releases/tag/v1.2.0).
 
 
 ## Use it when…

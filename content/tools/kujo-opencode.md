@@ -10,13 +10,13 @@ audience: developer
 difficulty: intermediate
 status: developer source release
 version: "0.2.2"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local OpenCode 2 integration
 source_repo: kujo-opencode
 tags: [tool, opencode, agents, ability, integration]
 ---
 
-Kujo 1.11.0 release — [kujo-opencode v0.2.2](https://github.com/kujolang/kujo-opencode/releases/tag/v0.2.2). Developer source only. The npm install below uses 0.2.1. Live specialist acceptance remains unverified.
+[Install Kujo 1.12.0](/install/) and check the requirements for [kujo-opencode v0.2.2](https://github.com/kujolang/kujo-opencode/releases/tag/v0.2.2). Developer source only. The npm install below uses 0.2.1. Live specialist acceptance remains unverified.
 
 ## Use it when
 

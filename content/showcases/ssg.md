@@ -10,7 +10,7 @@ audience: developer
 difficulty: intermediate
 status: local scope verified
 version: "1.2.2"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first
 source_repo: ssg
 previous: /showcases/ai-chat/
@@ -18,14 +18,14 @@ next: /showcases/presentations/
 tags: [showcase, static, publishing]
 ---
 
-Kujo 1.11.0 release — [ssg v1.2.2](https://github.com/kujolang/ssg/releases/tag/v1.2.2).
+[Install Kujo 1.12.0](/install/) and check the requirements for [ssg v1.2.2](https://github.com/kujolang/ssg/releases/tag/v1.2.2).
 
 
 ## Use it when…
 
 You need a transparent, deterministic static publishing pipeline whose content, templates, assets, and generated outputs stay visible.
 
-[Release 1.2.1](https://github.com/kujolang/ssg/releases/tag/v1.2.1), published October 21, 2026, hardens network/filesystem and JSON-LD boundaries, bounds Ability inspection, replaces text minification with esbuild parsing, and makes DocGen configuration and CI evidence reliable. Default-on experimental WebMCP and the independent local Ability pack remain available.
+[Release 1.2.1](https://github.com/kujolang/ssg/releases/tag/v1.2.1), published October 21, 2026, hardens network/filesystem and JSON-LD boundaries, bounds Ability inspection, replaces text minification with esbuild parsing, and makes DocGen configuration and CI evidence reliable. Default-on WebMCP and the independent local Ability pack remain available.
 
 ## Interface overview
 
@@ -34,7 +34,7 @@ You need a transparent, deterministic static publishing pipeline whose content, 
 | Inputs | Markdown content, YAML/JSON config, templates, assets, and custom collections |
 | Build | Output/content/template overrides, draft previews, minification, aliases, and parallel shards |
 | Publishing | Clean routes, feeds, sitemap, robots, `llms.txt`, local search, SEO, and social metadata |
-| Browser agents | Default-on experimental static WebMCP; four public read-only tools |
+| Browser agents | Default-on static WebMCP; four public read-only tools |
 | Local agents | Ability pack 1.0.0: ten bounded workflows with approved, idempotent writes |
 | Extensions | Reusable docs starter, template overrides, fonts, image mirroring, and DocGen bridge |
 

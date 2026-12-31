@@ -10,13 +10,13 @@ audience: developer
 difficulty: advanced
 status: stable runtime; SDK previews
 version: "1.3.1"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first
 source_repo: ability
 tags: [tool, contracts, agents, mcp]
 ---
 
-Kujo 1.11.0 release — [ability v1.3.1](https://github.com/kujolang/ability/releases/tag/v1.3.1).
+[Install Kujo 1.12.0](/install/) and check the requirements for [ability v1.3.1](https://github.com/kujolang/ability/releases/tag/v1.3.1).
 
 Kujo Ability gives an operation a stable identity, input and output schemas, declared effects, and retry semantics. Applications bind that definition to handlers and retain control of identity, permissions, credentials, approvals, storage, and transport.
 
@@ -80,6 +80,6 @@ The release gate includes cross-language conformance, offline trust checks, fixt
 
 ## Version 1.3.0 and Kujo 1.6
 
-Ability 1.3.0 requires Kujo 1.6.0 and exports the portable v2 definition digest through the public API. It includes the experimental application-assurance profile and local HTTP/OpenAPI controlled integration. Applications own authentication and business transactions; Dispatch owns replay. Stable Ability and receipt identities remain unchanged.
+Ability 1.3.0 requires Kujo 1.6.0 and exports the portable v2 definition digest through the public API. It includes the opt-in application-assurance profile and local HTTP/OpenAPI controlled integration. Applications own authentication and business transactions; Dispatch owns replay. Stable Ability and receipt identities remain unchanged.
 
 See the [1.3.0 release](https://github.com/kujolang/ability/releases/tag/v1.3.0) for the exact source and release evidence. Assurance beta remains opt-in, required/deny and single-effect; controlled handoffs remain alpha. These package releases do not stabilize remote trust or participant SDKs.

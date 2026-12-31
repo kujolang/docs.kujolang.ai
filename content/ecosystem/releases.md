@@ -11,15 +11,19 @@ audience: all
 difficulty: beginner
 status: dated release inventory
 version: current
-last_updated: 2026-12-28
+last_updated: 2026-12-31
 tags: [ecosystem, releases, versions, installation]
 ---
+
+## Kujo 1.12.0 runtime release
+
+[Kujo 1.12.0](https://github.com/kujolang/kujo/releases/tag/v1.12.0) adds array and dictionary comprehensions, offline builtin lookup with `kujo api`, and optional diagnostics with `kujo check --strict`. It preserves write order for asynchronous writes to the same path and improves database pool cleanup. The VM remains the default. Tests now check exit status as well as output. For an intentional failure, add a sibling `.exit` file with the expected code. See the [release notes](https://github.com/kujolang/kujo/blob/main/docs/RELEASE_NOTES_1_12_0.md).
 
 ## Developer previews
 
 - [Kujo Email 0.1.0](/tools/email/) was released on December 28, 2026 for local evaluation. [Get the GitHub prerelease](https://github.com/kujolang/email/releases/tag/v0.1.0). Public mail delivery remains uncertified.
 
-## Verified releases for Kujo 1.11.0
+## Companion releases verified with Kujo 1.11.0
 
 These 81 repository releases were checked on December 23, 2026. Versions refer to GitHub releases. Check the package manager or host before choosing an install command. Each project has its own verification scope.
 
@@ -143,7 +147,7 @@ The notes below preserve earlier releases and their verification dates. For the 
 
 ## Source 0.1.0 — October 14, 2026
 
-[Source 0.1.0](https://github.com/kujolang/source/releases/tag/v0.1.0) is the first public MIT release of the Git review and evidence platform. Its Node.js server, CLI and browser UI connect agent proposals to authorized decisions. Install through Git and npm; Source is not a Kennel package. The [Source guide](/tools/source/) covers local demos, Cloudflare integration and experimental deployment boundaries.
+[Source 0.1.0](https://github.com/kujolang/source/releases/tag/v0.1.0) is the first public MIT release of the Git review and evidence platform. Its Node.js server, CLI and browser UI connect agent proposals to authorized decisions. Install through Git and npm; Source is not a Kennel package. The [Source guide](/tools/source/) covers local demos, Cloudflare integration and preview deployment limits.
 
 ## October 21 companion updates
 
@@ -151,9 +155,9 @@ Ability 1.3.0, AI Chat 1.3.1, CaseFile 1.0.2, Concord 1.1.2, ShipCheck 1.0.2, Ru
 
 ## Start here
 
-Install [Kujo 1.11.0](/install/) for the current runtime. A standalone binary runs ordinary Kujo programs without Python, Node.js, or Rust. Individual applications and tools retain their own dependencies, supported platforms, runtime pins, and update procedures.
+Install [Kujo 1.12.0](/install/) for the current runtime. A standalone binary runs ordinary Kujo programs without Python, Node.js, or Rust. Individual applications and tools retain their own dependencies, supported platforms, runtime pins, and update procedures.
 
-[Kennel's official registry](https://kennel.kujolang.ai/) distributes first-party package artifacts. Kennel 1.2.1 is published separately; Kujo 1.11.0 does not change its version or historical package artifacts. See [package workflows](/learn/packages/) before assuming that upgrading Kujo also updates Kennel or other tools.
+[Kennel's official registry](https://kennel.kujolang.ai/) distributes first-party package artifacts. Kennel 1.2.2 is published separately; Kujo 1.12.0 does not change its version or historical package artifacts. See [package workflows](/learn/packages/) before assuming that upgrading Kujo also updates Kennel or other tools.
 
 ## What changed in 1.8
 
@@ -161,11 +165,11 @@ Kujo 1.8.0 shares optional program analysis between CLI checking and the LSP, im
 
 Durable review, checkpoints, restart/resume and external-effect replay control are implemented with companion tools such as Dispatch. Watchdog and RunLedger observe and correlate evidence; they do not become workflow authority.
 
-### Experimental companion contracts
+### Companion contracts
 
-Wave C effect assurance remains **experimental beta, opt-in, required/deny within a bounded single-effect domain**, with alpha compatibility retained. SQLite, Workcell Git CAS and Ability application profiles supply effect-specific predicates; Dispatch owns replay admission.
+Wave C effect assurance remains **beta, opt-in, required/deny within a bounded single-effect domain**, with alpha compatibility retained. SQLite, Workcell Git CAS and Ability application profiles supply effect-specific predicates; Dispatch owns replay admission.
 
-Wave D generic interoperability and participant SDK APIs remain **experimental alpha** under a **trusted-local-host model**. Six participant forms, including independent TypeScript and Python implementations, have been exercised. Participant SDK packages remain **private/unpublished**. A correlation match is not permission to replay.
+Wave D generic interoperability and participant SDK APIs remain **alpha** under a **trusted-local-host model**. Six participant forms, including independent TypeScript and Python implementations, have been exercised. Participant SDK packages remain **private/unpublished**. A correlation match is not permission to replay.
 
 This release does not promise exactly-once execution, universal rollback, general machine-loss recovery, remote authenticated participant trust, multi-effect assurance or stable participant SDK APIs. Source-blind agent adopter rehearsal passed; human adopter usability remains post-release validation.
 
@@ -185,7 +189,7 @@ See the [1.8.0 release and checksums](https://github.com/kujolang/kujo/releases/
 | [concord](https://github.com/kujolang/concord) | [v1.1.2](https://github.com/kujolang/concord/releases/tag/v1.1.2) | 2026-10-21 |
 | [contentgraph](https://github.com/kujolang/contentgraph) | [v0.3.0](https://github.com/kujolang/contentgraph/releases/tag/v0.3.0) | 2026-08-13 |
 | [eval](https://github.com/kujolang/eval) | [v2.0.0](https://github.com/kujolang/eval/releases/tag/v2.0.0) | 2026-12-14 |
-| [kujo](https://github.com/kujolang/kujo) | [v1.11.0](https://github.com/kujolang/kujo/releases/tag/v1.11.0) | 2026-12-21 |
+| [kujo](https://github.com/kujolang/kujo) | [v1.12.0](https://github.com/kujolang/kujo/releases/tag/v1.12.0) | 2026-12-31 |
 | [kujo-foreman](https://github.com/robertdevore/kujo-foreman) | [v0.1.0](https://github.com/robertdevore/kujo-foreman/releases/tag/v0.1.0) | 2026-10-22 |
 | [kujo-skills](https://github.com/kujolang/kujo-skills) | [v0.7.1](https://github.com/kujolang/kujo-skills/releases/tag/v0.7.1) | 2026-10-22 |
 | [kujo-ssg-webmcp](https://github.com/robertdevore/kujo-ssg-webmcp) | [v1.0.0](https://github.com/robertdevore/kujo-ssg-webmcp/releases/tag/v1.0.0) | 2026-10-22 |
@@ -208,14 +212,14 @@ The Kujo Pi row was refreshed on September 26, 2026. Other entries retain their 
 - **Kujo Pi 1.1.0:** approval-gated Ability tools, opt-in Watchdog v2 metadata, bounded telemetry and artifact inspection, and receipt-failure recovery. Read [Kujo Pi](/tools/kujo-pi/).
 
 - **AI Chat 1.3.0:** live code review, durable supervision, isolated worktrees, scoped MCP connections, an attention inbox, a command palette, and persistent chat tabs. Follow its Node, storage, permission, and worktree upgrade requirements; the historical eight-hour soak remains incomplete. Read [AI Chat](/showcases/ai-chat/).
-- **Workcell 1.3.0:** Docker/Podman execution and failure preservation, with Git assurance/process correlation experimental and remote adapters still alpha. Use the package's qualified Kujo 1.6.0 runtime. Read [Workcell](/tools/workcell/).
+- **Workcell 1.3.0:** Docker/Podman execution and failure preservation, with Git assurance/process correlation in preview and remote adapters still alpha. Use the package's qualified Kujo 1.6.0 runtime. Read [Workcell](/tools/workcell/).
 - **SiteProbe 0.3.0:** native Kujo product commands and platform-qualified source archives; its test tooling can still require Python. Read [SiteProbe](/tools/siteprobe/).
 - **Skills 0.7.1, Workflows 0.6.2, Agents 1.4.0:** 135 skills, 44 local workflows, and canonical VideoOps tools and schemas. Live media permission and provider limits remain explicit. Read [skills](/collections/skills/) and [workflows](/collections/workflows/).
 - **Commerce 0.5.1:** adds optional PostgreSQL processing, Square payments/refunds, embedded checkout, billing workflows, OAuth connections, and recovery. Static hosted links remain lightweight. Install the versioned npm package; advanced features retain their acceptance gates. Read [Commerce](/tools/commerce/).
 - **Scout 1.1.0:** bounded rooted reads, aggregate limits, security exports, deterministic performance and labeled-corpus gates, stable CI diagnostics, and native Windows contract coverage. It requires Kujo 1.5.0 or newer. Read [Scout](/tools/scout/).
 - **Watchdog 1.1.0:** canonical v2 telemetry, JSONL/OTLP projections, Connected Sources management, and named proxy-profile changes that apply to new requests without restart. Read [Watchdog](/tools/watchdog/).
 - **Agents SDK 1.1.2 and RunLedger 1.2.0:** released lifecycle telemetry and evidence-correlation work accompanies Kujo 1.6. RAG and Eval retain separately documented source work beyond their published releases.
-- **Dispatch 1.3.0:** durable review, policy-preserving resume and restart-safe control with Kujo 1.6.0. Wave C beta and Wave D alpha remain experimental; a separate selected-effect operator API does not authorize parent replay. Read [Dispatch](/tools/dispatch/).
+- **Dispatch 1.3.0:** durable review, policy-preserving resume and restart-safe control with Kujo 1.6.0. Wave C beta and Wave D alpha remain opt-in; a separate selected-effect operator API does not authorize parent replay. Read [Dispatch](/tools/dispatch/).
 - **CaseFile, Fence, Scent, ShipCheck, Howl, Redact, and Dossier:** recent source hardening has its own verification evidence. Pin the reviewed source when adopting those fixes; an unchanged release archive does not acquire later commits.
 
 ## Tags and source-only packages
@@ -230,7 +234,7 @@ The public [Kujo MCP catalog](/tools/mcp/) exposes read-only project, skill, wor
 
 ## Kujo 1.8 runtime and companion delivery
 
-Kujo 1.8 does not republish or silently upgrade companion tools. RunLedger 1.2.0, AI SDK 1.2.0 and Agents SDK 1.1.2 are published independently. AI SDK 1.2.0 adds state persistence, strict accounting, and transport controls; its release notes distinguish offline verification from live-provider evidence. Workcell, Ability and MCP 1.2.0 distribute the controlled-execution cohort while retaining experimental assurance/interoperability boundaries. Dispatch 1.3.0 completes this controller release cohort with the same experimental boundaries. Stop older workers and follow its backup/upgrade instructions before changing persisted-state versions.
+Kujo 1.8 does not republish or silently upgrade companion tools. RunLedger 1.2.0, AI SDK 1.2.0 and Agents SDK 1.1.2 are published independently. AI SDK 1.2.0 adds state persistence, strict accounting, and transport controls; its release notes distinguish offline verification from live-provider evidence. Workcell, Ability and MCP 1.2.0 distribute the controlled-execution cohort while retaining opt-in assurance and interoperability. Dispatch 1.3.0 completes this controller release cohort with the same opt-in limits. Stop older workers and follow its backup/upgrade instructions before changing persisted-state versions.
 
 SSG 1.2.0 requires pinned esbuild 0.28.2 for minified builds and adds explicit private-image opt-in and a separate DocGen repository-CI budget. See the [SSG upgrade notes](/showcases/ssg/#upgrade-and-integration-notes).
 
@@ -250,12 +254,12 @@ PatchBrief 1.0.2, CaseFile 1.0.1, MCP 1.3.2, ShipCheck 1.0.1, Scent 1.1.0, Kenne
 
 [Kujo 1.8.2](https://github.com/kujolang/kujo/releases/tag/v1.8.2) resolves ZIP security advisories and retired YAML, credential-store and bincode dependencies. It preserves Kujo archive behavior, stored credentials and legacy hyphenation dictionaries, corrects native dictionary handling and tightens capability and filesystem boundaries. Bounded HTTP stream collection is available. Rust embedders accessing `Value::ZipArchive.writer` must follow the [ZIP 9 migration guide](https://github.com/kujolang/kujo/blob/v1.8.2/docs/ZIP_9_RUST_MIGRATION.md); Kujo scripts require no archive API migration.
 
-See the [release notes](https://github.com/kujolang/kujo/blob/main/docs/RELEASE_NOTES_1_8_2.md). Rust 1.89 remains the source-build minimum; experimental companion protocols and participant SDKs are not promoted by this patch.
+See the [release notes](https://github.com/kujolang/kujo/blob/main/docs/RELEASE_NOTES_1_8_2.md). Rust 1.89 remains the source-build minimum; companion protocols and participant SDKs are not promoted by this patch.
 
 
 ## Kujo 1.11.0 runtime release
 
-[Kujo 1.11.0](https://github.com/kujolang/kujo/releases/tag/v1.11.0) adds `kujo find` and `std.find` for file discovery, experimental `kujo grep` and `std.search` for text search, and bounded queueing for database pools. The VM remains the default. See the [release notes](https://github.com/kujolang/kujo/blob/main/docs/RELEASE_NOTES_1_11_0.md).
+[Kujo 1.11.0](https://github.com/kujolang/kujo/releases/tag/v1.11.0) adds `kujo find` and `std.find` for file discovery, `kujo grep` and `std.search` for text search, and bounded queueing for database pools. The VM remains the default. See the [release notes](https://github.com/kujolang/kujo/blob/main/docs/RELEASE_NOTES_1_11_0.md).
 
 ## Kujo 1.10.0 runtime release
 
@@ -271,7 +275,7 @@ for compatibility and verification details.
 
 [Kujo 1.9.0](https://github.com/kujolang/kujo/releases/tag/v1.9.0) adds checked nested collection and struct writes, strict UTF-8 conversion, byte iteration, fallible comparator sorting, regex callbacks and match counting, headerless CSV, decimal formatting and wrapping arithmetic. Shared bytecode and copy-on-write storage improvements preserve retained values and atomic failed writes.
 
-Native installation and upgrades from 1.8.2 and npm installation passed on all five targets. The [publication record](https://github.com/kujolang/kujo/blob/main/release/kujo-1.9.0-publication.json) identifies the exact source and verification runs. Companion protocols and participant SDKs retain their experimental boundaries.
+Native installation and upgrades from 1.8.2 and npm installation passed on all five targets. The [publication record](https://github.com/kujolang/kujo/blob/main/release/kujo-1.9.0-publication.json) identifies the exact source and verification runs. Companion protocols and participant SDKs retain their alpha and beta limits.
 
 ## Kujo Hermes 0.1.0
 

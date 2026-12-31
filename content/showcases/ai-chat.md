@@ -10,7 +10,7 @@ audience: developer
 difficulty: intermediate
 status: local scope verified
 version: "1.3.2"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 scope: local-first
 source_repo: ai-chat
 previous: /showcases/crud-api/
@@ -18,7 +18,7 @@ next: /showcases/ssg/
 tags: [showcase, ai, chat]
 ---
 
-Kujo 1.11.0 release — [ai-chat v1.3.2](https://github.com/kujolang/ai-chat/releases/tag/v1.3.2).
+[Install Kujo 1.12.0](/install/) and check the requirements for [ai-chat v1.3.2](https://github.com/kujolang/ai-chat/releases/tag/v1.3.2).
 
 
 ## Use it when…

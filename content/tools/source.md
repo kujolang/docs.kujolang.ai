@@ -9,7 +9,7 @@ nav_title: Source
 order: 27
 audience: developer
 difficulty: advanced
-status: experimental release
+status: developer preview
 version: "0.2.0"
 last_updated: "2026-11-10"
 scope: local evaluation and deployment integration
@@ -98,7 +98,7 @@ The [verified live demo](https://github.com/kujolang/source/blob/v0.2.0/docs/con
 
 Run `npm test`, `npm run test:cloudflare` and `npm run demo:hybrid` for local checks. PostgreSQL and container gates have separate prerequisites documented in the repository.
 
-Version 0.2.0 is an experimental release, not a production-readiness certification. JSON is single-process. Exposed serving requires PostgreSQL, shared durable Git storage, TLS, writer fencing and deployment-specific validation. Synchronous PostgreSQL maintenance is not atomic across records. Worker timeout does not guarantee cancellation of arbitrary action handlers. Review historical requester credentials and evidence fidelity before upgrading an affected deployment.
+Version 0.2.0 is a developer preview, not a production-readiness certification. JSON is single-process. Exposed serving requires PostgreSQL, shared durable Git storage, TLS, writer fencing and deployment-specific validation. Synchronous PostgreSQL maintenance is not atomic across records. Worker timeout does not guarantee cancellation of arbitrary action handlers. Review historical requester credentials and evidence fidelity before upgrading an affected deployment.
 
 Local evidence covers real Source history, OCI component checks, Lens browser staging, worker crash recovery and coordinated Git/PostgreSQL restore. These are bounded local demonstrations, not host/power-loss, deployed failover, sustained production capacity or 1,000-agent end-to-end certification. See [hosting readiness](https://github.com/kujolang/source/blob/v0.2.0/docs/architecture/hosting-readiness.md).
 
