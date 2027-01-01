@@ -96,6 +96,7 @@ These 81 repository releases were checked on December 23, 2026. Versions refer t
 - [ability v1.3.1](https://github.com/kujolang/ability/releases/tag/v1.3.1)
 - [ai-sdk v1.3.0](https://github.com/kujolang/ai-sdk/releases/tag/v1.3.0) Provider verification was offline only.
 - [agents-sdk v1.1.4](https://github.com/kujolang/agents-sdk/releases/tag/v1.1.4)
+- [Public Kujo MCP server v0.3.0](https://github.com/kujolang/kujolang-mcp/releases/tag/v0.3.0) Hosted read-only preview with seven quickstarts and versioned documentation.
 - [mcp v1.3.4](https://github.com/kujolang/mcp/releases/tag/v1.3.4)
 - [dispatch v1.4.2](https://github.com/kujolang/dispatch/releases/tag/v1.4.2)
 - [workcell v1.3.1](https://github.com/kujolang/workcell/releases/tag/v1.3.1)

@@ -70,6 +70,27 @@ Use [Ability](/tools/ability/) to preserve an operation’s identity, schemas, e
 
 ## Public catalog and application gateways
 
+[Kujo MCP server 0.3.0](https://github.com/kujolang/kujolang-mcp/releases/tag/v0.3.0) is a hosted preview with nine tools, 14 resources and three prompts. Add `https://mcp.kujolang.ai/mcp` as a remote Streamable HTTP server in your MCP client. No account or API key is required.
+
+### Try a first run
+
+Ask your agent to call `get_kujo_quickstart` with `{"recipe":"hello-world"}`. Save the supplied file in a fresh directory, run the command locally and check for `Hello, Kujo!`. The server never installs software or executes commands.
+
+Pass `{}` to browse all seven recipes. Choose Hello World, a REST API, a static site, local document Q&A, agent approval, deterministic evaluation or a WebOps accessibility review. Each includes prerequisites, pinned sources and expected results. Check `recipe_package_version` because a demo can use an earlier package release.
+
+### Choose a tool
+
+- **Discover** with `get_kujo_overview` and `list_ecosystem`. Pass `next_cursor` back as `cursor` with the same filters until `has_more` is false.
+- **Find a package** with `search_kujo_catalog` and inspect it with `get_catalog_item`.
+- **Plan a project** with `recommend_kujo_stack`. Ask for a REST API to see the primary project, optional skill and matching recipe. Unreviewed candidates are labeled separately.
+- **Check setup** with `get_installation` or get a runnable example with `get_kujo_quickstart`.
+- **Look up code** with `search_kujo_docs`. Try `{"query":"CSV","kujo_version":"1.12.0"}`. The index covers syntax, files, CSV, packages and troubleshooting. Other versions return an unverified result.
+- **Explore website workflows** with `list_webops_capabilities`.
+
+Resource clients can read the overview, three catalog collections, installation and safety guidance, the quickstart index and individual recipes. The prompts are `choose_kujo_stack`, `plan_kujo_adoption` and `discover_webops`.
+
+### Connection and scope
+
 The public endpoint at `https://mcp.kujolang.ai/mcp` is a separate read-only catalog of Kujo projects, skills, workflows, installation guidance, and release boundaries. Its catalog revision identifies the deployed snapshot; its service version is not the programming-language version. Use `get_catalog_item` with `slug: "kujo"` for the runtime release, and `get_installation` for the `core`, `agent`, `ai`, `quality`, `showcases`, or `operating` profile.
 
 For [Kujo Email](/tools/email/), call `get_catalog_item` with `{"slug":"email"}` in your MCP client. The result identifies the preview and its installation command. To browse in a web browser, open the [catalog guide](https://github.com/kujolang/kujolang-mcp). The MCP endpoint accepts protocol requests over POST.

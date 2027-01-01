@@ -71,7 +71,7 @@ Use the [owned-payment example](https://github.com/kujolang/commerce/blob/v0.5.1
 
 ## Installation boundary
 
-Commerce is a JavaScript/npm package, not a native Kennel package. Install the released package with npm; `kennel add commerce` is not a supported installation route. The public Kujo MCP catalog provides read-only release and installation guidance, not payment execution.
+Commerce is a JavaScript/npm package, not a native Kennel package. Install the released package with npm; `kennel add commerce` is not a supported installation route. The [public Kujo MCP server 0.3.0](/tools/mcp/#public-catalog-and-application-gateways) provides read-only release and installation guidance. Your application handles payments.
 
 ## Reference
 
