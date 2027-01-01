@@ -16,6 +16,8 @@ tags: [ecosystem, showcases]
 
 The showcase set includes:
 
+- [Publishing House Factory](/showcases/publishing-house-factory/) — trace and verify a correction across an article, email, social post, script and book.
+
 - [WebOps Factory](/showcases/webops-factory/) — inspect a static site and verify candidate repairs with local browser evidence.
 
 - [Software Factory](/showcases/software-factory/) — take a software brief or issue through independent local tests and export evidence for review.
