@@ -58,6 +58,7 @@ A local-first path through the Kujo language and ecosystem.
 - [Software Factory](https://docs.kujolang.ai/showcases/software-factory/) — Turn a software brief or GitHub issue into a locally tested candidate with evidence you can review and verify offline.
 - [SSG](https://docs.kujolang.ai/showcases/ssg/) — Deterministic Markdown-to-site publishing with templates, feeds, sitemap, and llms.txt.
 - [TotalRecall](https://docs.kujolang.ai/showcases/totalrecall/) — A local-first ingestion showcase for meetings, chat exports, Slack threads, and GitHub activity.
+- [WebOps Factory](https://docs.kujolang.ai/showcases/webops-factory/) — Inspect a static export without a model login, compare changes and review a repair candidate with screenshots and a patch.
 - [Start here](https://docs.kujolang.ai/start-here/) — Choose the shortest path from discovering Kujo to running a program or repository-owned agent.
 - [Support](https://docs.kujolang.ai/support/) — Find where to ask Kujo questions, report bugs, and gather reproducible evidence for a local runtime or tool failure.
 - [Kujo Tool Directory: Engineering and Agent Tools](https://docs.kujolang.ai/tools/) — Browse Kujo tools for agent development, workflow orchestration, software quality, publishing, and operations.

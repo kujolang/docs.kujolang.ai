@@ -398,6 +398,7 @@
       ],
       "headings": [
         "Kujo 1.12.0 runtime release",
+        "WebOps Factory 0.2.0",
         "Developer previews",
         "Companion releases verified with Kujo 1.11.0",
         "Provider packages",
@@ -446,7 +447,7 @@
         "[ecosystem, showcases]"
       ],
       "headings": [],
-      "text": "The showcase set includes: - Software Factory /showcases/software-factory/ \u2014 take a software brief or issue through independent local tests and export evidence for review. - Agent City /showcases/agent-city/ \u2014 run local agent tasks, follow observed work through a pixel-art city, review outputs, and replay recorded runs. - CMS /showcases/cms/ \u2014 framework-neut"
+      "text": "The showcase set includes: - WebOps Factory /showcases/webops-factory/ \u2014 inspect a static site and verify candidate repairs with local browser evidence. - Software Factory /showcases/software-factory/ \u2014 take a software brief or issue through independent local tests and export evidence for review. - Agent City /showcases/agent-city/ \u2014 run local agent tasks, f"
     },
     {
       "title": "Tooling",
@@ -1086,6 +1087,26 @@
         "Reference"
       ],
       "text": "Use it when\u2026 You want to normalize work artifacts into a stable model and write them to local destinations such as Strata, Markdown, static HTML, or a JSON index. Interface overview | Surface | What is available | | --- | --- | | Providers | Fathom meetings, chat exports, Slack threads, and GitHub activity exports | | Destinations | Strata, Markdown folders,"
+    },
+    {
+      "title": "WebOps Factory",
+      "description": "Inspect a static export without a model login, compare changes and review a repair candidate with screenshots and a patch.",
+      "url": "https://docs.kujolang.ai/showcases/webops-factory/",
+      "route": "showcases/webops-factory/",
+      "section": "Showcases",
+      "audience": "developer",
+      "difficulty": "intermediate",
+      "status": "local scope verified",
+      "version": "0.2.0",
+      "tags": [
+        "[showcase, webops, evidence, review]"
+      ],
+      "headings": [
+        "Inspect a sample site",
+        "Review a candidate",
+        "Use your own export"
+      ],
+      "text": "WebOps Factory v0.2.0 https://github.com/kujolang/webops-factory/releases/tag/v0.2.0 checks a static website on a local copy. You can inspect a site without signing in, compare two snapshots and give a reviewer a patch with the evidence behind it. The factory leaves your original export unchanged and stops before deployment. Inspect a sample site Use macOS o"
     },
     {
       "title": "Ability",
