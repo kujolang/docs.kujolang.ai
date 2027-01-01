@@ -1067,12 +1067,13 @@
       "audience": "developer",
       "difficulty": "intermediate",
       "status": "local scope verified",
-      "version": "1.2.2",
+      "version": "1.3.0",
       "tags": [
         "[showcase, static, publishing]"
       ],
       "headings": [
         "Use it when\u2026",
+        "What changed in 1.3.0",
         "Interface overview",
         "Main workflows",
         "Five-minute example",
@@ -1083,7 +1084,7 @@
         "Boundaries",
         "Reference"
       ],
-      "text": "Install Kujo 1.12.0 /install/ and check the requirements for ssg v1.2.2 https://github.com/kujolang/ssg/releases/tag/v1.2.2 . Use it when\u2026 You need a transparent, deterministic static publishing pipeline whose content, templates, assets, and generated outputs stay visible. Release 1.2.1 https://github.com/kujolang/ssg/releases/tag/v1.2.1 , published October "
+      "text": "Install Kujo 1.12.0 /install/ and check the requirements for ssg v1.3.0 https://github.com/kujolang/ssg/releases/tag/v1.3.0 . Use it when\u2026 You need a transparent, deterministic static publishing pipeline whose content, templates, assets, and generated outputs stay visible. What changed in 1.3.0 Use --content-schema <file to check frontmatter and --taxonomy-a"
     },
     {
       "title": "TotalRecall",
