@@ -162,7 +162,7 @@ npx kujo-commerce doctor --site .</code></pre>
 <p>Dynamic deployments supply authentication, exact allowed origins, rate limits, secrets, durable storage, workers, backups, and monitoring. In-memory stores are test fixtures. Providers remain authoritative for payment outcomes; the application owns fulfillment policy. A successful browser redirect does not authorize fulfillment.</p>
 <p>Use the <a href="https://github.com/kujolang/commerce/blob/v0.5.1/examples/owned-payments/README.md">owned-payment example</a>, <a href="https://github.com/kujolang/commerce/blob/v0.5.1/examples/postgres-production/README.md">PostgreSQL topology</a>, <a href="https://github.com/kujolang/commerce/blob/v0.5.1/docs/production-checklist.md">production checklist</a>, and <a href="https://github.com/kujolang/commerce/blob/v0.5.1/docs/staging-runbook.md">staging runbook</a>.</p>
 <h2 id="installation-boundary">Installation boundary</h2>
-<p>Commerce is a JavaScript/npm package, not a native Kennel package. Install the released package with npm; <code>kennel add commerce</code> is not a supported installation route. The public Kujo MCP catalog provides read-only release and installation guidance, not payment execution.</p>
+<p>Commerce is a JavaScript/npm package, not a native Kennel package. Install the released package with npm; <code>kennel add commerce</code> is not a supported installation route. The <a href="/tools/mcp/#public-catalog-and-application-gateways">public Kujo MCP server 0.3.0</a> provides read-only release and installation guidance. Your application handles payments.</p>
 <h2 id="reference">Reference</h2>
 <ul>
 <li><a href="https://github.com/kujolang/commerce/releases/tag/v0.5.1">Commerce 0.5.1 release</a></li>
