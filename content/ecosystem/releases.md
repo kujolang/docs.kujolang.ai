@@ -82,7 +82,7 @@ These 81 repository releases were checked on December 23, 2026. Versions refer t
 
 ### Publishing and commerce
 
-- [ssg v1.2.2](https://github.com/kujolang/ssg/releases/tag/v1.2.2)
+- [ssg v1.3.0](https://github.com/kujolang/ssg/releases/tag/v1.3.0)
 - [searchbridge v1.0.4](https://github.com/kujolang/searchbridge/releases/tag/v1.0.4)
 - [commerce v0.5.2](https://github.com/kujolang/commerce/releases/tag/v0.5.2)
 - [intake v0.4.0](https://github.com/kujolang/intake/releases/tag/v0.4.0)
