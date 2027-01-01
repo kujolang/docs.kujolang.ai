@@ -19,6 +19,10 @@ tags: [ecosystem, releases, versions, installation]
 
 [Kujo 1.12.0](https://github.com/kujolang/kujo/releases/tag/v1.12.0) adds array and dictionary comprehensions, offline builtin lookup with `kujo api`, and optional diagnostics with `kujo check --strict`. It preserves write order for asynchronous writes to the same path and improves database pool cleanup. The VM remains the default. Tests now check exit status as well as output. For an intentional failure, add a sibling `.exit` file with the expected code. See the [release notes](https://github.com/kujolang/kujo/blob/main/docs/RELEASE_NOTES_1_12_0.md).
 
+## WebOps Factory 0.2.0
+
+[WebOps Factory v0.2.0](https://github.com/kujolang/webops-factory/releases/tag/v0.2.0) adds offline inspections, snapshot comparisons and portable review packets with Kujo 1.12.0. [Inspect the sample site](/showcases/webops-factory/) without a model login.
+
 ## Developer previews
 
 - [Kujo Email 0.1.0](/tools/email/) was released on December 28, 2026 for local evaluation. [Get the GitHub prerelease](https://github.com/kujolang/email/releases/tag/v0.1.0). Public mail delivery remains uncertified.
@@ -106,7 +110,7 @@ These 81 repository releases were checked on December 23, 2026. Versions refer t
 - [kujo-agents v1.5.1](https://github.com/kujolang/kujo-agents/releases/tag/v1.5.1)
 - [kujo-workflows v0.6.3](https://github.com/kujolang/kujo-workflows/releases/tag/v0.6.3)
 - [software-factory 0.2.1](https://github.com/kujolang/software-factory/releases/tag/0.2.1)
-- [webops-factory v0.1.1](https://github.com/kujolang/webops-factory/releases/tag/v0.1.1)
+- [webops-factory v0.1.1](https://github.com/kujolang/webops-factory/releases/tag/v0.1.1) was the December 23 version. [Current guide for v0.2.0](/showcases/webops-factory/).
 - [publishing-house-factory v0.1.1](https://github.com/kujolang/publishing-house-factory/releases/tag/v0.1.1)
 - [videoops-factory v0.1.1](https://github.com/kujolang/videoops-factory/releases/tag/v0.1.1)
 - [product-launch-factory v0.1.1](https://github.com/kujolang/product-launch-factory/releases/tag/v0.1.1)

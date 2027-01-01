@@ -16,6 +16,8 @@ tags: [ecosystem, showcases]
 
 The showcase set includes:
 
+- [WebOps Factory](/showcases/webops-factory/) — inspect a static site and verify candidate repairs with local browser evidence.
+
 - [Software Factory](/showcases/software-factory/) — take a software brief or issue through independent local tests and export evidence for review.
 
 - [Agent City](/showcases/agent-city/) — run local agent tasks, follow observed work through a pixel-art city, review outputs, and replay recorded runs.
