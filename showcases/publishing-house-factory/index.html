@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="kujo-light">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<script>
+		(function() {
+			try {
+				if (window.localStorage.getItem('sk-theme') === 'kujo-dark') {
+					document.documentElement.dataset.theme = 'kujo-dark';
+				}
+			} catch (error) {}
+		})();
+	</script>
+	<title>Publishing House Factory 0.2.0 | Trace a correction across editions | Kujo Docs</title>
+	<meta name="description" content="Follow one library attendance figure from a source to a post, email, script and book. Correct the figure and verify both editions locally.">
+	<meta name="author" content="Kujo">
+	<link rel="canonical" href="https://docs.kujolang.ai/showcases/publishing-house-factory/">
+	<link rel="icon" href="/favicon.ico" sizes="any">
+	<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+	<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+	<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+	<link rel="mask-icon" href="/assets/img/kujo-logomark-black.svg" color="#000000">
+	<link rel="manifest" href="/site.webmanifest">
+	<meta name="application-name" content="Kujo Docs">
+	<meta name="apple-mobile-web-app-title" content="Kujo Docs">
+	<meta name="msapplication-TileColor" content="#ffffff">
+	<meta name="msapplication-config" content="/browserconfig.xml">
+	<meta name="theme-color" content="#ffffff">
+	<meta property="og:title" content="Publishing House Factory 0.2.0 | Trace a correction across editions">
+	<meta property="og:description" content="Follow one library attendance figure from a source to a post, email, script and book. Correct the figure and verify both editions locally.">
+	<meta property="og:url" content="https://docs.kujolang.ai/showcases/publishing-house-factory/">
+	<meta property="og:type" content="article">
+	<meta property="og:site_name" content="Kujo Docs">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:image" content="https://docs.kujolang.ai/assets/img/social/kujo-docs.jpg">
+	<meta property="og:image:type" content="image/jpeg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:image:alt" content="Kujo Docs — Build reviewable, local-first software with Kujo.">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Publishing House Factory 0.2.0 | Trace a correction across editions">
+	<meta name="twitter:description" content="Follow one library attendance figure from a source to a post, email, script and book. Correct the figure and verify both editions locally.">
+	<meta name="twitter:image" content="https://docs.kujolang.ai/assets/img/social/kujo-docs.jpg">
+	<meta name="twitter:image:alt" content="Kujo Docs — Build reviewable, local-first software with Kujo.">
+	<link href="../../assets/css/fonts.css" rel="stylesheet">
+	<link href="../../assets/sitekit/sitekit.css" rel="stylesheet">
+	<link href="../../assets/css/style.css" rel="stylesheet">
+	<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Publishing House Factory 0.2.0 | Trace a correction across editions","name":"Publishing House Factory 0.2.0 | Trace a correction across editions","description":"Follow one library attendance figure from a source to a post, email, script and book. Correct the figure and verify both editions locally.","url":"https://docs.kujolang.ai/showcases/publishing-house-factory/","publisher":{"@type":"Organization","name":"Kujo","url":"https://kujolang.ai/"}}</script>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
+<header class="docs-topbar" id="navigation">
+	<div class="docs-topbar-row">
+		<a class="docs-brand" href="../../index.html"><img class="docs-brand-mark" src="../../assets/img/kujo-logomark-black.svg" alt="" width="32" height="32"> <span>Docs</span></a>
+		<label class="docs-search-shell">
+			<span class="sr-only">Search documentation</span>
+			<input id="docs-search" type="search" placeholder="Search docs" autocomplete="off">
+		</label>
+		<div class="docs-header-actions">
+			<button class="docs-theme-button docs-icon-button" type="button" aria-label="Switch to dark mode" aria-pressed="false" data-docs-theme>
+				<svg class="docs-moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c.132 0 .263 .003 .393 .008a7.5 7.5 0 0 0 7.599 9.6A9 9 0 1 1 12 3"/></svg>
+				<svg class="docs-sun-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12m-4 0a4 4 0 1 0 8 0 4 4 0 1 0-8 0M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
+			</button>
+			<button class="docs-menu-button docs-icon-button" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open menu" data-docs-menu>
+				<svg class="docs-menu-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+				<svg class="docs-close-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+			</button>
+		</div>
+	</div>
+	<nav id="primary-navigation" class="docs-primary-nav" aria-label="Primary navigation">
+		<a href="/start-here/">Start here</a>
+		<a href="/learn/">Learn Kujo</a>
+		<a href="/build/">Build with Kujo</a>
+		<a href="/ecosystem/providers/">Providers</a>
+		<a href="/tools/">Tools</a>
+		<a href="/showcases/">Showcases</a>
+	</nav>
+</header>
+<div id="docs-search-results" class="docs-search-results" aria-live="polite"></div>
+<main class="docs-shell" id="main-content">
+	<aside class="docs-sidebar" aria-label="Documentation sections">
+		<p class="docs-sidebar-label">Browse</p>
+		<ul>
+			<li><a href="/start-here/">Start here</a></li>
+			<li><a href="/install/">Install Kujo</a></li>
+			<li><a href="/upgrade/">Upgrade Kujo</a></li>
+			<li><a href="/quickstart/">Quickstart</a></li>
+			<li><a href="/choose-a-path/">Choose a path</a></li>
+			<li><a href="/learn/">Learn Kujo</a></li>
+			<li><a href="/build/">Build with Kujo</a></li>
+			<li><a href="/review/">Reviewable work</a></li>
+			<li><a href="/tools/">Tools</a></li>
+			<li><a href="/showcases/">Showcases</a></li>
+			<li><a href="/collections/">Collections</a></li>
+			<li><a href="/ecosystem/">Ecosystem</a></li>
+			<li><a href="/reference/">Reference</a></li>
+			<li><a href="/security/">Security model</a></li>
+			<li><a href="/release-boundaries/">Release boundaries</a></li>
+			<li><a href="/support/">Support</a></li>
+		</ul>
+	</aside>
+	<article class="docs-article">
+		<h1 id="publishing-house-factory">Publishing House Factory</h1><p class="docs-description">Follow one library attendance figure from a source to a post, email, script and book. Correct the figure and verify both editions locally.</p><div class="docs-meta" aria-label="Page metadata"><span class="docs-badge docs-badge-audience"><span>Audience</span>developer</span><span class="docs-badge docs-badge-difficulty"><span>Difficulty</span>intermediate</span><span class="docs-badge docs-badge-status"><span>Status</span>local scope verified</span><span class="docs-badge docs-badge-version"><span>Version</span>0.2.0</span><span class="docs-badge docs-badge-updated"><span>Updated</span>2027-01-01</span></div>
+		<div class="docs-body"><!--email_off--><p>The fictional Linden Library recorded 24 people at one pilot. The first transcription says 42. Use <a href="https://github.com/kujolang/publishing-house-factory/releases/tag/v0.2.0">Publishing House Factory v0.2.0</a> to find the places that reused the number and compare a corrected edition with the original.</p>
+<h2 id="create-the-first-edition">Create the first edition</h2>
+<p>Use macOS or Linux with Git, Python 3.10 or newer and Node 26.12.1 or later in the 26.x series. Install online to get Kujo 1.12.0 and the pinned tools. The supplied manuscript then runs offline without a model login.</p>
+<pre><code class="language-sh">git clone --branch v0.2.0 https://github.com/kujolang/publishing-house-factory.git
+cd publishing-house-factory
+npm ci
+npm run setup
+npm run doctor
+python3 src/factory.py plan examples/library/brief.json
+python3 src/factory.py run examples/library/brief.json</code></pre>
+<p>Save the run ID from the final JSON object. Start the Factory Floor with <code>npm start</code> and open <code>http://127.0.0.1:4382</code>. Select the article and follow the attendance claim back to the register. Check where it appears in the email subject, social post, radio script and book chapter.</p>
+<h2 id="compare-the-correction">Compare the correction</h2>
+<p>In a second terminal in the same folder, replace OLD with the first run ID. Use the ID returned by revise for NEW in the remaining commands.</p>
+<pre><code class="language-sh">python3 src/factory.py revise OLD examples/library/corrected.json
+python3 src/factory.py diff OLD NEW
+python3 src/factory.py explain-claim NEW count
+python3 src/factory.py inspect NEW
+python3 src/factory.py verify OLD
+python3 src/factory.py verify NEW</code></pre>
+<p>Expect nine changed passages and eight stable ones. The <a href="https://github.com/kujolang/publishing-house-factory/blob/v0.2.0/docs/qualification/report.md">corrected post</a> keeps the pilot and branch with the number. A statement that 24 people attend every event would still be wrong. A reviewer must check what the sentence claims even when the number matches.</p>
+<h2 id="hand-off-the-draft">Hand off the draft</h2>
+<p>The operator stops at <code>approval_required</code>. The article and chapters need primary review. Adaptations such as scripts need their own review. A translation also needs language review. Verifying a package checks its recorded files and leaves those judgments open.</p>
+<p>Follow the <a href="https://github.com/kujolang/publishing-house-factory/blob/v0.2.0/docs/EDITIONS.md">edition guide</a> to bring your own manuscript, inspect a reflowable EPUB or export a full or redacted review bundle. The original hosted campaign requires separate provider authorization and can incur costs. The factory cannot publish an edition.</p><!--/email_off--></div>
+	</article>
+	<nav class="docs-toc" aria-label="On this page"><h2 id="on-this-page">On this page</h2><ol><li class="toc-level-2"><a href="#create-the-first-edition">Create the first edition</a></li><li class="toc-level-2"><a href="#compare-the-correction">Compare the correction</a></li><li class="toc-level-2"><a href="#hand-off-the-draft">Hand off the draft</a></li></ol></nav>
+</main>
+
+<footer class="docs-footer" id="footer">
+	<div class="docs-footer-brand"><a href="https://kujolang.ai"><img src="../../assets/img/kujo-logomark-black.svg" alt="" width="32" height="32"><strong>Kujo</strong></a><span>Docs v1.4.10</span></div>
+	<nav aria-label="Footer navigation"><a href="/reference/">Reference</a><a href="/support/">Support</a><a href="/release-boundaries/">Release boundaries</a><a href="/llms.txt">llms.txt</a></nav>
+</footer>
+<script src="../../assets/sitekit/sitekit.js"></script>
+<script src="../../assets/js/docs.js"></script>
+<script src="../../assets/js/kujo-webmcp.js" data-kujo-webmcp data-kujo-site-index="../../.well-known/kujo-site-index.json" defer></script></body>
+</html>

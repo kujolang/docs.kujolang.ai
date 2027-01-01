@@ -398,6 +398,7 @@
       ],
       "headings": [
         "Kujo 1.12.0 runtime release",
+        "Publishing House Factory 0.2.0",
         "WebOps Factory 0.2.0",
         "Developer previews",
         "Companion releases verified with Kujo 1.11.0",
@@ -447,7 +448,7 @@
         "[ecosystem, showcases]"
       ],
       "headings": [],
-      "text": "The showcase set includes: - WebOps Factory /showcases/webops-factory/ \u2014 inspect a static site and verify candidate repairs with local browser evidence. - Software Factory /showcases/software-factory/ \u2014 take a software brief or issue through independent local tests and export evidence for review. - Agent City /showcases/agent-city/ \u2014 run local agent tasks, f"
+      "text": "The showcase set includes: - Publishing House Factory /showcases/publishing-house-factory/ \u2014 trace and verify a correction across an article, email, social post, script and book. - WebOps Factory /showcases/webops-factory/ \u2014 inspect a static site and verify candidate repairs with local browser evidence. - Software Factory /showcases/software-factory/ \u2014 take "
     },
     {
       "title": "Tooling",
@@ -1016,6 +1017,26 @@
         "Reference"
       ],
       "text": "Install Kujo 1.12.0 /install/ and check the requirements for presentations v0.4.1 https://github.com/kujolang/presentations/releases/tag/v0.4.1 . Source preview only. Deployment and human accessibility and language acceptance remain unverified. Kujo Presentations turns structured deck source into a browser-native static site. Each deck gets numbered slide UR"
+    },
+    {
+      "title": "Publishing House Factory",
+      "description": "Follow one library attendance figure from a source to a post, email, script and book. Correct the figure and verify both editions locally.",
+      "url": "https://docs.kujolang.ai/showcases/publishing-house-factory/",
+      "route": "showcases/publishing-house-factory/",
+      "section": "Showcases",
+      "audience": "developer",
+      "difficulty": "intermediate",
+      "status": "local scope verified",
+      "version": "0.2.0",
+      "tags": [
+        "[showcase, publishing, evidence, review]"
+      ],
+      "headings": [
+        "Create the first edition",
+        "Compare the correction",
+        "Hand off the draft"
+      ],
+      "text": "The fictional Linden Library recorded 24 people at one pilot. The first transcription says 42. Use Publishing House Factory v0.2.0 https://github.com/kujolang/publishing-house-factory/releases/tag/v0.2.0 to find the places that reused the number and compare a corrected edition with the original. Create the first edition Use macOS or Linux with Git, Python 3."
     },
     {
       "title": "Software Factory",
